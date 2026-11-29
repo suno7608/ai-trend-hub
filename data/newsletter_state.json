@@ -2,9 +2,8 @@
   "last_sent_date": "2026-04-12",
   "last_sent_at_kst": "2026-04-12T16:22:20.398220+09:00",
   "last_recipient_count": 59,
-  "last_news_items": 7,
+  "last_news_items": 5,
   "recently_sent_content_dates": [
-    "2026-11-15",
     "2026-11-16",
     "2026-11-17",
     "2026-11-18",
@@ -17,41 +16,19 @@
     "2026-11-25",
     "2026-11-26",
     "2026-11-27",
-    "2026-11-28"
+    "2026-11-28",
+    "2026-11-29"
   ],
   "last_sent_content_date": "2026-04-12",
-  "last_sent_date_ko": "2026-11-28",
-  "last_sent_date_en": "2026-11-28",
-  "last_sent_content_date_en": "2026-11-28",
-  "last_sent_at_kst_en": "2026-11-28T21:02:57.581778+09:00",
+  "last_sent_date_ko": "2026-11-29",
+  "last_sent_date_en": "2026-11-29",
+  "last_sent_content_date_en": "2026-11-29",
+  "last_sent_at_kst_en": "2026-11-29T21:12:23.428110+09:00",
   "last_recipient_count_en": 2,
-  "last_sent_content_date_ko": "2026-11-28",
-  "last_sent_at_kst_ko": "2026-11-28T21:02:55.291251+09:00",
+  "last_sent_content_date_ko": "2026-11-29",
+  "last_sent_at_kst_ko": "2026-11-29T21:12:21.203249+09:00",
   "last_recipient_count_ko": 66,
   "recently_sent_articles_ko": [
-    {
-      "fingerprint": "5c71c412cb84ff5d",
-      "urls": [
-        "https://blog.hubspot.com/marketing/ai-influencers",
-        "https://digiday.com/media-buying/ai-is-turning-ad-tech-into-a-fight-for-the-brain-behind-the-buy/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss",
-        "https://www.marketingdive.com/news/ai-derived-audience-insights-hurt-results-what-the-numbers-say/874565/",
-        "https://martech.org/marketers-deploying-ai-agents-faster-than-they-can-measure-them/",
-        "https://martech.org/meet-your-new-teammate-building-marketing-workflows-around-ai-agents/",
-        "https://martech.org/relevance-has-an-expiration-date/",
-        "https://digiday.com/sponsored/the-future-of-ctv-lies-in-standardization/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss",
-        "https://www.marketingdive.com/news/twitch-debuts-shoppable-skippable-ads-as-twitchcon-feels-growing-pains/874614/",
-        "https://www.digitalcommerce360.com/2026/11/13/asics-uses-ai-powered-drones-to-recover-misplaced-inventory-60-faster/",
-        "https://www.modernretail.co/operations/big-box-briefing-how-targets-and-walmarts-beauty-department-makeovers-are-reshaping-brand-strategies/?utm_campaign=modernretaildis&utm_medium=rss&utm_source=general-rss",
-        "https://techcrunch.com/2026/11/13/chatgpts-new-wallet-lets-ai-agents-shop-and-check-out-for-you/",
-        "https://www.digitalcommerce360.com/2026/11/13/grubmarket-ai-agent/"
-      ],
-      "content_dates": [
-        "2026-11-13"
-      ],
-      "sent_on_kst_date": "2026-11-15",
-      "selected_date": "2026-11-15",
-      "sent_at_kst": "2026-11-15T20:12:53.407152+09:00"
-    },
     {
       "fingerprint": "eff8877dd2f7db8d",
       "urls": [
@@ -355,32 +332,27 @@
       "sent_on_kst_date": "2026-11-28",
       "selected_date": "2026-11-28",
       "sent_at_kst": "2026-11-28T21:02:55.291251+09:00"
+    },
+    {
+      "fingerprint": "66903197402bcc63",
+      "urls": [
+        "https://www.practicalecommerce.com/future-commerce-ceo-on-ai-brands-trust",
+        "https://www.modernretail.co/podcasts/holiday-shopping-trends-tiktok-shop-ai-search-and-glitzy-celebrity-ads/?utm_campaign=modernretaildis&utm_medium=rss&utm_source=general-rss",
+        "https://www.practicalecommerce.com/lessons-from-ai-shopping-thus-far",
+        "https://www.modernretail.co/marketing/brands-and-retailers-are-taking-a-full-funnel-approach-to-reddit-holiday-advertising-this-bfcm/?utm_campaign=modernretaildis&utm_medium=rss&utm_source=general-rss",
+        "https://www.adweek.com/brand-marketing/for-macys-its-100th-thanksgiving-day-parade-is-about-so-much-more-than-balloons/"
+      ],
+      "content_dates": [
+        "2026-11-27",
+        "2026-11-28",
+        "2026-11-29"
+      ],
+      "sent_on_kst_date": "2026-11-29",
+      "selected_date": "2026-11-29",
+      "sent_at_kst": "2026-11-29T21:12:21.203249+09:00"
     }
   ],
   "recently_sent_articles_en": [
-    {
-      "fingerprint": "5d649aa1a53d5819",
-      "urls": [
-        "https://blog.hubspot.com/marketing/ai-influencers",
-        "https://digiday.com/media-buying/ai-is-turning-ad-tech-into-a-fight-for-the-brain-behind-the-buy/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss",
-        "https://martech.org/meet-your-new-teammate-building-marketing-workflows-around-ai-agents/",
-        "https://digiday.com/sponsored/the-future-of-ctv-lies-in-standardization/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss",
-        "https://martech.org/marketers-deploying-ai-agents-faster-than-they-can-measure-them/",
-        "https://martech.org/relevance-has-an-expiration-date/",
-        "https://www.marketingdive.com/news/ai-derived-audience-insights-hurt-results-what-the-numbers-say/874565/",
-        "https://www.marketingdive.com/news/twitch-debuts-shoppable-skippable-ads-as-twitchcon-feels-growing-pains/874614/",
-        "https://www.digitalcommerce360.com/2026/11/13/asics-uses-ai-powered-drones-to-recover-misplaced-inventory-60-faster/",
-        "https://techcrunch.com/2026/11/13/chatgpts-new-wallet-lets-ai-agents-shop-and-check-out-for-you/",
-        "https://www.digitalcommerce360.com/2026/11/13/grubmarket-ai-agent/",
-        "https://openai.com/index/introducing-chatgpt-wallet"
-      ],
-      "content_dates": [
-        "2026-11-13"
-      ],
-      "sent_on_kst_date": "2026-11-15",
-      "selected_date": "2026-11-15",
-      "sent_at_kst": "2026-11-15T20:12:55.860182+09:00"
-    },
     {
       "fingerprint": "eff8877dd2f7db8d",
       "urls": [
@@ -683,6 +655,24 @@
       "sent_on_kst_date": "2026-11-28",
       "selected_date": "2026-11-28",
       "sent_at_kst": "2026-11-28T21:02:57.581778+09:00"
+    },
+    {
+      "fingerprint": "66903197402bcc63",
+      "urls": [
+        "https://www.practicalecommerce.com/future-commerce-ceo-on-ai-brands-trust",
+        "https://www.modernretail.co/podcasts/holiday-shopping-trends-tiktok-shop-ai-search-and-glitzy-celebrity-ads/?utm_campaign=modernretaildis&utm_medium=rss&utm_source=general-rss",
+        "https://www.practicalecommerce.com/lessons-from-ai-shopping-thus-far",
+        "https://www.modernretail.co/marketing/brands-and-retailers-are-taking-a-full-funnel-approach-to-reddit-holiday-advertising-this-bfcm/?utm_campaign=modernretaildis&utm_medium=rss&utm_source=general-rss",
+        "https://www.adweek.com/brand-marketing/for-macys-its-100th-thanksgiving-day-parade-is-about-so-much-more-than-balloons/"
+      ],
+      "content_dates": [
+        "2026-11-27",
+        "2026-11-28",
+        "2026-11-29"
+      ],
+      "sent_on_kst_date": "2026-11-29",
+      "selected_date": "2026-11-29",
+      "sent_at_kst": "2026-11-29T21:12:23.428110+09:00"
     }
   ]
 }
