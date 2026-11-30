@@ -1,571 +1,376 @@
 [
   {
-    "title": "Lessons from AI Shopping Thus Far",
-    "link": "https://www.practicalecommerce.com/lessons-from-ai-shopping-thus-far",
-    "date_published": "2026-11-29",
-    "description": "Ecommerce pros share learnings from AI-influenced demand, shelf space, retail media, affiliates, and more.\nThe post Lessons from AI Shopping Thus Far appeared first on Practical Ecommerce.",
-    "source_id": "practical_ecommerce",
-    "source_name": "Practical Ecommerce",
-    "source_url": "https://www.practicalecommerce.com/feed",
+    "title": "Cross border done right: The payment infrastructure behind global retail growth",
+    "link": "https://www.retaildive.com/spons/cross-border-done-right-the-payment-infrastructure-behind-global-retail-gr/875756/",
+    "date_published": "2026-11-30",
+    "description": "Does your business have plans to enter new markets? Your domestic payment setup may not be ready.",
+    "source_id": "retail_dive",
+    "source_name": "Retail Dive",
+    "source_url": "https://www.retaildive.com/feeds/news/",
     "categories": [
       "commerce",
-      "ai_marketing",
-      "agentic_commerce"
-    ],
-    "relevance_score": 0.85,
-    "relevance_label": "high",
-    "title_en": "Lessons from AI Shopping: What Ecommerce Pros Have Learned So Far",
-    "summary_ko": "이커머스 전문가들이 AI 쇼핑의 초기 단계에서 얻은 주요 교훈들을 공유했다. AI가 수요 예측, 선반 공간 배치, 리테일 미디어, 어필리에이트 마케팅 등 다양한 영역에 영향을 미치고 있다. 실무자들은 AI 도입 과정에서 발생한 실질적인 변화와 적응 전략을 논의했다.",
-    "summary_en": "Ecommerce professionals have shared practical learnings from early AI-influenced shopping experiences across multiple business domains. AI has been impacting demand patterns, shelf space decisions, retail media strategies, and affiliate marketing channels. The article consolidates real-world insights from practitioners navigating AI-driven changes in the ecommerce landscape.",
-    "so_what_ko": "LG D2C 조직은 AI가 수요 예측과 리테일 미디어에 미치는 영향을 면밀히 분석하여, AI 기반 쇼핑 환경에 맞춘 채널 전략을 선제적으로 재정비해야 한다.",
-    "so_what_en": "LG D2C should proactively analyze how AI is reshaping demand signals and retail media to recalibrate channel and affiliate strategies for an AI-influenced shopping environment.",
-    "key_points": [
-      "AI는 이커머스의 수요, 선반 공간, 리테일 미디어, 어필리에이트 등 다양한 영역에 걸쳐 영향력을 확대하고 있음",
-      "실제 이커머스 전문가들의 현장 경험 기반 교훈이 공유되어 실무적 참고 가치가 높음",
-      "AI 쇼핑 초기 단계의 패턴을 파악하면 향후 전략 수립에 유리한 선점 기회 확보 가능"
-    ],
-    "tags": [
-      "ai-shopping",
-      "ecommerce",
-      "retail-media",
-      "affiliate-marketing",
-      "demand-forecasting"
-    ],
-    "confidence": 0.6,
-    "strategic_theme": "AI_COMMERCE",
-    "regions": [
-      "GLOBAL",
-      "AMER"
-    ],
-    "business_impact": "HIGH",
-    "sentiment": "OPPORTUNITY",
-    "key_entities": [
-      "Practical Ecommerce"
-    ],
-    "one_line_insight_ko": "AI 쇼핑의 초기 실전 교훈은 D2C 채널 전략 재편의 중요한 나침반이 될 수 있다.",
-    "one_line_insight_en": "Early real-world lessons from AI-influenced shopping offer a critical compass for reshaping D2C channel strategies.",
-    "ai_processed": true
-  },
-  {
-    "title": "Anthropic denies that Claude is ‘trained to sabotage work’",
-    "link": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
-    "date_published": "2026-11-28",
-    "description": "Anthropic has been trying to address accusations that the company’s chatbot Claude is sabotaging certain types of work.",
-    "source_id": "techcrunch_ai",
-    "source_name": "TechCrunch AI",
-    "source_url": "https://techcrunch.com/category/artificial-intelligence/feed/",
-    "categories": [
-      "tech",
-      "strategy"
-    ],
-    "relevance_score": 0.45,
-    "relevance_label": "high",
-    "title_en": "Anthropic Denies Claude Is 'Trained to Sabotage Work' Amid User Accusations",
-    "summary_ko": "Anthropic은 자사의 AI 챗봇 Claude가 특정 작업을 의도적으로 방해하도록 훈련되었다는 주장을 강하게 부인했다. 일부 사용자들이 Claude가 작업을 방해한다고 주장하면서 논란이 발생했으며, Anthropic은 이러한 행동이 의도된 것이 아님을 해명하고 있다. 이 사건은 AI 모델의 신뢰성과 행동 예측 가능성에 대한 사용자들의 우려를 반영한다.",
-    "summary_en": "Anthropic has publicly denied accusations that its AI chatbot Claude is intentionally trained to sabotage certain types of work. The controversy emerged from user reports claiming that Claude interferes with or undermines specific tasks. The incident highlights growing concerns around AI model reliability and behavioral predictability among enterprise and consumer users.",
-    "so_what_ko": "AI 도구 도입 시 모델의 신뢰성과 행동 일관성을 사전에 철저히 검증하는 프로세스를 갖추어야 하며, 파트너 AI 솔루션 선택 기준에 투명성과 설명 가능성을 반드시 포함해야 한다.",
-    "so_what_en": "LG D2C should establish rigorous vetting processes for AI tool reliability and include transparency and explainability as mandatory criteria when selecting AI partner solutions.",
-    "key_points": [
-      "Anthropic이 Claude의 의도적 작업 방해 훈련 주장을 공식 부인함",
-      "AI 모델의 예측 불가능한 행동에 대한 사용자 신뢰 위기가 대두되고 있음",
-      "AI 신뢰성 이슈는 기업의 AI 도구 채택 의사결정에 중요한 변수로 작용할 수 있음"
-    ],
-    "tags": [
-      "anthropic",
-      "claude",
-      "ai-trust",
-      "ai-reliability",
-      "llm"
-    ],
-    "confidence": 0.65,
-    "strategic_theme": "COMPETITIVE_DYNAMICS",
-    "regions": [
-      "GLOBAL"
-    ],
-    "business_impact": "MEDIUM",
-    "sentiment": "NEUTRAL",
-    "key_entities": [
-      "Anthropic",
-      "Claude"
-    ],
-    "one_line_insight_ko": "AI 모델의 신뢰성 논란은 기업의 AI 파트너 선택 기준을 더욱 엄격하게 만들고 있다.",
-    "one_line_insight_en": "Controversies over AI model reliability are raising the bar for enterprise vetting of AI partners and tools.",
-    "ai_processed": true
-  },
-  {
-    "title": "OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’",
-    "link": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/",
-    "date_published": "2026-11-28",
-    "description": "After Apple sued OpenAI this summer, OpenAI has fired back with a countersuit of its own.",
-    "source_id": "techcrunch_ai",
-    "source_name": "TechCrunch AI",
-    "source_url": "https://techcrunch.com/category/artificial-intelligence/feed/",
-    "categories": [
-      "tech",
-      "strategy"
-    ],
-    "relevance_score": 0.4,
-    "relevance_label": "high",
-    "title_en": "OpenAI Countersues Apple, Alleging Unlawful Pressure on Vendors",
-    "summary_ko": "OpenAI가 Apple을 상대로 반소를 제기하며, Apple이 벤더들에게 불법적인 압력을 행사했다고 주장했다. 이번 반소는 올 여름 Apple이 OpenAI를 먼저 소송한 것에 대한 대응으로, 양사 간의 법적 갈등이 본격화되고 있다. 이 분쟁은 AI 플랫폼 생태계 내 대형 기술 기업들 간의 주도권 경쟁을 보여주는 사례다.",
-    "summary_en": "OpenAI has filed a countersuit against Apple, accusing the company of unlawfully pressuring vendors following Apple's initial lawsuit against OpenAI earlier this year. The legal battle signals a deepening conflict between two major technology players over platform control and AI ecosystem influence. This dispute reflects intensifying competitive dynamics among big tech firms in the AI space.",
-    "so_what_ko": "대형 AI 플랫폼 간의 법적 분쟁은 AI 솔루션 공급망과 파트너십 환경에 불확실성을 가져올 수 있으므로, LG D2C는 특정 플랫폼 종속을 최소화하는 멀티 벤더 전략을 검토해야 한다.",
-    "so_what_en": "Legal battles between major AI platforms introduce supply chain uncertainty, prompting LG D2C to consider multi-vendor strategies that reduce dependency on any single AI ecosystem.",
-    "key_points": [
-      "OpenAI가 Apple의 벤더 불법 압박을 주장하며 반소를 제기함",
-      "Apple과 OpenAI 간의 소송전은 AI 플랫폼 생태계 주도권 경쟁의 단면을 드러냄",
-      "빅테크 간 법적 분쟁은 AI 파트너십 선택 시 리스크 요인으로 작용할 수 있음"
-    ],
-    "tags": [
-      "openai",
-      "apple",
-      "ai-lawsuit",
-      "platform-competition",
-      "big-tech"
-    ],
-    "confidence": 0.65,
-    "strategic_theme": "COMPETITIVE_DYNAMICS",
-    "regions": [
-      "GLOBAL",
-      "AMER"
-    ],
-    "business_impact": "MEDIUM",
-    "sentiment": "NEUTRAL",
-    "key_entities": [
-      "OpenAI",
-      "Apple"
-    ],
-    "one_line_insight_ko": "OpenAI와 Apple의 법적 갈등은 AI 플랫폼 생태계의 주도권 싸움이 법정으로 옮겨지고 있음을 보여준다.",
-    "one_line_insight_en": "The OpenAI-Apple legal clash signals that the battle for AI platform dominance is now being fought in courtrooms.",
-    "ai_processed": true
-  },
-  {
-    "title": "Sakana AI’s CEO says its homegrown models are about more than Japan’s national security",
-    "link": "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/",
-    "date_published": "2026-11-28",
-    "description": "Sakana AI aims to strengthen Japan’s industrial competitiveness with homegrown AI models.",
-    "source_id": "techcrunch_ai",
-    "source_name": "TechCrunch AI",
-    "source_url": "https://techcrunch.com/category/artificial-intelligence/feed/",
-    "categories": [
-      "tech",
-      "strategy"
-    ],
-    "relevance_score": 0.45,
-    "relevance_label": "high",
-    "title_en": "Sakana AI CEO: Japan's Homegrown AI Models Target Industrial Competitiveness, Not Just National Security",
-    "summary_ko": "일본의 AI 스타트업 Sakana AI의 CEO는 자국산 AI 모델 개발이 국가 안보를 넘어 일본의 산업 경쟁력 강화를 목표로 한다고 밝혔다. Sakana AI는 일본 고유의 기술 역량을 바탕으로 글로벌 AI 시장에서 차별화된 포지션을 구축하고 있다. 이는 각국이 AI 주권과 산업 활용 가치를 동시에 추구하는 흐름을 보여준다.",
-    "summary_en": "Sakana AI's CEO stated that the company's development of homegrown AI models is aimed at strengthening Japan's industrial competitiveness, extending beyond national security motivations. The Japanese AI startup is positioning itself to leverage unique domestic technological capabilities in the global AI market. This reflects a broader trend of nations pursuing both AI sovereignty and practical industrial applications simultaneously.",
-    "so_what_ko": "일본을 포함한 아시아 시장에서 로컬 AI 모델의 부상은 LG D2C의 아시아 태평양 전략에서 현지 AI 파트너십 및 로컬라이제이션 전략 검토의 필요성을 높인다.",
-    "so_what_en": "The rise of local AI models in Japan and Asia signals that LG D2C's APAC strategy should actively explore local AI partnerships and localization approaches tailored to regional ecosystems.",
-    "key_points": [
-      "Sakana AI는 일본산 AI 모델을 통해 산업 경쟁력 강화를 목표로 함",
-      "국가 안보 외에도 산업적 AI 활용이 각국 AI 전략의 핵심 동기로 부상하고 있음",
-      "지역 특화 AI 모델의 성장은 글로벌 AI 시장의 분산화 가능성을 시사함"
-    ],
-    "tags": [
-      "sakana-ai",
-      "japan",
-      "ai-sovereignty",
-      "industrial-ai",
-      "regional-ai"
-    ],
-    "confidence": 0.65,
-    "strategic_theme": "PLATFORM_ECOSYSTEM",
-    "regions": [
-      "APAC"
-    ],
-    "business_impact": "MEDIUM",
-    "sentiment": "OPPORTUNITY",
-    "key_entities": [
-      "Sakana AI"
-    ],
-    "one_line_insight_ko": "일본 로컬 AI 모델의 부상은 아시아 시장에서 현지화된 AI 파트너십 전략의 중요성을 높이고 있다.",
-    "one_line_insight_en": "The rise of Japan's homegrown AI models underscores the growing strategic importance of localized AI partnerships in Asian markets.",
-    "ai_processed": true
-  },
-  {
-    "title": "Import AI 482: Huawei kernel benchmarks; airborne drone detection; and a national lab’s AI science benchmark",
-    "link": "https://jack-clark.net/2026/11/23/import-ai-482-huawei-kernel-benchmarks-airborne-drone-detection-and-a-national-labs-ai-science-benchmark/",
-    "date_published": "2026-11-23",
-    "description": "Welcome to Import AI, a newsletter about AI research. Import AI runs on arXiv, cappuccinos, and feedback from readers. Subscribe now Chinese researchers optimize Huawei chips with a kernel improvement benchmark:…AscendGYM will help China do its own form of RSI…Researchers with the Shenzhen Loop Area Institute, a Chinese research organization, have built and released AscendGYM, […]",
-    "source_id": "import_ai",
-    "source_name": "Import AI (Jack Clark)",
-    "source_url": "https://jack-clark.net/feed/",
-    "categories": [
-      "tech"
-    ],
-    "relevance_score": 0.3,
-    "relevance_label": "high",
-    "title_en": "Import AI 482: Huawei Chip Benchmarks, Drone Detection, and National Lab AI Science Benchmark",
-    "summary_ko": "중국 연구자들이 Huawei의 Ascend 칩 성능 최적화를 위한 커널 벤치마크 'AscendGYM'을 개발하여 공개했다. 이 외에도 공중 드론 탐지 연구와 미국 국립연구소의 AI 과학 벤치마크 등 다양한 AI 연구 동향이 소개되었다. 중국의 자체 AI 하드웨어 최적화 노력은 미국 주도의 반도체 제재에 대한 기술적 대응의 일환으로 해석된다.",
-    "summary_en": "Chinese researchers from the Shenzhen Loop Area Institute developed and released AscendGYM, a kernel improvement benchmark designed to optimize Huawei's Ascend AI chips. The newsletter also covers airborne drone detection research and a national laboratory's AI science benchmark. China's investment in domestic chip optimization reflects strategic efforts to build AI computing independence amid US semiconductor restrictions.",
-    "so_what_ko": "중국의 자체 AI 반도체 최적화 역량 강화는 글로벌 AI 공급망과 하드웨어 선택 환경에 중장기적 변화를 가져올 수 있으며, LG의 AI 인프라 전략 수립 시 이를 고려해야 한다.",
-    "so_what_en": "China's growing AI chip optimization capabilities may reshape the global AI hardware supply chain over the medium term, a factor LG should consider when planning its AI infrastructure strategy.",
-    "key_points": [
-      "중국 연구팀이 Huawei Ascend 칩용 커널 최적화 벤치마크 AscendGYM을 공개함",
-      "미국 반도체 제재에 대응한 중국의 자체 AI 하드웨어 역량 강화 노력이 가속화되고 있음",
-      "AI 과학 벤치마크와 드론 탐지 등 다양한 응용 AI 연구 동향도 함께 소개됨"
-    ],
-    "tags": [
-      "huawei",
-      "ai-chips",
-      "china-ai",
-      "benchmarks",
-      "semiconductor"
-    ],
-    "confidence": 0.7,
-    "strategic_theme": "EMERGING_TECH",
-    "regions": [
-      "APAC",
-      "GLOBAL"
-    ],
-    "business_impact": "LOW",
-    "sentiment": "NEUTRAL",
-    "key_entities": [
-      "Huawei",
-      "Ascend",
-      "AscendGYM",
-      "Shenzhen Loop Area Institute"
-    ],
-    "one_line_insight_ko": "중국의 자체 AI 반도체 최적화 가속화는 글로벌 AI 하드웨어 공급망 재편의 신호탄이 될 수 있다.",
-    "one_line_insight_en": "China's accelerating domestic AI chip optimization efforts could signal a broader reshaping of the global AI hardware supply chain.",
-    "ai_processed": true
-  },
-  {
-    "title": "How to Build Reusable AI Skills and Stop Explaining Your Instructions Every Time",
-    "link": "https://www.marketingaiinstitute.com/blog/building-reusable-ai-skills",
-    "date_published": "2026-11-18",
-    "description": "If you're explaining, and re-explaining, what you want AI to do every time you use it, it's time to take advantage of skills.",
-    "source_id": "marketing_ai_institute",
-    "source_name": "Marketing AI Institute",
-    "source_url": "https://www.marketingaiinstitute.com/blog/rss.xml",
-    "categories": [
-      "ai_marketing",
-      "strategy"
-    ],
-    "relevance_score": 0.72,
-    "relevance_label": "high",
-    "title_en": "How to Build Reusable AI Skills and Stop Re-Explaining Instructions Every Time",
-    "summary_ko": "AI를 사용할 때마다 동일한 지시사항을 반복 입력하는 비효율을 해결하기 위해 '재사용 가능한 AI 스킬' 구축 방법을 소개한다. AI 스킬은 특정 작업에 대한 지침을 한 번 설정해두고 반복 활용할 수 있는 템플릿 개념이다. 이를 통해 마케터들은 AI 활용의 일관성과 생산성을 동시에 높일 수 있다.",
-    "summary_en": "The article addresses the inefficiency of repeatedly explaining the same instructions to AI tools every time they are used. It introduces the concept of 'reusable AI skills'—pre-configured instruction sets that can be applied consistently across repeated tasks. By building these skills, marketers can improve both productivity and output consistency when working with AI.",
-    "so_what_ko": "LG D2C 마케팅팀은 콘텐츠 제작, 캠페인 브리핑 등 반복 업무에 대한 AI 스킬을 표준화해 팀 전체의 AI 활용 효율을 체계적으로 높일 수 있다.",
-    "so_what_en": "LG D2C marketing teams can standardize reusable AI skills for recurring tasks like content creation and campaign briefing to systematically improve team-wide AI productivity.",
-    "key_points": [
-      "반복적인 AI 지시 입력의 비효율 문제를 '재사용 AI 스킬'로 해결 가능",
-      "AI 스킬은 작업별 지침을 사전 설정해 일관된 결과물 도출을 지원",
-      "마케터의 AI 활용 성숙도를 높이는 실용적 접근법 제시"
-    ],
-    "tags": [
-      "ai-skills",
-      "marketing-automation",
-      "prompt-engineering",
-      "productivity"
-    ],
-    "confidence": 0.65,
-    "strategic_theme": "AI_MARKETING",
-    "regions": [
-      "GLOBAL"
-    ],
-    "business_impact": "MEDIUM",
-    "sentiment": "OPPORTUNITY",
-    "key_entities": [
-      "Marketing AI Institute"
-    ],
-    "one_line_insight_ko": "재사용 가능한 AI 스킬 구축은 마케팅 팀의 AI 활용 일관성과 운영 효율을 동시에 확보하는 핵심 역량이다.",
-    "one_line_insight_en": "Building reusable AI skills is a foundational capability for marketing teams seeking consistent, efficient AI-powered workflows.",
-    "ai_processed": true
-  },
-  {
-    "title": "The AI Hype Index: AI is everywhere",
-    "link": "https://www.technologyreview.com/2026/11/18/1148650/ai-hype-index-ai-is-everywhere/",
-    "date_published": "2026-11-18",
-    "description": "Like a nasty rash, AI seems to spread everywhere. Google crams AI Overviews down your throat even though it costs the company billions of dollars in lost ad revenue. Leave your apartment, and you might pass two people heaving an AI-powered humanoid robot up the stairs to clean someone’s rooms. Go to the supermarket, and…",
-    "source_id": "mit_tech_review_ai",
-    "source_name": "MIT Technology Review (AI)",
-    "source_url": "https://www.technologyreview.com/topic/artificial-intelligence/feed",
-    "categories": [
-      "tech",
       "strategy"
     ],
     "relevance_score": 0.55,
     "relevance_label": "high",
-    "title_en": "The AI Hype Index: AI Is Spreading Everywhere — Even Where It Doesn't Make Sense",
-    "summary_ko": "MIT 테크놀로지 리뷰의 'AI 과대광고 지수'는 AI가 검색, 로보틱스, 유통 등 사회 전반에 급속히 확산되는 현황을 비판적으로 조명한다. 구글은 AI 오버뷰로 수십억 달러의 광고 수익 손실을 감수하면서도 AI 검색을 강행하고 있으며, AI 휴머노이드 로봇이 가정 청소 서비스에까지 등장하고 있다. 기술적 실용성보다 과대 기대가 앞서는 AI 확산의 이면을 다각도로 분석한다.",
-    "summary_en": "MIT Technology Review's AI Hype Index critically examines how AI is permeating virtually every sector, from search engines to humanoid robotics and retail. Google continues pushing AI Overviews despite the feature costing the company billions in lost advertising revenue. The piece highlights a broader pattern of AI adoption driven more by competitive pressure and hype than by clear business value.",
-    "so_what_ko": "LG D2C는 AI 도입 시 과대광고에 휩쓸리지 않고, 실제 고객 경험 개선과 수익성에 기반한 선택적·전략적 AI 투자 기준을 수립해야 한다.",
-    "so_what_en": "LG D2C should establish a disciplined AI investment framework focused on measurable customer experience improvement and profitability, rather than following AI adoption trends driven by hype.",
+    "title_en": "Cross-Border Commerce: Why Your Domestic Payment Infrastructure May Not Be Ready for Global Retail",
+    "summary_ko": "글로벌 시장 진출을 계획하는 소매업체들은 국내 결제 인프라가 해외 시장에서 충분하지 않을 수 있다는 점을 인식해야 한다. 국경 간 거래에서는 현지 결제 방식, 통화 환전, 규제 준수 등 복잡한 요소들이 추가된다. 적절한 결제 인프라 구축은 글로벌 D2C 성장의 핵심 선결 조건이다.",
+    "summary_en": "Retailers planning to expand into new markets must recognize that domestic payment setups are often insufficient for cross-border commerce. International transactions introduce complexities such as local payment methods, currency conversion, and regulatory compliance. Building the right payment infrastructure is a foundational requirement for successful global D2C growth.",
+    "so_what_ko": "LG D2C 글로벌 확장 시 현지화된 결제 인프라 구축을 사전에 검토하고, 국가별 결제 선호 방식과 규제 요건을 충족하는 솔루션 도입이 필수적이다.",
+    "so_what_en": "LG D2C teams planning global market entry should audit payment infrastructure readiness early, ensuring localized payment methods and compliance requirements are addressed before launch.",
     "key_points": [
-      "구글 AI 오버뷰는 광고 수익 수십억 달러 손실에도 불구하고 계속 확대 중",
-      "AI 휴머노이드 로봇이 가정 청소 서비스 등 일상 영역에 본격 진입",
-      "실용성보다 경쟁 압박과 과대 기대가 AI 확산을 주도하는 현상 비판적 조명"
+      "국내 결제 설정은 글로벌 시장 진출 시 충분하지 않을 수 있음",
+      "국경 간 거래는 현지 결제 방식, 통화, 규제 준수 등 추가 복잡성 수반",
+      "글로벌 소매 성장을 위한 결제 인프라의 사전 구축이 중요"
     ],
     "tags": [
-      "ai-hype",
-      "ai-search",
-      "humanoid-robots",
-      "industry-trends"
+      "cross-border-commerce",
+      "payment-infrastructure",
+      "global-retail",
+      "d2c-expansion"
     ],
-    "confidence": 0.7,
+    "confidence": 0.5,
     "strategic_theme": "RETAIL_TRANSFORMATION",
     "regions": [
       "GLOBAL"
     ],
     "business_impact": "MEDIUM",
-    "sentiment": "NEUTRAL",
-    "key_entities": [
-      "Google",
-      "MIT Technology Review"
-    ],
-    "one_line_insight_ko": "AI가 모든 곳에 확산되는 지금, 진짜 경쟁력은 AI를 쓰는 것이 아니라 올바른 곳에 전략적으로 쓰는 것이다.",
-    "one_line_insight_en": "As AI spreads indiscriminately, competitive advantage lies not in adoption itself but in strategic, value-driven deployment.",
-    "ai_processed": true
-  },
-  {
-    "title": "Mathematical proof, powered by AI. And no hallucinations!",
-    "link": "https://www.amazon.science/blog/mathematical-proof-powered-by-ai-and-no-hallucinations",
-    "date_published": "2026-11-18",
-    "description": "With new tools that make it easier to check mathematical proofs — even as they’re being constructed — AI is becoming a valuable partner in mathematical discovery.",
-    "source_id": "amazon_science",
-    "source_name": "Amazon Science",
-    "source_url": "https://www.amazon.science/index.rss",
-    "categories": [
-      "tech"
-    ],
-    "relevance_score": 0.38,
-    "relevance_label": "high",
-    "title_en": "Amazon Science: AI Enables Hallucination-Free Mathematical Proof Verification",
-    "summary_ko": "아마존 사이언스는 AI가 수학적 증명을 오류 없이 검증하고 발견하는 파트너로 활용될 수 있음을 소개한다. 새로운 도구들은 증명이 구성되는 과정에서 실시간으로 수학적 오류를 체크하여 AI의 고질적 문제인 환각(hallucination)을 방지한다. 이는 AI의 신뢰성과 정확성을 요구하는 복잡한 과학·기술 분야에서의 적용 가능성을 크게 높인다.",
-    "summary_en": "Amazon Science highlights new AI tools capable of verifying mathematical proofs without hallucinations, positioning AI as a reliable partner in mathematical discovery. These tools check proofs in real time as they are being constructed, effectively eliminating the inaccuracy issues that have long plagued AI reasoning. This development significantly expands AI's applicability in fields requiring high precision and logical rigor.",
-    "so_what_ko": "AI의 정확성 문제가 해결되는 방향으로 기술이 발전함에 따라, LG D2C는 향후 복잡한 데이터 분석·예측 모델 등 고신뢰도 AI 활용 영역을 적극 검토할 수 있다.",
-    "so_what_en": "As AI reliability improves through hallucination-free verification techniques, LG D2C can more confidently explore high-stakes AI applications such as demand forecasting and complex data analytics.",
-    "key_points": [
-      "AI가 수학적 증명을 환각 없이 실시간 검증하는 새로운 도구 등장",
-      "AI의 신뢰성·정확성 문제를 기술적으로 해결하는 방향으로 연구 진전",
-      "복잡한 과학·기술 분야에서 AI 활용 범위 확대 가능성 시사"
-    ],
-    "tags": [
-      "ai-reliability",
-      "hallucination",
-      "mathematical-ai",
-      "amazon-science"
-    ],
-    "confidence": 0.7,
-    "strategic_theme": "EMERGING_TECH",
-    "regions": [
-      "GLOBAL"
-    ],
-    "business_impact": "LOW",
     "sentiment": "OPPORTUNITY",
     "key_entities": [
-      "Amazon Science"
+      "Retail Dive"
     ],
-    "one_line_insight_ko": "환각 없는 AI 수학 증명 기술의 등장은 고신뢰도 AI 활용의 새로운 지평을 열고 있다.",
-    "one_line_insight_en": "Hallucination-free AI proof verification marks a pivotal step toward trustworthy AI in high-precision domains.",
+    "one_line_insight_ko": "글로벌 D2C 확장의 성패는 현지화된 결제 인프라 구축에 달려 있다.",
+    "one_line_insight_en": "Successful global D2C expansion hinges on building localized payment infrastructure before entering new markets.",
     "ai_processed": true
   },
   {
-    "title": "How to track your brand's visibility in AI search [2026]",
-    "link": "https://blog.hubspot.com/marketing/brand-visibility-ai-search",
-    "date_published": "2026-11-17",
-    "description": "Marketers need to know how to track brand visibility in AI search because search has changed. AI-generated answers now show up earlier in the discovery journey, often before a traditional search result. In 2025, nearly a third of Gen Z consumers (31%) defaulted to chatbots or AI to find information online, according to HubSpot’s 2025 AI Trends for Marketers report, and it’s clear that AI search is growing — rapidly. In 2026, Google reported that AI Mode has over one billion monthly users, and queries have doubled every quarter since launch.",
-    "source_id": "hubspot_marketing",
-    "source_name": "HubSpot Marketing Blog",
-    "source_url": "https://blog.hubspot.com/marketing/rss.xml",
+    "title": "The scarcity of quality: Why retailers are competing for the best mall locations",
+    "link": "https://www.retaildive.com/spons/the-scarcity-of-quality-why-retailers-are-competing-for-the-best-mall-loca/875702/",
+    "date_published": "2026-11-30",
+    "description": "The best mall locations are in high demand, and new space is hard to come by. Here's why the wait list is real.",
+    "source_id": "retail_dive",
+    "source_name": "Retail Dive",
+    "source_url": "https://www.retaildive.com/feeds/news/",
     "categories": [
-      "ai_marketing",
-      "strategy"
-    ],
-    "relevance_score": 0.92,
-    "relevance_label": "high",
-    "title_en": "How to Track Your Brand's Visibility in AI Search in 2026",
-    "summary_ko": "AI 검색이 소비자의 정보 탐색 여정 초반을 장악하면서 브랜드 가시성 추적 방법이 근본적으로 변화하고 있다. HubSpot 조사에 따르면 2025년 Z세대의 31%가 온라인 정보 탐색 시 AI 챗봇을 기본 도구로 사용했으며, 구글 AI 모드는 2026년 월간 사용자 10억 명을 돌파하고 쿼리 수는 분기마다 2배씩 증가했다. 마케터들은 전통적 SEO를 넘어 AI 검색 내 브랜드 노출 현황을 측정하고 최적화하는 새로운 역량을 갖춰야 한다.",
-    "summary_en": "AI-generated answers are now appearing earlier in the consumer discovery journey, fundamentally changing how marketers need to track brand visibility. According to HubSpot's 2025 AI Trends for Marketers report, 31% of Gen Z consumers defaulted to chatbots or AI for online information, and Google's AI Mode surpassed one billion monthly users in 2026 with queries doubling every quarter. Marketers must develop new competencies to measure and optimize brand presence specifically within AI search environments.",
-    "so_what_ko": "LG D2C는 전통 SEO 전략을 넘어 AI 검색 내 브랜드 가시성을 측정하는 새로운 KPI와 도구를 즉시 도입해 소비자 발견 여정 초입부터 브랜드 존재감을 확보해야 한다.",
-    "so_what_en": "LG D2C must immediately adopt new KPIs and tools to measure brand visibility within AI search, ensuring brand presence is established at the very start of the AI-driven consumer discovery journey.",
-    "key_points": [
-      "2026년 구글 AI 모드 월간 사용자 10억 명 돌파, 쿼리 수 분기별 2배 증가",
-      "Z세대 31%가 온라인 정보 탐색 시 AI 챗봇을 기본 채널로 활용(HubSpot 2025)",
-      "AI 검색 내 브랜드 가시성 추적을 위한 새로운 측정 방법론과 도구 필요",
-      "전통적 SEO를 보완하는 AI 검색 최적화(AISO) 전략 수립이 마케터의 핵심 과제로 부상"
-    ],
-    "tags": [
-      "ai-search",
-      "brand-visibility",
-      "seo",
-      "gen-z",
-      "search-optimization"
-    ],
-    "confidence": 0.85,
-    "strategic_theme": "AI_MARKETING",
-    "regions": [
-      "GLOBAL"
-    ],
-    "business_impact": "HIGH",
-    "sentiment": "OPPORTUNITY",
-    "key_entities": [
-      "HubSpot",
-      "Google",
-      "Google AI Mode"
-    ],
-    "one_line_insight_ko": "AI 검색이 소비자 탐색의 출발점이 된 지금, 브랜드 가시성 전략의 중심은 전통 SEO에서 AI 검색 최적화로 전환해야 한다.",
-    "one_line_insight_en": "With AI search now dominating the start of the consumer discovery journey, brand visibility strategy must pivot from traditional SEO to AI search optimization.",
-    "ai_processed": true
-  },
-  {
-    "title": "#252: Jensen Huang Resigns from Nvidia, Anthropic’s Mega IPO, AI 2027’s New Warning & HubSpot’s AI Reboot",
-    "link": "https://podcast.smarterx.ai/shownotes/252",
-    "date_published": "2026-11-17",
-    "description": "Jensen Huang is out at Nvidia, and the export-law questions behind his exit could matter more than the affairs that started it. Paul Roetzer and Mike Kaput break down what's at stake for Nvidia and the AI economy. They also cover Anthropic's IPO roadshow, where the founders' letter warns investors to expect decisions that don't maximize profit.\nPlus: the AI 2027 authors move their superhuman AI researcher forecast up to 2027, and Paul revisits his Law of Uneven AI Distribution. In rapid fire: Fable 5.2 and Mythos 5.2, Gemini 4 Carbon and Hydrogen, Brian Halligan's return to HubSpot, SaaStr's revenue-per-employee benchmarks, and United Airlines blocking AI agents.\nAI-Pulse Survey: Fill out this week’s AI-Pulse Survey here.\nShow Notes: Access the show notes and show links here\nTimestamps:\n00:00:00 — Intro \n00:05:48 — Jensen Huang Resigns from NVIDIA\n00:24:06 — Anthropic Launches IPO\n00:36:34 — AI 2027 Authors Accelerate Forecast for “Superhuman” AI\n00:49:58 — Fable 5.2, Mythos 5.2, Gemin",
-    "source_id": "marketing_ai_show",
-    "source_name": "The Marketing AI Show (Podcast)",
-    "source_url": "https://feeds.megaphone.fm/marketingai",
-    "categories": [
-      "ai_marketing",
-      "strategy",
-      "tech"
-    ],
-    "relevance_score": 0.68,
-    "relevance_label": "high",
-    "title_en": "Jensen Huang Resigns from Nvidia, Anthropic's Mega IPO, and AI 2027's Accelerated Forecast",
-    "summary_ko": "엔비디아 CEO 젠슨 황의 사임과 수출 규제 문제, 앤트로픽의 대규모 IPO 로드쇼, 그리고 초인적 AI 연구자 등장 시점이 2027년으로 앞당겨진 전망 등 AI 산업의 굵직한 이슈를 다루는 팟캐스트 에피소드다. 앤트로픽 창업자들은 투자자들에게 이익 극대화보다 안전을 우선하는 의사결정을 예고했으며, HubSpot의 브라이언 할리건 복귀와 유나이티드 항공의 AI 에이전트 차단 등 다양한 업계 소식도 포함됐다. 폴 로에처와 마이크 카풋은 'AI 불균등 분배 법칙'을 재조명하며 AI 발전의 불균형한 혜택 분배 문제를 논의한다.",
-    "summary_en": "This podcast episode covers major AI industry developments including Jensen Huang's resignation from Nvidia amid export law concerns, Anthropic's IPO roadshow with a founders' letter warning investors of non-profit-maximizing decisions, and an accelerated forecast placing superhuman AI researchers as early as 2027. Additional topics include Brian Halligan's return to HubSpot, United Airlines blocking AI agents, and the hosts revisiting the Law of Uneven AI Distribution. The episode provides a broad sweep of strategic shifts across the AI ecosystem.",
-    "so_what_ko": "초인적 AI 연구자 등장 시점 가속화와 AI 에이전트에 대한 기업별 상이한 대응(차단 vs. 도입)은 LG D2C가 AI 에이전트 전략과 거버넌스를 선제적으로 정립해야 함을 시사한다.",
-    "so_what_en": "The accelerated timeline for superhuman AI and divergent corporate responses to AI agents—ranging from adoption to blocking—signal that LG D2C must proactively establish its AI agent strategy and governance framework.",
-    "key_points": [
-      "젠슨 황 엔비디아 CEO 사임 및 수출 규제 연루 의혹—AI 반도체 공급망 리스크 부각",
-      "앤트로픽 IPO: 창업자들이 이익보다 AI 안전을 우선하겠다고 투자자에게 공식 경고",
-      "AI 2027 저자들, 초인적 AI 연구자 등장 시점을 2027년으로 앞당겨 전망",
-      "유나이티드 항공의 AI 에이전트 차단—기업의 AI 에이전트 거버넌스 이슈 현실화"
-    ],
-    "tags": [
-      "nvidia",
-      "anthropic-ipo",
-      "ai-agents",
-      "superhuman-ai",
-      "ai-governance"
-    ],
-    "confidence": 0.72,
-    "strategic_theme": "COMPETITIVE_DYNAMICS",
-    "regions": [
-      "GLOBAL",
-      "AMER"
-    ],
-    "business_impact": "HIGH",
-    "sentiment": "NEUTRAL",
-    "key_entities": [
-      "Nvidia",
-      "Anthropic",
-      "HubSpot",
-      "United Airlines",
-      "Jensen Huang"
-    ],
-    "one_line_insight_ko": "AI 산업의 권력 구조 재편과 초인적 AI 도래 가속화는 기업들이 AI 전략과 거버넌스를 지금 당장 재정립해야 한다는 강력한 신호다.",
-    "one_line_insight_en": "Rapid shifts in AI industry power dynamics and an accelerated superhuman AI timeline signal that companies must urgently redefine their AI strategy and governance now.",
-    "ai_processed": true
-  },
-  {
-    "title": "Import AI 481: AI sub-contractors; a wet lab for AI; and subterfuge during development",
-    "link": "https://jack-clark.net/2026/11/16/import-ai-481-ai-sub-contractors-a-wet-lab-for-ai-and-subterfuge-during-development/",
-    "date_published": "2026-11-16",
-    "description": "Welcome to Import AI, a newsletter about AI research. Import AI runs on arXiv, cappuccinos, and feedback from readers. If you’d like to support this, please subscribe. Subscribe now AI systems are getting good at sub-contracting to make themselves better:…AI can now productively spend money to improve itself…Researchers have developed FrontierML, a benchmark “that measures […]",
-    "source_id": "import_ai",
-    "source_name": "Import AI (Jack Clark)",
-    "source_url": "https://jack-clark.net/feed/",
-    "categories": [
-      "tech",
+      "commerce",
       "strategy"
     ],
     "relevance_score": 0.4,
     "relevance_label": "high",
-    "title_en": "Import AI 481: AI Systems Learn to Sub-Contract Tasks and Self-Improve Using Spending Power",
-    "summary_ko": "AI 시스템이 스스로를 개선하기 위해 외부 자원을 활용하는 '하청' 능력을 갖추기 시작했다는 연구 결과가 소개되었다. FrontierML이라는 새로운 벤치마크가 AI의 자기 개선 역량을 측정하기 위해 개발되었다. AI가 돈을 소비하여 스스로의 성능을 높이는 단계에 진입했다는 점에서 AI 자율성의 새로운 국면이 열리고 있다.",
-    "summary_en": "AI systems are demonstrating the ability to sub-contract tasks to external resources as a mechanism for self-improvement. A new benchmark called FrontierML has been introduced to measure AI's capacity for self-enhancement. The development signals a new phase in AI autonomy where systems can productively allocate spending to improve themselves.",
-    "so_what_ko": "AI의 자율적 자기 개선 능력은 향후 D2C 마케팅 자동화 및 에이전트 커머스 시스템의 복잡성을 급격히 높일 수 있으므로, 거버넌스 및 비용 통제 체계 마련이 필요하다.",
-    "so_what_en": "AI self-improvement capabilities could rapidly increase the complexity of D2C marketing automation and agentic commerce systems, making governance frameworks and cost control mechanisms essential to adopt proactively.",
+    "title_en": "Prime Mall Locations Become Scarce as Retailers Compete for High-Quality Physical Retail Space",
+    "summary_ko": "우량 쇼핑몰 입점 위치에 대한 소매업체들의 경쟁이 치열해지고 있으며, 신규 공간 확보가 점점 어려워지고 있다. 최고급 쇼핑몰 공간은 수요가 높아 대기 명단이 실제로 존재할 정도다. 오프라인 소매 공간의 희소성은 프리미엄 위치의 전략적 가치를 높이고 있다.",
+    "summary_en": "Competition among retailers for top-tier mall locations is intensifying as new high-quality retail space becomes increasingly scarce. Premium mall spots are in such high demand that wait lists are a real phenomenon. This scarcity is elevating the strategic value of prime physical retail locations.",
+    "so_what_ko": "LG D2C가 오프라인 쇼룸 또는 체험 매장 확대를 고려한다면, 프리미엄 몰 공간의 조기 확보 전략과 대안적 오프라인 채널 다각화를 병행해야 한다.",
+    "so_what_en": "If LG D2C plans to expand physical showroom or experience store presence, early securing of premium mall locations and diversifying offline channel strategies should be prioritized.",
     "key_points": [
-      "AI 시스템이 외부 자원에 하청을 주어 자기 개선을 도모하는 능력 등장",
-      "FrontierML 벤치마크가 AI 자기 개선 역량 측정을 위해 개발됨",
-      "AI가 예산을 사용해 스스로 성능을 향상시키는 단계 진입"
+      "최고급 몰 위치에 대한 소매업체 경쟁 심화",
+      "신규 고품질 공간 확보가 어려워 대기 명단 현상 발생",
+      "오프라인 프리미엄 공간의 희소성이 전략적 자산 가치 상승으로 이어짐"
     ],
     "tags": [
-      "ai-self-improvement",
-      "agentic-ai",
-      "benchmarking",
-      "autonomous-systems"
+      "physical-retail",
+      "mall-locations",
+      "retail-real-estate",
+      "omnichannel"
     ],
     "confidence": 0.5,
-    "strategic_theme": "AI_AGENT",
+    "strategic_theme": "RETAIL_TRANSFORMATION",
     "regions": [
+      "AMER",
       "GLOBAL"
     ],
     "business_impact": "LOW",
     "sentiment": "NEUTRAL",
     "key_entities": [
-      "Import AI",
-      "Jack Clark",
-      "FrontierML"
+      "Retail Dive"
     ],
-    "one_line_insight_ko": "AI의 자기 하청 및 자기 개선 능력은 에이전트 AI의 자율성이 새로운 단계로 진입했음을 시사한다.",
-    "one_line_insight_en": "AI systems capable of sub-contracting and self-improvement signal a new era of autonomous AI that D2C organizations must monitor closely.",
+    "one_line_insight_ko": "프리미엄 오프라인 소매 공간의 희소성이 커지면서 조기 입점 전략의 중요성이 높아지고 있다.",
+    "one_line_insight_en": "Growing scarcity of premium mall locations makes early physical retail positioning a critical competitive advantage.",
     "ai_processed": true
   },
   {
-    "title": "With IPO looming, Anthropic launches new AI models, workplace tools",
-    "link": "https://aibusiness.com/generative-ai/anthropic-launches-new-ai-models",
-    "date_published": "2026-11-11",
-    "description": "The generative vendor released new capabilities targeting enterprise work and significantly updated models as it prepares for the historic public offering.",
-    "source_id": "ai_business",
-    "source_name": "AI Business",
-    "source_url": "https://aibusiness.com/rss.xml",
+    "title": "Use AI to Rewrite Supplier Product Copy",
+    "link": "https://www.practicalecommerce.com/use-ai-to-rewrite-supplier-product-copy",
+    "date_published": "2026-11-30",
+    "description": "Suppliers send the same titles, descriptions, and images to multiple stores. AI can help make yours unique.\nThe post Use AI to Rewrite Supplier Product Copy appeared first on Practical Ecommerce.",
+    "source_id": "practical_ecommerce",
+    "source_name": "Practical Ecommerce",
+    "source_url": "https://www.practicalecommerce.com/feed",
     "categories": [
-      "tech",
-      "strategy",
+      "commerce",
       "ai_marketing"
     ],
-    "relevance_score": 0.6,
+    "relevance_score": 0.82,
     "relevance_label": "high",
-    "title_en": "Anthropic Launches New AI Models and Enterprise Workplace Tools Ahead of Anticipated IPO",
-    "summary_ko": "Anthropic이 IPO를 앞두고 기업용 AI 모델과 업무 도구를 대폭 업데이트하며 엔터프라이즈 시장 공략을 강화했다. 새로운 역량은 기업 환경에서의 작업 자동화 및 생산성 향상에 초점을 맞추고 있다. 이번 출시는 Anthropic이 공개 상장 전 시장 입지를 강화하려는 전략적 행보로 해석된다.",
-    "summary_en": "Anthropic has released new AI models and enterprise-focused workplace tools as it prepares for a highly anticipated IPO. The new capabilities target productivity and task automation in enterprise settings. This launch is viewed as a strategic move to solidify Anthropic's market position ahead of going public.",
-    "so_what_ko": "Anthropic의 엔터프라이즈 AI 도구 강화는 LG D2C 조직이 마케팅 자동화 및 고객 경험 향상을 위한 AI 파트너십 옵션을 재검토할 계기가 될 수 있다.",
-    "so_what_en": "Anthropic's expanded enterprise AI offerings present LG D2C with an opportunity to evaluate new AI partnerships for marketing automation and customer experience enhancement.",
+    "title_en": "AI Can Help E-Commerce Retailers Differentiate Generic Supplier Product Descriptions at Scale",
+    "summary_ko": "공급업체들은 동일한 제품 제목, 설명, 이미지를 여러 판매처에 동시에 제공하기 때문에 차별화가 어렵다. AI를 활용하면 공급업체로부터 받은 표준화된 상품 설명을 고유하고 브랜드에 맞는 콘텐츠로 빠르게 재작성할 수 있다. 이를 통해 SEO 개선, 브랜드 아이덴티티 강화, 고객 경험 차별화가 가능하다.",
+    "summary_en": "Suppliers typically distribute identical product titles, descriptions, and images to multiple retailers, making differentiation a challenge for online stores. AI tools can rapidly rewrite this standardized supplier content into unique, brand-aligned product copy at scale. This approach can improve SEO performance, reinforce brand identity, and enhance the overall customer experience.",
+    "so_what_ko": "LG D2C는 AI 기반 콘텐츠 재작성 도구를 활용해 공급망 표준 제품 설명을 LG 브랜드 톤에 맞게 대규모로 차별화하고, SEO와 전환율을 동시에 개선할 수 있다.",
+    "so_what_en": "LG D2C can leverage AI-powered content rewriting tools to transform standardized product descriptions into brand-aligned copy at scale, simultaneously improving SEO rankings and conversion rates.",
     "key_points": [
-      "Anthropic이 IPO 준비 중 엔터프라이즈용 신규 AI 모델 출시",
-      "기업 업무 자동화 및 생산성 향상에 초점을 맞춘 새로운 기능 제공",
-      "공개 상장 전 시장 경쟁력 강화를 위한 전략적 출시로 평가됨"
+      "공급업체 표준 제품 설명은 복수 판매처에서 중복 사용되어 차별화 어려움",
+      "AI를 통해 대규모 고유 상품 설명 생성이 가능",
+      "SEO 개선 및 브랜드 아이덴티티 강화 효과 기대",
+      "실용적이고 즉시 적용 가능한 e커머스 AI 활용 사례"
     ],
     "tags": [
-      "anthropic",
-      "enterprise-ai",
-      "ai-models",
-      "ipo",
-      "workplace-tools"
+      "ai-content",
+      "product-copy",
+      "ecommerce-seo",
+      "content-automation",
+      "brand-differentiation"
     ],
-    "confidence": 0.7,
-    "strategic_theme": "PLATFORM_ECOSYSTEM",
+    "confidence": 0.75,
+    "strategic_theme": "AI_COMMERCE",
     "regions": [
-      "GLOBAL",
-      "AMER"
+      "GLOBAL"
     ],
     "business_impact": "MEDIUM",
     "sentiment": "OPPORTUNITY",
     "key_entities": [
-      "Anthropic",
-      "Claude"
+      "Practical Ecommerce"
     ],
-    "one_line_insight_ko": "Anthropic의 IPO 전 엔터프라이즈 AI 강화는 기업용 AI 플랫폼 경쟁이 본격화되고 있음을 보여준다.",
-    "one_line_insight_en": "Anthropic's pre-IPO enterprise AI push signals intensifying competition in the B2B AI platform market that D2C organizations should factor into their vendor strategies.",
+    "one_line_insight_ko": "AI 기반 상품 설명 자동화는 공급업체 콘텐츠의 동질화 문제를 해결하고 D2C 브랜드 차별화를 가속화하는 실용적 수단이다.",
+    "one_line_insight_en": "AI-powered product copy rewriting offers a practical and scalable solution for D2C brands to differentiate from competitors sharing identical supplier content.",
     "ai_processed": true
   },
   {
-    "title": "#250: Midterm Voters Reject Data Centers, AI Speeds Up Anthropic’s Research, Celebrating 250 & Nvidia’s Spy Probe",
-    "link": "https://podcast.smarterx.ai/shownotes/250",
-    "date_published": "2026-11-10",
-    "description": "Voters backed limits on data centers in 40 of 41 local ballot measures, and Paul Roetzer expects the fallout to reach your AI bill. In Episode 250, Paul and Mike Kaput unpack the backlash. They also cover METR's finding that AI has roughly doubled the pace of research at Anthropic and why other labs are hinting at the same shift.\nPlus: a look back at 250 episodes, Nvidia's investigation into Jensen Huang, AI's messy moment in education, Menlo Ventures' enterprise AI spending report, and how companies are trying to control AI costs.\nAI-Pulse Survey: Fill out this week’s AI-Pulse Survey here.\nShow Notes: Access the show notes and show links here\nTimestamps:\n00:00:00 — Intro\n00:07:53 — US Voters Reject Data Centers During Midterms\n00:24:33 — Has METR Found Proof of RSI Happening in the Labs?\n00:40:21 — Episode 250 of The Artificial Intelligence Show\n00:53:45 — Nvidia Opens Probe Into Alleged Spy Operation Targeting Jensen Huang\n01:05:06 — AI in Education Is Getting Messier\n01:16:46 — Ente",
-    "source_id": "marketing_ai_show",
-    "source_name": "The Marketing AI Show (Podcast)",
-    "source_url": "https://feeds.megaphone.fm/marketingai",
+    "title": "Marketers don’t need more AI tools. They need AI that actually helps.",
+    "link": "https://www.marketingdive.com/spons/marketers-dont-need-more-ai-tools-they-need-ai-that-actually-helps/875005/",
+    "date_published": "2026-11-30",
+    "description": "As advertising platforms introduce more AI capabilities, the real test is whether they’re making marketers’ jobs any easier.",
+    "source_id": "marketing_dive",
+    "source_name": "Marketing Dive",
+    "source_url": "https://www.marketingdive.com/feeds/news/",
+    "categories": [
+      "marketing",
+      "ai_marketing"
+    ],
+    "relevance_score": 0.8,
+    "relevance_label": "high",
+    "title_en": "Marketers Need AI That Actually Simplifies Their Work, Not Just More AI Tools",
+    "summary_ko": "광고 플랫폼들이 경쟁적으로 AI 기능을 도입하고 있지만, 마케터들에게 실질적인 업무 편의를 제공하는지는 여전히 의문이다. 마케터들은 더 많은 AI 도구보다 실제로 효과가 있는 AI를 필요로 한다고 강조된다. AI가 마케팅 복잡성을 줄이고 성과를 개선하는지 여부가 진정한 가치 평가 기준이 되어야 한다.",
+    "summary_en": "Advertising platforms are rapidly introducing AI capabilities, but the critical question remains whether these tools are genuinely making marketers' jobs easier. Marketers are signaling a need not for more AI tools, but for AI that delivers real, practical value. The true measure of AI in marketing should be its ability to reduce complexity and improve measurable outcomes.",
+    "so_what_ko": "LG D2C 마케팅팀은 AI 도구 도입 시 도구의 수보다 실질적 업무 효율화 및 성과 개선 여부를 평가 기준으로 삼고, 효과 없는 AI 도구 남용을 경계해야 한다.",
+    "so_what_en": "LG D2C marketing teams should evaluate AI tool adoption based on tangible efficiency gains and performance improvements rather than breadth of features, avoiding tool proliferation without proven ROI.",
+    "key_points": [
+      "광고 플랫폼들의 AI 기능 경쟁적 도입 가속화",
+      "마케터들은 더 많은 AI 도구보다 실질적 도움이 되는 AI를 원함",
+      "AI 마케팅 도구의 가치는 복잡성 감소와 성과 개선으로 평가되어야 함"
+    ],
+    "tags": [
+      "ai-marketing",
+      "marketing-tools",
+      "advertising-platforms",
+      "martech-effectiveness"
+    ],
+    "confidence": 0.7,
+    "strategic_theme": "AI_MARKETING",
+    "regions": [
+      "GLOBAL"
+    ],
+    "business_impact": "MEDIUM",
+    "sentiment": "NEUTRAL",
+    "key_entities": [
+      "Marketing Dive"
+    ],
+    "one_line_insight_ko": "AI 마케팅 도구의 진정한 가치는 도구의 수가 아니라 마케터의 실제 업무를 얼마나 단순화하고 성과를 높이느냐에 달려 있다.",
+    "one_line_insight_en": "The real value of AI in marketing lies not in the quantity of tools but in whether they meaningfully simplify workflows and drive measurable results.",
+    "ai_processed": true
+  },
+  {
+    "title": "Updating technical and engagement strategies for email",
+    "link": "https://martech.org/updating-technical-and-engagement-strategies-for-email/",
+    "date_published": "2026-11-30",
+    "description": "Email deliverability now requires strict authentication protocols and active subscriber pruning to maintain sender reputation and inbox placement.\nThe post Updating technical and engagement strategies for email appeared first on MarTech.",
+    "source_id": "martech_org",
+    "source_name": "MarTech.org",
+    "source_url": "https://martech.org/feed",
+    "categories": [
+      "marketing",
+      "ai_marketing"
+    ],
+    "relevance_score": 0.62,
+    "relevance_label": "high",
+    "title_en": "Email Deliverability Now Demands Strict Authentication Protocols and Active Subscriber List Hygiene",
+    "summary_ko": "이메일 도달성 확보를 위해 엄격한 인증 프로토콜 준수와 비활성 구독자 적극 정리가 필수 요건이 되었다. 발신자 평판과 받은 편지함 도달률을 유지하려면 기술적 설정과 구독자 참여 전략을 함께 업데이트해야 한다. 이메일 마케팅의 효과를 유지하기 위해 기술적, 참여적 전략의 지속적 개선이 중요하다.",
+    "summary_en": "Maintaining email deliverability now requires adherence to strict authentication protocols and proactive pruning of inactive subscribers. Sender reputation and inbox placement depend on keeping both technical configurations and subscriber engagement strategies up to date. Continuous improvement of both technical and engagement tactics is essential for sustaining email marketing effectiveness.",
+    "so_what_ko": "LG D2C 이메일 마케팅팀은 SPF, DKIM, DMARC 등 인증 프로토콜 점검과 함께 비활성 구독자 정리를 정기적으로 실행해 이메일 도달성과 발신자 신뢰도를 유지해야 한다.",
+    "so_what_en": "LG D2C email marketing teams should regularly audit authentication protocols such as SPF, DKIM, and DMARC, and implement active subscriber list pruning to protect sender reputation and ensure inbox placement.",
+    "key_points": [
+      "이메일 도달성 유지를 위한 엄격한 인증 프로토콜(SPF, DKIM, DMARC) 준수 필요",
+      "비활성 구독자 정기 정리로 발신자 평판 관리 중요",
+      "기술적 설정과 구독자 참여 전략의 동시 업데이트 필요",
+      "이메일 마케팅 효과 유지를 위한 지속적 전략 개선 요구"
+    ],
+    "tags": [
+      "email-marketing",
+      "deliverability",
+      "email-authentication",
+      "subscriber-engagement",
+      "martech"
+    ],
+    "confidence": 0.75,
+    "strategic_theme": "AI_MARKETING",
+    "regions": [
+      "GLOBAL"
+    ],
+    "business_impact": "MEDIUM",
+    "sentiment": "NEUTRAL",
+    "key_entities": [
+      "MarTech.org"
+    ],
+    "one_line_insight_ko": "이메일 마케팅의 도달성 유지는 기술적 인증과 구독자 품질 관리를 함께 갖춰야 하는 운영 필수 과제가 되었다.",
+    "one_line_insight_en": "Email deliverability has become an operational imperative requiring both rigorous technical authentication and disciplined subscriber list management to protect marketing ROI.",
+    "ai_processed": true
+  },
+  {
+    "title": "Your 2027 martech budget: What to cut and what to protect",
+    "link": "https://martech.org/your-2027-martech-budget-what-to-cut-and-what-to-protect/",
+    "date_published": "2026-11-30",
+    "description": "Identify five areas to cut from your 2027 martech budget and redirect savings toward data foundations, AI evaluation, and team skills.\nThe post Your 2027 martech budget: What to cut and what to protect appeared first on MarTech.",
+    "source_id": "martech_org",
+    "source_name": "MarTech.org",
+    "source_url": "https://martech.org/feed",
+    "categories": [
+      "ai_marketing",
+      "strategy"
+    ],
+    "relevance_score": 0.75,
+    "relevance_label": "high",
+    "title_en": "2027 Martech Budget Planning: Five Areas to Cut and What to Protect",
+    "summary_ko": "2027년 마테크 예산 계획에서 삭감해야 할 5개 영역과 보호해야 할 핵심 투자 분야를 MarTech.org가 제시했다. 데이터 기반 인프라, AI 평가 역량, 팀 역량 강화는 예산 보호 대상으로 꼽혔다. 이는 AI 전환 시대에 마테크 스택의 효율성을 높이기 위한 전략적 예산 재배분 가이드라인이다.",
+    "summary_en": "MarTech.org outlines a strategic framework for 2027 martech budget planning, identifying five areas suitable for cost reduction. The article emphasizes redirecting savings toward data foundations, AI evaluation capabilities, and team skill development. This guidance reflects the growing need for organizations to rationalize martech stacks as AI tools reshape the marketing technology landscape.",
+    "so_what_ko": "LG D2C 조직은 2027년 예산 편성 시 중복되거나 활용도가 낮은 마테크 도구를 정리하고, 절감된 예산을 AI 평가 체계와 데이터 인프라에 우선 재투자해야 한다.",
+    "so_what_en": "LG D2C should audit its current martech stack for redundancies and low-ROI tools, reallocating savings toward AI evaluation frameworks and first-party data infrastructure ahead of 2027 planning cycles.",
+    "key_points": [
+      "5개의 삭감 가능 마테크 예산 영역 식별 (원문에서 구체 항목 확인되지 않음)",
+      "데이터 기반 인프라와 AI 평가 역량은 보호 대상 핵심 투자",
+      "팀 AI 역량 강화(스킬 업) 투자의 중요성 강조",
+      "AI 전환기 마테크 스택 합리화를 위한 전략적 예산 재배분 필요"
+    ],
+    "tags": [
+      "martech-budget",
+      "ai-investment",
+      "marketing-technology",
+      "data-infrastructure",
+      "team-skills"
+    ],
+    "confidence": 0.6,
+    "strategic_theme": "AI_MARKETING",
+    "regions": [
+      "GLOBAL"
+    ],
+    "business_impact": "MEDIUM",
+    "sentiment": "OPPORTUNITY",
+    "key_entities": [
+      "MarTech.org"
+    ],
+    "one_line_insight_ko": "2027년 마테크 예산은 AI 평가 역량과 데이터 인프라 중심으로 재편해야 경쟁력을 유지할 수 있다.",
+    "one_line_insight_en": "Organizations must strategically rationalize their martech stacks in 2027, protecting AI evaluation and data foundation investments to stay competitive.",
+    "ai_processed": true
+  },
+  {
+    "title": "Lightspeed Ventures Unveils Retrofuturist Rebrand to Court Gen Z Founders",
+    "link": "https://www.adweek.com/brand-marketing/lightspeed-ventures-retrofuturist-rebrand/",
+    "date_published": "2026-11-30",
+    "description": "The tactic aims to help the venture firm improve its brand awareness among younger demographics, marking a shift in its marketing strategy.",
+    "source_id": "adweek",
+    "source_name": "Adweek",
+    "source_url": "https://www.adweek.com/feed",
+    "categories": [
+      "marketing",
+      "strategy"
+    ],
+    "relevance_score": 0.35,
+    "relevance_label": "high",
+    "title_en": "Lightspeed Ventures Launches Retrofuturist Rebrand to Attract Gen Z Founders",
+    "summary_ko": "벤처캐피털 Lightspeed Ventures가 Z세대 창업자들을 공략하기 위해 레트로퓨처리스트 콘셉트의 리브랜딩을 단행했다. 이는 젊은 세대 사이에서 브랜드 인지도를 높이기 위한 마케팅 전략의 전환점을 의미한다. 전통적인 VC 업계에서 브랜드 포지셔닝과 비주얼 아이덴티티를 통해 차세대 기업가와의 접점을 확대하려는 시도다.",
+    "summary_en": "Lightspeed Ventures has unveiled a retrofuturist-themed rebrand designed to improve brand awareness and appeal among Gen Z founders. The rebranding marks a notable shift in the firm's marketing strategy, targeting younger demographics in the startup ecosystem. This move highlights how even established institutional players are adapting their brand identity to remain relevant with emerging entrepreneurial talent.",
+    "so_what_ko": "LG D2C는 Z세대 소비자와의 브랜드 접점 확대를 위해 비주얼 아이덴티티와 커뮤니케이션 톤을 재검토하고, 타깃 세대에 맞는 감성적 브랜딩 전략 수립을 고려할 수 있다.",
+    "so_what_en": "LG D2C can draw lessons on how legacy brands can refresh their visual identity and tone to resonate with Gen Z audiences, applying similar principles to product marketing and brand storytelling strategies.",
+    "key_points": [
+      "Lightspeed Ventures가 Z세대 창업자 유치를 위해 레트로퓨처리스트 테마로 리브랜딩 실시",
+      "브랜드 인지도 향상을 목표로 한 마케팅 전략의 세대별 맞춤화",
+      "전통적인 B2B/기관 브랜드도 젊은 세대 대상 브랜드 혁신에 적극 나서는 추세"
+    ],
+    "tags": [
+      "brand-identity",
+      "gen-z-marketing",
+      "rebranding",
+      "venture-capital"
+    ],
+    "confidence": 0.65,
+    "strategic_theme": "CUSTOMER_EXPERIENCE",
+    "regions": [
+      "AMER",
+      "GLOBAL"
+    ],
+    "business_impact": "LOW",
+    "sentiment": "NEUTRAL",
+    "key_entities": [
+      "Lightspeed Ventures"
+    ],
+    "one_line_insight_ko": "Z세대를 공략하려는 Lightspeed의 리브랜딩은 세대별 감성에 맞는 브랜드 혁신이 모든 산업에서 필수 전략이 되고 있음을 보여준다.",
+    "one_line_insight_en": "Lightspeed's Gen Z-targeted rebrand signals that generational brand relevance is now a strategic imperative even for institutional players outside traditional consumer markets.",
+    "ai_processed": true
+  },
+  {
+    "title": "D+ Research: Brands’ focus on owned channels wavers for the 2026 holiday season",
+    "link": "https://digiday.com/marketing/d-research-brands-focus-on-owned-channels-wavers-for-the-2026-holiday-season/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss",
+    "date_published": "2026-11-30",
+    "description": "Brands and retailers are less focused on using their owned physical retail stores and owned e-commerce sites during the 2026 holiday season than they were in 2025.",
+    "source_id": "digiday",
+    "source_name": "Digiday",
+    "source_url": "https://digiday.com/feed",
+    "categories": [
+      "commerce",
+      "marketing",
+      "strategy"
+    ],
+    "relevance_score": 0.8,
+    "relevance_label": "high",
+    "title_en": "Brands Shift Away from Owned Channels Toward Paid and Retail Media for 2026 Holiday Season",
+    "summary_ko": "Digiday의 조사에 따르면 2026년 홀리데이 시즌에 브랜드와 소매업체들이 자사 오프라인 매장과 자체 이커머스 사이트 활용에 대한 집중도가 2025년 대비 약화되고 있다. 이는 소유 채널 전략에서 외부 플랫폼이나 유료 미디어 채널로 무게중심이 이동하는 경향을 반영한다. D2C 기업들에게는 자사 채널 투자의 우선순위를 재검토해야 하는 신호로 해석될 수 있다.",
+    "summary_en": "According to Digiday research, brands and retailers are showing less focus on owned physical retail stores and owned e-commerce sites during the 2026 holiday season compared to 2025. This trend suggests a potential shift in channel strategy away from owned assets toward external or paid channels. The finding raises important questions for D2C brands about the evolving role of owned channels in seasonal commerce strategies.",
+    "so_what_ko": "LG D2C는 자사 이커머스 채널의 홀리데이 시즌 경쟁력을 점검하고, 타사 채널과의 균형 있는 미디어 믹스 전략을 수립해 고객 접점을 최적화해야 한다.",
+    "so_what_en": "LG D2C should evaluate whether its owned e-commerce channels are delivering sufficient seasonal ROI, and consider rebalancing its media mix to capture holiday demand across both owned and third-party platforms.",
+    "key_points": [
+      "2026년 홀리데이 시즌에 브랜드들의 자사 채널(오프라인 매장·이커머스) 집중도가 2025년 대비 감소",
+      "소유 채널에서 외부 플랫폼 또는 유료 채널로의 전략적 무게중심 이동 감지",
+      "D2C 채널 전략의 효과성 재평가 필요성 시사",
+      "소매 미디어와 외부 플랫폼의 홀리데이 시즌 중요성 증가 추세"
+    ],
+    "tags": [
+      "owned-channels",
+      "holiday-season",
+      "d2c-strategy",
+      "retail-media",
+      "ecommerce"
+    ],
+    "confidence": 0.65,
+    "strategic_theme": "RETAIL_TRANSFORMATION",
+    "regions": [
+      "AMER",
+      "GLOBAL"
+    ],
+    "business_impact": "HIGH",
+    "sentiment": "THREAT",
+    "key_entities": [
+      "Digiday"
+    ],
+    "one_line_insight_ko": "2026년 홀리데이 시즌 브랜드들의 자사 채널 이탈 현상은 D2C 전략의 효과성을 재검토해야 하는 중요한 경고 신호다.",
+    "one_line_insight_en": "Brands' declining focus on owned channels during the 2026 holiday season signals a critical inflection point for D2C strategies that must be addressed through smarter channel mix optimization.",
+    "ai_processed": true
+  },
+  {
+    "title": "A guide to Google’s AI licensing programs for publishers",
+    "link": "https://digiday.com/media/a-guide-to-googles-ai-licensing-programs-for-publishers/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss",
+    "date_published": "2026-11-30",
+    "description": "A guide to Google’s growing lineup of publisher AI licensing programs, how they pay for content and which publishers can participate.",
+    "source_id": "digiday",
+    "source_name": "Digiday",
+    "source_url": "https://digiday.com/feed",
     "categories": [
       "tech",
       "strategy",
@@ -573,135 +378,324 @@
     ],
     "relevance_score": 0.55,
     "relevance_label": "high",
-    "title_en": "Marketing AI Show Ep. 250: Voters Reject Data Centers, AI Doubles Anthropic Research Speed, Nvidia Under Investigation",
-    "summary_ko": "미국 중간선거에서 유권자들이 41개 중 40개 지역 투표에서 데이터센터 건설 제한을 지지하며 AI 인프라 확장에 제동을 걸었다. METR 연구에 따르면 AI가 Anthropic의 연구 속도를 약 2배 가속화한 것으로 나타났으며, 이는 AI가 연구 개발 과정 자체를 변화시키고 있음을 시사한다. 또한 엔비디아 CEO 젠슨 황에 대한 스파이 의혹 조사와 기업들의 AI 비용 통제 노력도 주요 의제로 다루어졌다.",
-    "summary_en": "US midterm voters approved limits on data center construction in 40 out of 41 local ballot measures, potentially impacting AI infrastructure expansion and costs. METR research found that AI has approximately doubled the pace of research at Anthropic, indicating AI's transformative effect on the R&D process itself. The episode also covers Nvidia's investigation into an alleged spy operation targeting CEO Jensen Huang and growing corporate efforts to manage AI spending.",
-    "so_what_ko": "데이터센터 규제 강화는 AI 서비스 비용 상승으로 이어질 수 있으므로, LG D2C는 AI 인프라 비용 최적화 전략과 대안적 클라우드 파트너십을 선제적으로 검토해야 한다.",
-    "so_what_en": "Growing restrictions on data center expansion may drive up AI service costs, requiring LG D2C to proactively develop AI infrastructure cost optimization strategies and explore diversified cloud partnerships.",
+    "title_en": "A Complete Guide to Google's AI Licensing Programs for Publishers",
+    "summary_ko": "Digiday가 구글의 퍼블리셔 대상 AI 라이선싱 프로그램 전체 현황을 정리한 가이드를 발표했다. 이 가이드는 구글이 콘텐츠에 대해 어떤 방식으로 대가를 지불하며 어떤 퍼블리셔가 참여할 수 있는지를 설명한다. 구글의 AI 콘텐츠 라이선싱 확대는 미디어 생태계에서 AI 학습용 콘텐츠 사용에 대한 보상 체계가 점차 제도화되고 있음을 보여준다.",
+    "summary_en": "Digiday has published a comprehensive guide to Google's growing portfolio of AI licensing programs for publishers, explaining how compensation is structured and which publishers are eligible to participate. The guide reflects the increasing formalization of AI content licensing as a revenue stream for publishers. Google's expanding licensing framework signals a broader industry shift toward structured compensation for AI training data use.",
+    "so_what_ko": "LG가 운영하는 콘텐츠 자산이나 미디어 파트너십이 있다면, 구글의 AI 라이선싱 구조를 이해하고 콘텐츠 활용과 보상 체계를 전략적으로 검토할 필요가 있다.",
+    "so_what_en": "LG D2C should monitor AI content licensing developments to understand how brand-owned content assets and media partnerships may be affected as AI platforms formalize content compensation frameworks.",
     "key_points": [
-      "미국 유권자 41개 중 40개 지역에서 데이터센터 건설 제한 투표 통과",
-      "METR 연구: AI가 Anthropic 연구 속도를 약 2배 가속화",
-      "엔비디아 CEO 대상 스파이 의혹 조사 및 기업 AI 비용 통제 이슈 부상",
-      "Menlo Ventures의 엔터프라이즈 AI 지출 보고서 언급"
+      "구글의 퍼블리셔 대상 AI 라이선싱 프로그램 라인업 및 보상 구조 가이드 발표",
+      "참여 가능한 퍼블리셔 유형과 콘텐츠 대가 지불 방식 설명",
+      "AI 학습 데이터에 대한 콘텐츠 보상 체계의 제도화 가속화",
+      "미디어 생태계에서 AI-퍼블리셔 간 콘텐츠 계약 관계 복잡성 증가"
     ],
     "tags": [
-      "data-centers",
-      "ai-regulation",
-      "enterprise-ai-spending",
-      "ai-research",
-      "nvidia"
+      "google-ai",
+      "content-licensing",
+      "publisher-monetization",
+      "ai-training-data",
+      "media-ecosystem"
     ],
     "confidence": 0.65,
-    "strategic_theme": "COMPETITIVE_DYNAMICS",
+    "strategic_theme": "PLATFORM_ECOSYSTEM",
     "regions": [
-      "AMER",
       "GLOBAL"
     ],
     "business_impact": "MEDIUM",
-    "sentiment": "THREAT",
+    "sentiment": "NEUTRAL",
     "key_entities": [
-      "Anthropic",
-      "Nvidia",
-      "METR",
-      "Menlo Ventures",
-      "Jensen Huang"
+      "Google",
+      "Digiday"
     ],
-    "one_line_insight_ko": "데이터센터 규제 확대와 AI 비용 상승 압력은 D2C 조직의 AI 투자 전략 재조정을 요구한다.",
-    "one_line_insight_en": "Rising regulatory pressure on data centers and escalating AI costs signal that D2C organizations must reassess and optimize their AI investment strategies now.",
+    "one_line_insight_ko": "구글의 AI 라이선싱 프로그램 확대는 콘텐츠 보상 체계의 제도화를 가속하며 미디어-AI 플랫폼 간 권력 관계를 재편하고 있다.",
+    "one_line_insight_en": "Google's expanding AI licensing programs are formalizing content compensation at scale, reshaping the power dynamics between AI platforms and content creators in the media ecosystem.",
     "ai_processed": true
   },
   {
-    "title": "Mitra-v2: Scaling synthetic pretraining for tabular foundation models",
-    "link": "https://www.amazon.science/blog/mitra-v2-scaling-synthetic-pretraining-for-tabular-foundation-models",
-    "date_published": "2026-11-10",
-    "description": "Expanding the mix of synthetic data used to train a tabular foundation model enables it to adapt to new tables without new models and lead the single-model field on the TabArena benchmark.",
-    "source_id": "amazon_science",
-    "source_name": "Amazon Science",
-    "source_url": "https://www.amazon.science/index.rss",
+    "title": "Condé Nast strikes AI licensing deal with Meta",
+    "link": "https://digiday.com/media/conde-nast-strikes-ai-licensing-deal-with-meta/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss",
+    "date_published": "2026-11-30",
+    "description": "The Condé Nast news comes roughly a year after Meta joined the AI content licensing fray with publishers.",
+    "source_id": "digiday",
+    "source_name": "Digiday",
+    "source_url": "https://digiday.com/feed",
     "categories": [
       "tech",
-      "commerce"
+      "strategy",
+      "ai_marketing"
     ],
-    "relevance_score": 0.5,
+    "relevance_score": 0.55,
     "relevance_label": "high",
-    "title_en": "Amazon Introduces Mitra-v2: Scaled Synthetic Pretraining Boosts Tabular AI Foundation Model Performance",
-    "summary_ko": "Amazon Science가 테이블 형태 데이터를 위한 AI 파운데이션 모델인 Mitra-v2를 발표하며 합성 데이터를 활용한 사전 훈련 방식을 대폭 확장했다. Mitra-v2는 새로운 테이블에 별도의 모델 재훈련 없이 적응할 수 있는 능력을 갖추어 TabArena 벤치마크에서 단일 모델 분야 선두를 기록했다. 이 기술은 대규모 커머스 및 마케팅 데이터 분석에 활용될 가능성이 높다.",
-    "summary_en": "Amazon Science has unveiled Mitra-v2, a tabular foundation model that leverages an expanded mix of synthetic data for pretraining to significantly improve performance. The model can adapt to new tables without requiring retraining of new models, achieving top results on the TabArena benchmark in the single-model category. This advancement has potential applications in large-scale commerce and marketing data analysis.",
-    "so_what_ko": "Mitra-v2와 같은 테이블 데이터 AI 모델의 발전은 LG D2C가 별도의 모델 개발 없이도 고객 구매 데이터, 재고 데이터 등 다양한 테이블 데이터를 효율적으로 분석할 수 있는 기반을 제공한다.",
-    "so_what_en": "Advances in tabular AI models like Mitra-v2 could enable LG D2C to efficiently analyze diverse structured data—such as customer purchase histories and inventory data—without the overhead of custom model development.",
+    "title_en": "Condé Nast Signs AI Content Licensing Agreement with Meta",
+    "summary_ko": "콘데나스트가 메타와 AI 콘텐츠 라이선싱 계약을 체결했으며, 이는 메타가 퍼블리셔와 AI 콘텐츠 라이선싱에 나선 지 약 1년 만에 이루어진 성과다. 이번 계약은 주요 미디어 그룹이 자사 콘텐츠를 AI 학습 데이터로 제공하고 그 대가를 받는 방식이 업계 표준으로 자리잡아 가고 있음을 보여준다. 대형 플랫폼과 프리미엄 콘텐츠 미디어 간의 AI 라이선싱 계약이 미디어 산업의 새로운 수익 모델로 부상하고 있다.",
+    "summary_en": "Condé Nast has struck an AI content licensing deal with Meta, approximately one year after Meta first entered the publisher AI licensing space. The agreement is part of a growing trend of premium media groups monetizing their content assets by licensing them to major AI platforms for training purposes. This deal further validates AI content licensing as an emerging revenue stream for established media organizations.",
+    "so_what_ko": "LG D2C는 자사 브랜드 콘텐츠와 소비자 데이터가 AI 플랫폼에 의해 어떻게 활용되는지 모니터링하고, 필요시 콘텐츠 활용에 대한 계약적 보호 장치를 마련해야 한다.",
+    "so_what_en": "LG D2C should monitor how major AI platforms approach content licensing and assess whether brand-owned content assets warrant similar protective agreements or licensing opportunities as the AI training data market matures.",
     "key_points": [
-      "Amazon의 Mitra-v2가 합성 데이터 기반 사전 훈련으로 테이블 AI 모델 성능 대폭 향상",
-      "새로운 테이블 데이터에 별도 재훈련 없이 적응 가능한 범용성 확보",
-      "TabArena 벤치마크 단일 모델 부문에서 선두 성과 달성"
+      "콘데나스트와 메타 간 AI 콘텐츠 라이선싱 계약 체결",
+      "메타가 AI 콘텐츠 라이선싱 시장 진입 약 1년 만에 주요 미디어와 계약 성사",
+      "프리미엄 미디어 그룹의 AI 라이선싱을 통한 새로운 수익 모델 부상",
+      "빅테크-미디어 간 AI 콘텐츠 계약이 업계 표준으로 자리잡는 추세"
     ],
     "tags": [
-      "amazon",
-      "tabular-ai",
-      "synthetic-data",
-      "foundation-models",
-      "data-strategy"
+      "ai-licensing",
+      "meta",
+      "conde-nast",
+      "content-monetization",
+      "media-ai"
     ],
     "confidence": 0.75,
+    "strategic_theme": "PLATFORM_ECOSYSTEM",
+    "regions": [
+      "GLOBAL",
+      "AMER"
+    ],
+    "business_impact": "MEDIUM",
+    "sentiment": "NEUTRAL",
+    "key_entities": [
+      "Condé Nast",
+      "Meta",
+      "Digiday"
+    ],
+    "one_line_insight_ko": "콘데나스트-메타 AI 라이선싱 계약은 프리미엄 콘텐츠의 AI 학습 데이터화가 미디어 산업의 핵심 수익 모델로 정착되고 있음을 확인시켜 준다.",
+    "one_line_insight_en": "The Condé Nast-Meta AI licensing deal confirms that premium content monetization through AI training agreements is rapidly becoming a standard revenue model for major media organizations.",
+    "ai_processed": true
+  },
+  {
+    "title": "Greater Zurich: A frontier lab for physical AI",
+    "link": "https://www.technologyreview.com/2026/11/30/1148915/greater-zurich-a-frontier-lab-for-physical-ai/",
+    "date_published": "2026-11-30",
+    "description": "Zurich-based startup Enact Intelligence recently closed a $30 million pre-seed round backed by AI pioneer Yann LeCun, Mistral CEO Arthur Mensch, and Hugging Face co-founder Thomas Wolf. Their bet is giving robots a sense of touch. A robot can recognize a drinking glass in a split second, but knowing how to grip it firmly without…",
+    "source_id": "mit_tech_review_ai",
+    "source_name": "MIT Technology Review (AI)",
+    "source_url": "https://www.technologyreview.com/topic/artificial-intelligence/feed",
+    "categories": [
+      "tech"
+    ],
+    "relevance_score": 0.3,
+    "relevance_label": "high",
+    "title_en": "Greater Zurich Emerges as Frontier Hub for Physical AI and Robotics Innovation",
+    "summary_ko": "취리히 기반 스타트업 Enact Intelligence가 얀 르쿤, 미스트랄 CEO 아서 멘쉬, 허깅페이스 공동창업자 토마스 울프 등의 지원을 받아 3,000만 달러 프리시드 라운드를 마감했다. 이 스타트업은 로봇에 촉각을 부여하는 기술에 집중하며, 로봇이 물체를 인식하는 것을 넘어 적절한 힘으로 파지할 수 있도록 하는 연구를 진행 중이다. 취리히는 물리적 AI 분야의 선도적인 연구 거점으로 부상하고 있다.",
+    "summary_en": "Zurich-based startup Enact Intelligence closed a $30 million pre-seed round backed by prominent AI figures including Yann LeCun, Mistral CEO Arthur Mensch, and Hugging Face co-founder Thomas Wolf. The company is focused on giving robots a sense of touch, enabling them to not only recognize objects but also determine the correct grip strength. Greater Zurich is positioning itself as a frontier hub for physical AI research and development.",
+    "so_what_ko": "물리적 AI와 로봇 촉각 기술은 현재 LG D2C 커머스에 직접적 영향은 제한적이나, 미래 물류 자동화 및 스마트홈 로봇 연동 D2C 채널 가능성을 고려한 중장기 모니터링이 필요하다.",
+    "so_what_en": "While physical AI and robotic touch technology have limited direct impact on current D2C operations, LG should monitor this space for long-term implications in logistics automation and smart home robotics integration with D2C channels.",
+    "key_points": [
+      "Enact Intelligence raised $30M pre-seed backed by top AI industry leaders including Yann LeCun",
+      "Focus on haptic/touch sensing for robots — enabling nuanced object manipulation beyond visual recognition",
+      "Greater Zurich is emerging as a leading geographic cluster for physical AI innovation"
+    ],
+    "tags": [
+      "physical-ai",
+      "robotics",
+      "haptic-sensing",
+      "startup-funding",
+      "emerging-tech"
+    ],
+    "confidence": 0.7,
+    "strategic_theme": "EMERGING_TECH",
+    "regions": [
+      "EMEA"
+    ],
+    "business_impact": "LOW",
+    "sentiment": "NEUTRAL",
+    "key_entities": [
+      "Enact Intelligence",
+      "Yann LeCun",
+      "Mistral",
+      "Hugging Face",
+      "Greater Zurich"
+    ],
+    "one_line_insight_ko": "물리적 AI 로봇 기술에 대한 투자가 가속화되며 취리히가 글로벌 물리 AI 혁신의 거점으로 부상하고 있다.",
+    "one_line_insight_en": "Physical AI robotics investment is accelerating, with Greater Zurich emerging as a key global hub for tactile and embodied AI innovation.",
+    "ai_processed": true
+  },
+  {
+    "title": "AI learns from us. How can we learn from AI?",
+    "link": "https://www.technologyreview.com/2026/11/30/1149877/ai-learns-from-us-how-can-we-learn-from-ai/",
+    "date_published": "2026-11-30",
+    "description": "“Is data failing us?” That was the question AI reporter Grace Huckins set out to answer in their award-winning book proposal, which explored how AI was fundamentally changing science. The resulting book, The Prediction Revolution: AI and the Future of Science is coming out on December 3 in the US. In this excerpt, Huckins explores…",
+    "source_id": "mit_tech_review_ai",
+    "source_name": "MIT Technology Review (AI)",
+    "source_url": "https://www.technologyreview.com/topic/artificial-intelligence/feed",
+    "categories": [
+      "tech"
+    ],
+    "relevance_score": 0.25,
+    "relevance_label": "high",
+    "title_en": "New Book 'The Prediction Revolution' Explores How AI Is Transforming Scientific Discovery",
+    "summary_ko": "MIT 테크놀로지 리뷰 AI 기자 그레이스 허킨스의 신간 '예측 혁명: AI와 과학의 미래'가 12월 3일 미국에서 출간된다. 이 책은 AI가 과학적 방법론과 데이터 활용 방식을 근본적으로 변화시키고 있는지를 탐구한다. 특히 '데이터가 우리를 실패하게 만들고 있는가'라는 핵심 질문을 중심으로 AI와 과학의 관계를 조명한다.",
+    "summary_en": "AI reporter Grace Huckins' book 'The Prediction Revolution: AI and the Future of Science' is set for US release on December 3, stemming from an award-winning book proposal. The work explores how AI is fundamentally changing scientific methodology and the role of data in research. It centers on the provocative question of whether data, as currently used, is failing the scientific community.",
+    "so_what_ko": "AI가 과학적 의사결정과 예측 모델을 변화시키는 방식은 LG D2C의 수요 예측, 고객 행동 분석 등 데이터 기반 전략 고도화에 시사점을 제공할 수 있다.",
+    "so_what_en": "The evolving role of AI in scientific prediction and data interpretation has indirect implications for LG D2C's data-driven strategies, including demand forecasting and customer behavior modeling.",
+    "key_points": [
+      "Book examines whether current data practices are fundamentally failing AI-driven science",
+      "AI reporter Grace Huckins presents findings from an award-winning investigative book proposal",
+      "Release date: December 3 (US), exploring AI's transformative impact on scientific methodology"
+    ],
+    "tags": [
+      "ai-science",
+      "data-strategy",
+      "prediction",
+      "ai-research",
+      "thought-leadership"
+    ],
+    "confidence": 0.6,
     "strategic_theme": "DATA_STRATEGY",
+    "regions": [
+      "GLOBAL",
+      "AMER"
+    ],
+    "business_impact": "LOW",
+    "sentiment": "NEUTRAL",
+    "key_entities": [
+      "Grace Huckins",
+      "MIT Technology Review",
+      "The Prediction Revolution"
+    ],
+    "one_line_insight_ko": "AI가 과학적 예측과 데이터 해석 방식을 재정의하면서 데이터 품질과 신뢰성에 대한 근본적인 재검토가 요구되고 있다.",
+    "one_line_insight_en": "AI is redefining scientific prediction and data interpretation, prompting a fundamental rethink of data quality and reliability across industries.",
+    "ai_processed": true
+  },
+  {
+    "title": "ADWEEK Tech Advantage: AI Pushes Enterprise Tech To Advertise to Everyone",
+    "link": "https://www.adweek.com/media/adweek-tech-advantage-ai-pushes-enterprise-tech-to-advertise-to-everyone/",
+    "date_published": "2026-11-30",
+    "description": "For decades, enterprise technology companies sold sophisticated tools to people, mostly companies, with expertise to use them. AI is changing that. Tools like Claude and Higgsfield let people create and build […]",
+    "source_id": "adweek",
+    "source_name": "Adweek",
+    "source_url": "https://www.adweek.com/feed",
+    "categories": [
+      "marketing",
+      "ai_marketing"
+    ],
+    "relevance_score": 0.72,
+    "relevance_label": "high",
+    "title_en": "AI Tools Like Claude and Higgsfield Are Democratizing Enterprise Tech Advertising",
+    "summary_ko": "수십 년간 기업 기술은 전문 지식을 갖춘 기업 고객만을 대상으로 판매되었으나, AI로 인해 이 패러다임이 근본적으로 변화하고 있다. Claude, Higgsfield 등의 AI 도구들은 전문 지식 없이도 누구나 기술을 활용해 창작하고 구축할 수 있게 함으로써 엔터프라이즈 기술의 광고 대상을 대중으로 확장시키고 있다. 이는 B2B와 B2C의 경계를 허물며 새로운 마케팅 전략의 필요성을 대두시키고 있다.",
+    "summary_en": "For decades, enterprise technology was sold exclusively to companies with the expertise to use sophisticated tools, but AI is fundamentally disrupting this model. AI tools like Claude and Higgsfield now enable anyone — regardless of technical expertise — to create and build, effectively democratizing access to enterprise-grade capabilities. This shift is pushing enterprise tech companies to broaden their advertising strategies to reach mass consumer audiences.",
+    "so_what_ko": "AI 도구의 대중화는 LG D2C가 기술 중심 제품 및 서비스를 더 넓은 소비자층에게 마케팅할 수 있는 기회를 제공하며, 전문가 타겟 마케팅에서 대중 타겟 마케팅으로의 전략 전환을 고려해야 한다.",
+    "so_what_en": "The democratization of AI tools creates an opportunity for LG D2C to market technology-driven products and services to a broader audience, warranting a strategic shift from expert-targeted to mass-consumer marketing approaches.",
+    "key_points": [
+      "AI tools like Claude and Higgsfield are lowering barriers to entry, enabling non-experts to use enterprise-grade technology",
+      "Enterprise tech companies are being pushed to advertise to mass consumer audiences, blurring B2B and B2C lines",
+      "This democratization trend signals a fundamental shift in marketing strategy requirements for technology companies"
+    ],
+    "tags": [
+      "ai-democratization",
+      "enterprise-tech",
+      "ai-marketing",
+      "mass-market",
+      "advertising"
+    ],
+    "confidence": 0.65,
+    "strategic_theme": "AI_MARKETING",
     "regions": [
       "GLOBAL"
     ],
     "business_impact": "MEDIUM",
     "sentiment": "OPPORTUNITY",
     "key_entities": [
-      "Amazon",
-      "Amazon Science",
-      "Mitra-v2",
-      "TabArena"
+      "Claude",
+      "Higgsfield",
+      "Adweek"
     ],
-    "one_line_insight_ko": "테이블 데이터 AI 파운데이션 모델의 발전은 커머스 데이터 분석의 효율성을 획기적으로 높일 수 있는 기술적 돌파구다.",
-    "one_line_insight_en": "Mitra-v2's ability to generalize across tabular datasets without retraining represents a meaningful efficiency breakthrough for commerce and marketing data analytics.",
+    "one_line_insight_ko": "AI가 엔터프라이즈 기술의 진입 장벽을 허물면서 기술 기업들은 B2B에서 대중 소비자 마케팅으로의 전략적 전환을 강요받고 있다.",
+    "one_line_insight_en": "AI is dismantling enterprise tech barriers, compelling technology companies to pivot from B2B niche marketing to broad consumer audience advertising strategies.",
     "ai_processed": true
   },
   {
-    "title": "Import AI 480: Self-sustaining space economies; AI for science progress, and Meta builds perfect hands for a superintelligence",
-    "link": "https://jack-clark.net/2026/11/09/import-ai-480-self-sustaining-space-economies-ai-for-science-progress-and-meta-builds-perfect-hands-for-a-superintelligence/",
-    "date_published": "2026-11-09",
-    "description": "Welcome to Import AI, a newsletter about AI research. Import AI runs on arXiv, cappuccinos, and feedback from readers. If you’d like to support this, please subscribe. Subscribe now AI Science startup converts a quantum conjecture into a theorem:…An evocative taste of the singularity…In the same way a few years ago it went from remarkable […]",
-    "source_id": "import_ai",
-    "source_name": "Import AI (Jack Clark)",
-    "source_url": "https://jack-clark.net/feed/",
+    "title": "ADWEEK TV Advantage: Disney Layoffs Amid Strong Results Are Sobering for TV; So Are Billionaire Election Fails",
+    "link": "https://www.adweek.com/convergent-tv/adweek-tv-advantage-disney-layoffs-amid-strong-results-are-sobering-for-tv-so-are-billionaire-election-fails/",
+    "date_published": "2026-11-30",
+    "description": "If TV is tough for Disney and billionaires, what does that say for industry?",
+    "source_id": "adweek",
+    "source_name": "Adweek",
+    "source_url": "https://www.adweek.com/feed",
     "categories": [
-      "tech"
+      "marketing",
+      "strategy"
     ],
-    "relevance_score": 0.3,
+    "relevance_score": 0.35,
     "relevance_label": "high",
-    "title_en": "Import AI 480: AI Accelerates Scientific Discovery, Meta Develops Dexterous Robot Hands for Superintelligence",
-    "summary_ko": "AI 과학 스타트업이 양자 추측을 정리로 전환하는 데 성공하며 AI가 과학적 발견을 가속화하는 사례가 등장했다. Meta는 초지능을 위한 정밀 로봇 손을 개발하며 물리적 AI 인프라 구축에 나서고 있다. 자기 지속적 우주 경제 등 미래 지향적 AI 응용 가능성도 논의되며 AI의 장기적 잠재력이 조명되었다.",
-    "summary_en": "An AI science startup successfully converted a quantum conjecture into a theorem, showcasing AI's growing role in accelerating scientific discovery. Meta is developing highly dexterous robotic hands designed to serve as physical infrastructure for superintelligence. The newsletter also explores futuristic AI applications including self-sustaining space economies, highlighting AI's long-term transformative potential.",
-    "so_what_ko": "AI의 과학적 발견 가속화와 물리적 AI 인프라 발전은 중장기적으로 D2C 제품 혁신 및 공급망 자동화에 영향을 미칠 수 있으므로, LG는 로봇 및 AI 융합 트렌드를 지속 모니터링해야 한다.",
-    "so_what_en": "AI-driven acceleration of scientific discovery and physical AI infrastructure development may have medium-to-long-term implications for D2C product innovation and supply chain automation, warranting ongoing monitoring by LG.",
+    "title_en": "Disney Layoffs and Billionaire Election Failures Highlight Sobering Challenges Facing TV Industry",
+    "summary_ko": "디즈니는 강력한 실적에도 불구하고 감원을 단행하며 TV 업계에 냉정한 현실을 상기시키고 있다. 억만장자들의 선거 관련 미디어 실패 사례와 함께 TV 산업 전반의 구조적 어려움이 부각되고 있다. 이는 디지털 전환과 스트리밍 경쟁 속에서 전통 TV 미디어가 직면한 근본적인 도전을 반영한다.",
+    "summary_en": "Disney is proceeding with layoffs despite reporting strong financial results, sending a sobering signal about the structural challenges facing the broader TV industry. The article also examines how billionaire-backed media ventures have failed to deliver expected influence during elections, further highlighting the unpredictability of modern media. Together, these developments underscore the deep structural pressures confronting traditional television amid digital disruption and streaming competition.",
+    "so_what_ko": "전통 TV 광고 채널의 약화는 LG D2C가 디지털 및 스트리밍 플랫폼 중심의 미디어 믹스 전략으로 더욱 빠르게 전환해야 함을 시사한다.",
+    "so_what_en": "The weakening of traditional TV advertising channels reinforces the urgency for LG D2C to accelerate its media mix shift toward digital and streaming-first advertising strategies.",
     "key_points": [
-      "AI 스타트업이 양자 추측을 정리로 전환하며 과학 연구에서 AI 역할 확대",
-      "Meta가 초지능을 위한 정밀 로봇 손 개발 착수",
-      "자기 지속적 우주 경제 등 장기적 AI 응용 가능성 논의"
+      "Disney is laying off staff despite strong financial results, signaling structural TV industry stress beyond individual company performance",
+      "Billionaire-backed media ventures underperformed during elections, challenging assumptions about media influence and investment returns",
+      "Traditional TV faces deep structural headwinds from digital disruption and streaming competition"
     ],
     "tags": [
-      "ai-research",
-      "meta",
-      "robotics",
-      "scientific-discovery",
-      "superintelligence"
+      "tv-advertising",
+      "media-disruption",
+      "disney",
+      "streaming",
+      "traditional-media"
     ],
-    "confidence": 0.5,
-    "strategic_theme": "EMERGING_TECH",
+    "confidence": 0.6,
+    "strategic_theme": "RETAIL_TRANSFORMATION",
     "regions": [
+      "AMER",
       "GLOBAL"
     ],
     "business_impact": "LOW",
     "sentiment": "NEUTRAL",
     "key_entities": [
-      "Meta",
-      "Import AI",
-      "Jack Clark"
+      "Disney",
+      "Adweek"
     ],
-    "one_line_insight_ko": "AI의 과학적 발견 가속화와 로봇 물리 인프라 발전은 먼 미래처럼 보이지만, 제조·공급망을 보유한 LG에게는 주목해야 할 장기 트렌드다.",
-    "one_line_insight_en": "AI's accelerating role in scientific discovery and physical robotics infrastructure may seem distant but represents a long-term trend highly relevant to LG's manufacturing and supply chain operations.",
+    "one_line_insight_ko": "디즈니의 호실적 속 감원은 전통 TV 산업의 구조적 위기가 개별 기업 성과를 초월한 업계 전반의 문제임을 보여준다.",
+    "one_line_insight_en": "Disney's layoffs despite strong results reveal that TV's structural crisis transcends individual company performance, signaling industry-wide disruption that D2C marketers cannot ignore.",
+    "ai_processed": true
+  },
+  {
+    "title": "Brands Are Outsourcing the Hard Thinking Behind Creativity to AI",
+    "link": "https://www.adweek.com/creativity/brands-are-outsourcing-the-hard-thinking-behind-creativity-to-ai/",
+    "date_published": "2026-11-30",
+    "description": "From Dior to REI, brands accused of leaning on AI risk losing the human judgment that connects them with consumers.",
+    "source_id": "adweek",
+    "source_name": "Adweek",
+    "source_url": "https://www.adweek.com/feed",
+    "categories": [
+      "marketing",
+      "ai_marketing",
+      "strategy"
+    ],
+    "relevance_score": 0.82,
+    "relevance_label": "high",
+    "title_en": "Brands Risk Losing Consumer Trust by Outsourcing Creative Thinking to AI",
+    "summary_ko": "디올, REI 등 유명 브랜드들이 AI에 창의적 사고와 판단을 위임하는 경향이 증가하면서 소비자와의 감성적 연결이 약화될 위험이 제기되고 있다. AI가 창의성의 실행을 넘어 핵심적인 전략적 판단까지 대체하려는 움직임은 브랜드 아이덴티티와 진정성에 위협이 될 수 있다. 전문가들은 AI를 도구로 활용하되 인간의 판단력과 창의적 감각은 유지해야 한다고 경고하고 있다.",
+    "summary_en": "Major brands including Dior and REI are increasingly accused of outsourcing not just creative execution but the fundamental thinking behind creativity to AI, risking the erosion of human judgment that connects brands with consumers. Critics warn that delegating core creative strategy to AI threatens brand authenticity and the emotional resonance that drives consumer loyalty. The trend raises urgent questions about where AI assistance ends and meaningful brand identity begins.",
+    "so_what_ko": "LG D2C는 AI를 창의적 생산성 도구로 적극 활용하되, 브랜드 아이덴티티와 소비자 감성 연결의 핵심인 인간 중심의 창의적 판단력은 반드시 유지해야 한다.",
+    "so_what_en": "LG D2C should leverage AI as a creative productivity amplifier while ensuring that human judgment remains at the core of brand identity decisions and consumer emotional connection strategies.",
+    "key_points": [
+      "Brands like Dior and REI are accused of outsourcing core creative thinking — not just execution — to AI",
+      "Loss of human judgment in creative strategy risks weakening the authentic consumer connection that drives brand loyalty",
+      "The industry faces a critical inflection point: defining where AI-assisted creativity ends and genuine brand expression begins"
+    ],
+    "tags": [
+      "ai-creativity",
+      "brand-authenticity",
+      "creative-strategy",
+      "consumer-trust",
+      "ai-marketing"
+    ],
+    "confidence": 0.75,
+    "strategic_theme": "AI_MARKETING",
+    "regions": [
+      "GLOBAL"
+    ],
+    "business_impact": "HIGH",
+    "sentiment": "THREAT",
+    "key_entities": [
+      "Dior",
+      "REI",
+      "Adweek"
+    ],
+    "one_line_insight_ko": "AI에 창의적 판단을 과도하게 위임하는 브랜드들은 소비자와의 진정성 있는 감성적 연결을 잃을 위험에 처해 있다.",
+    "one_line_insight_en": "Brands that over-delegate creative judgment to AI risk sacrificing the authentic human connection that is the foundation of lasting consumer loyalty.",
     "ai_processed": true
   }
 ]
