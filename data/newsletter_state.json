@@ -4,7 +4,6 @@
   "last_recipient_count": 59,
   "last_news_items": 12,
   "recently_sent_content_dates": [
-    "2026-11-17",
     "2026-11-18",
     "2026-11-19",
     "2026-11-20",
@@ -17,41 +16,19 @@
     "2026-11-27",
     "2026-11-28",
     "2026-11-29",
-    "2026-11-30"
+    "2026-11-30",
+    "2026-12-02"
   ],
   "last_sent_content_date": "2026-04-12",
-  "last_sent_date_ko": "2026-11-30",
-  "last_sent_date_en": "2026-11-30",
-  "last_sent_content_date_en": "2026-11-30",
-  "last_sent_at_kst_en": "2026-11-30T23:00:32.025945+09:00",
+  "last_sent_date_ko": "2026-12-02",
+  "last_sent_date_en": "2026-12-02",
+  "last_sent_content_date_en": "2026-12-01",
+  "last_sent_at_kst_en": "2026-12-02T06:28:54.934230+09:00",
   "last_recipient_count_en": 2,
-  "last_sent_content_date_ko": "2026-11-30",
-  "last_sent_at_kst_ko": "2026-11-30T23:00:28.629730+09:00",
+  "last_sent_content_date_ko": "2026-12-01",
+  "last_sent_at_kst_ko": "2026-12-02T06:28:52.511415+09:00",
   "last_recipient_count_ko": 66,
   "recently_sent_articles_ko": [
-    {
-      "fingerprint": "7ec3643b3c23a29e",
-      "urls": [
-        "https://martech.org/beyond-deployment-how-to-lead-the-change-and-make-ai-adoption-stick/",
-        "https://blog.hubspot.com/marketing/claude-for-marketing",
-        "https://www.marketingdive.com/news/deloitte-digitals-new-agentic-tools-aim-to-fix-messy-marketing-workflows/874779/",
-        "https://martech.org/how-to-protect-brand-reputation-in-the-ai-era/",
-        "https://martech.org/bloomreach-goes-back-to-its-roots-with-athenahq-acquisition/",
-        "https://www.retaildive.com/spons/holiday-retails-ai-test-from-skeptical-shoppers-to-agents-they-trust-afte/874054/",
-        "https://www.digitalcommerce360.com/2026/11/16/openai-chatgpt-wallet-for-ai-purchases-through-retailer-checkouts/",
-        "https://www.practicalecommerce.com/track-chatgpt-product-referrals-in-ga4",
-        "https://www.marketingdive.com/spons/ai-is-transforming-marketing-can-marketers-prove-its-working/874404/",
-        "https://martech.org/ai-agents-make-cx-marketings-problem/",
-        "https://www.marketingdive.com/spons/commerce-media-networks-6-questions-agencies-should-ask-before-investing/874217/",
-        "https://digiday.com/marketing/deloitte-digital-takes-the-holdco-operating-system-pitch-straight-to-the-ceo/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss"
-      ],
-      "content_dates": [
-        "2026-11-16"
-      ],
-      "sent_on_kst_date": "2026-11-17",
-      "selected_date": "2026-11-17",
-      "sent_at_kst": "2026-11-17T21:07:08.750227+09:00"
-    },
     {
       "fingerprint": "3add04d728c9e95b",
       "urls": [
@@ -354,32 +331,33 @@
       "sent_on_kst_date": "2026-11-30",
       "selected_date": "2026-11-30",
       "sent_at_kst": "2026-11-30T23:00:28.629730+09:00"
+    },
+    {
+      "fingerprint": "16b4b2de7d7cdd74",
+      "urls": [
+        "https://blog.hubspot.com/marketing/aeo-content-strategy",
+        "https://blog.hubspot.com/marketing/ai-fact-checking-for-writers",
+        "https://martech.org/your-2027-martech-budget-what-to-cut-and-what-to-protect/",
+        "https://www.retaildive.com/news/cyber-monday-sales-growth-electronics-purchases-shoppers/875993/",
+        "https://digiday.com/marketing/d-research-brands-focus-on-owned-channels-wavers-for-the-2026-holiday-season/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss",
+        "https://techcrunch.com/2026/12/01/metas-muse-charm-is-officially-on-sale/",
+        "https://www.practicalecommerce.com/new-ecommerce-tools-december-1-2026",
+        "https://www.modernretail.co/operations/retailers-are-counting-on-bopis-to-save-their-holiday-margins/?utm_campaign=modernretaildis&utm_medium=rss&utm_source=general-rss",
+        "https://www.practicalecommerce.com/use-ai-to-rewrite-supplier-product-copy",
+        "https://digiday.com/media/a-guide-to-googles-ai-licensing-programs-for-publishers/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss",
+        "https://www.adweek.com/media/adweek-tech-advantage-ai-pushes-enterprise-tech-to-advertise-to-everyone/",
+        "https://www.paymentsdive.com/news/agentic-fraud-creeps-into-holidays/876008/"
+      ],
+      "content_dates": [
+        "2026-11-30",
+        "2026-12-01"
+      ],
+      "sent_on_kst_date": "2026-12-02",
+      "selected_date": "2026-12-02",
+      "sent_at_kst": "2026-12-02T06:28:52.511415+09:00"
     }
   ],
   "recently_sent_articles_en": [
-    {
-      "fingerprint": "4c4f3a0cfa98dcb7",
-      "urls": [
-        "https://martech.org/beyond-deployment-how-to-lead-the-change-and-make-ai-adoption-stick/",
-        "https://martech.org/how-to-protect-brand-reputation-in-the-ai-era/",
-        "https://www.marketingdive.com/news/deloitte-digitals-new-agentic-tools-aim-to-fix-messy-marketing-workflows/874779/",
-        "https://blog.hubspot.com/marketing/claude-for-marketing",
-        "https://martech.org/bloomreach-goes-back-to-its-roots-with-athenahq-acquisition/",
-        "https://www.retaildive.com/spons/holiday-retails-ai-test-from-skeptical-shoppers-to-agents-they-trust-afte/874054/",
-        "https://www.practicalecommerce.com/track-chatgpt-product-referrals-in-ga4",
-        "https://www.digitalcommerce360.com/2026/11/16/openai-chatgpt-wallet-for-ai-purchases-through-retailer-checkouts/",
-        "https://martech.org/ai-agents-make-cx-marketings-problem/",
-        "https://www.marketingdive.com/spons/ai-is-transforming-marketing-can-marketers-prove-its-working/874404/",
-        "https://digiday.com/media/how-bustle-digital-group-is-helping-pampers-and-innisfree-show-up-in-ai-recommendations/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss",
-        "https://www.marketingdive.com/spons/commerce-media-networks-6-questions-agencies-should-ask-before-investing/874217/"
-      ],
-      "content_dates": [
-        "2026-11-16"
-      ],
-      "sent_on_kst_date": "2026-11-17",
-      "selected_date": "2026-11-17",
-      "sent_at_kst": "2026-11-17T21:07:11.118282+09:00"
-    },
     {
       "fingerprint": "3add04d728c9e95b",
       "urls": [
@@ -681,6 +659,30 @@
       "sent_on_kst_date": "2026-11-30",
       "selected_date": "2026-11-30",
       "sent_at_kst": "2026-11-30T23:00:32.025945+09:00"
+    },
+    {
+      "fingerprint": "bd6a4e0719b8367c",
+      "urls": [
+        "https://martech.org/your-2027-martech-budget-what-to-cut-and-what-to-protect/",
+        "https://blog.hubspot.com/marketing/ai-fact-checking-for-writers",
+        "https://blog.hubspot.com/marketing/aeo-content-strategy",
+        "https://www.practicalecommerce.com/use-ai-to-rewrite-supplier-product-copy",
+        "https://digiday.com/marketing/d-research-brands-focus-on-owned-channels-wavers-for-the-2026-holiday-season/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss",
+        "https://www.retaildive.com/news/cyber-monday-sales-growth-electronics-purchases-shoppers/875993/",
+        "https://techcrunch.com/2026/12/01/metas-muse-charm-is-officially-on-sale/",
+        "https://www.practicalecommerce.com/new-ecommerce-tools-december-1-2026",
+        "https://www.modernretail.co/operations/retailers-are-counting-on-bopis-to-save-their-holiday-margins/?utm_campaign=modernretaildis&utm_medium=rss&utm_source=general-rss",
+        "https://digiday.com/media/a-guide-to-googles-ai-licensing-programs-for-publishers/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss",
+        "https://www.adweek.com/media/adweek-tech-advantage-ai-pushes-enterprise-tech-to-advertise-to-everyone/",
+        "https://martech.org/why-adding-marketing-priorities-means-dropping-others/"
+      ],
+      "content_dates": [
+        "2026-11-30",
+        "2026-12-01"
+      ],
+      "sent_on_kst_date": "2026-12-02",
+      "selected_date": "2026-12-02",
+      "sent_at_kst": "2026-12-02T06:28:54.934230+09:00"
     }
   ]
 }
