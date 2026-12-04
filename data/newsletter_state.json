@@ -4,7 +4,6 @@
   "last_recipient_count": 59,
   "last_news_items": 12,
   "recently_sent_content_dates": [
-    "2026-11-19",
     "2026-11-20",
     "2026-11-21",
     "2026-11-22",
@@ -17,43 +16,19 @@
     "2026-11-29",
     "2026-11-30",
     "2026-12-02",
-    "2026-12-03"
+    "2026-12-03",
+    "2026-12-04"
   ],
   "last_sent_content_date": "2026-04-12",
-  "last_sent_date_ko": "2026-12-03",
-  "last_sent_date_en": "2026-12-03",
-  "last_sent_content_date_en": "2026-12-02",
-  "last_sent_at_kst_en": "2026-12-03T11:39:21.248827+09:00",
+  "last_sent_date_ko": "2026-12-04",
+  "last_sent_date_en": "2026-12-04",
+  "last_sent_content_date_en": "2026-12-03",
+  "last_sent_at_kst_en": "2026-12-04T13:35:37.053705+09:00",
   "last_recipient_count_en": 2,
-  "last_sent_content_date_ko": "2026-12-02",
-  "last_sent_at_kst_ko": "2026-12-03T11:39:18.869518+09:00",
+  "last_sent_content_date_ko": "2026-12-03",
+  "last_sent_at_kst_ko": "2026-12-04T13:35:34.644016+09:00",
   "last_recipient_count_ko": 66,
   "recently_sent_articles_ko": [
-    {
-      "fingerprint": "4d720ea4e51b82fc",
-      "urls": [
-        "https://podcast.smarterx.ai/shownotes/253",
-        "https://martech.org/doing-more-work-wont-make-you-a-more-valuable-marketer/",
-        "https://martech.org/enterprise-ai-governance-alone-cant-protect-your-brand/",
-        "https://martech.org/even-the-smartest-ai-needs-your-business-knowledge/",
-        "https://martech.org/when-ai-agents-evaluate-b2b-vendors-what-earns-consideration/",
-        "https://www.adweek.com/commerce/ad-buyers-embrace-retail-medias-honeymoon-with-streaming/",
-        "https://techcrunch.com/2026/11/17/daydreams-new-ai-agent-acts-as-your-personal-stylist-and-can-shop-for-you-too/",
-        "https://www.retaildive.com/news/home-depot-lowes-digital-sales-boost-q3-ecommerce/875054/",
-        "https://www.paymentsdive.com/news/klarna-launches-ai-concierge/875033/",
-        "https://www.practicalecommerce.com/new-ecommerce-tools-november-18-2026",
-        "https://techcrunch.com/2026/11/18/satya-nadella-predicts-ai-agents-will-reshuffle-the-economics-of-the-web/",
-        "https://www.retaildive.com/news/black-friday-2026-preview-ai-resale-stores/874163/"
-      ],
-      "content_dates": [
-        "2026-11-17",
-        "2026-11-18",
-        "2026-11-19"
-      ],
-      "sent_on_kst_date": "2026-11-19",
-      "selected_date": "2026-11-19",
-      "sent_at_kst": "2026-11-19T20:56:27.945791+09:00"
-    },
     {
       "fingerprint": "ad4f0cc990ac4b2b",
       "urls": [
@@ -355,34 +330,33 @@
       "sent_on_kst_date": "2026-12-03",
       "selected_date": "2026-12-03",
       "sent_at_kst": "2026-12-03T11:39:18.869518+09:00"
+    },
+    {
+      "fingerprint": "7e52f190d88eb5a3",
+      "urls": [
+        "https://martech.org/3-opportunities-to-close-the-ai-value-gap-in-marketing/",
+        "https://martech.org/4-soft-skills-critical-for-seos-in-2027/",
+        "https://www.marketingdive.com/news/ai-agents-obscure-advertisers-view-into-customer-journey-data-report/876282/",
+        "https://blog.hubspot.com/marketing/conversational-ads",
+        "https://www.adweek.com/media/forget-b2b-ai-marketing-startups-are-building-for-b2a/",
+        "https://digiday.com/sponsored/how-cpg-brands-use-ai-to-produce-campaign-ready-assets-at-scale/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss",
+        "https://blog.hubspot.com/marketing/improve-brand-visibility-ai-search",
+        "https://blog.hubspot.com/marketing/ai-campaign-planning",
+        "https://www.marketingaiinstitute.com/blog/ai-agents-automatiang-marketing-workflows",
+        "https://martech.org/the-cdp-space-shifts-again-as-zeta-global-acquires-tealium/",
+        "https://www.digitalcommerce360.com/2026/12/03/most-popular-paid-membership-programs/",
+        "https://www.digitalcommerce360.com/2026/12/03/instacart-extracart-multi-store-ordering/"
+      ],
+      "content_dates": [
+        "2026-12-02",
+        "2026-12-03"
+      ],
+      "sent_on_kst_date": "2026-12-04",
+      "selected_date": "2026-12-04",
+      "sent_at_kst": "2026-12-04T13:35:34.644016+09:00"
     }
   ],
   "recently_sent_articles_en": [
-    {
-      "fingerprint": "4d720ea4e51b82fc",
-      "urls": [
-        "https://martech.org/doing-more-work-wont-make-you-a-more-valuable-marketer/",
-        "https://martech.org/enterprise-ai-governance-alone-cant-protect-your-brand/",
-        "https://martech.org/even-the-smartest-ai-needs-your-business-knowledge/",
-        "https://podcast.smarterx.ai/shownotes/253",
-        "https://martech.org/when-ai-agents-evaluate-b2b-vendors-what-earns-consideration/",
-        "https://www.adweek.com/commerce/ad-buyers-embrace-retail-medias-honeymoon-with-streaming/",
-        "https://www.retaildive.com/news/black-friday-2026-preview-ai-resale-stores/874163/",
-        "https://techcrunch.com/2026/11/17/daydreams-new-ai-agent-acts-as-your-personal-stylist-and-can-shop-for-you-too/",
-        "https://www.retaildive.com/news/home-depot-lowes-digital-sales-boost-q3-ecommerce/875054/",
-        "https://www.paymentsdive.com/news/klarna-launches-ai-concierge/875033/",
-        "https://www.practicalecommerce.com/new-ecommerce-tools-november-18-2026",
-        "https://techcrunch.com/2026/11/18/satya-nadella-predicts-ai-agents-will-reshuffle-the-economics-of-the-web/"
-      ],
-      "content_dates": [
-        "2026-11-17",
-        "2026-11-18",
-        "2026-11-19"
-      ],
-      "sent_on_kst_date": "2026-11-19",
-      "selected_date": "2026-11-19",
-      "sent_at_kst": "2026-11-19T20:56:29.997680+09:00"
-    },
     {
       "fingerprint": "ad4f0cc990ac4b2b",
       "urls": [
@@ -683,6 +657,30 @@
       "sent_on_kst_date": "2026-12-03",
       "selected_date": "2026-12-03",
       "sent_at_kst": "2026-12-03T11:39:21.248827+09:00"
+    },
+    {
+      "fingerprint": "7e52f190d88eb5a3",
+      "urls": [
+        "https://martech.org/3-opportunities-to-close-the-ai-value-gap-in-marketing/",
+        "https://martech.org/4-soft-skills-critical-for-seos-in-2027/",
+        "https://blog.hubspot.com/marketing/improve-brand-visibility-ai-search",
+        "https://www.adweek.com/media/forget-b2b-ai-marketing-startups-are-building-for-b2a/",
+        "https://martech.org/the-cdp-space-shifts-again-as-zeta-global-acquires-tealium/",
+        "https://blog.hubspot.com/marketing/conversational-ads",
+        "https://digiday.com/sponsored/how-cpg-brands-use-ai-to-produce-campaign-ready-assets-at-scale/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss",
+        "https://www.marketingdive.com/news/ai-agents-obscure-advertisers-view-into-customer-journey-data-report/876282/",
+        "https://www.marketingaiinstitute.com/blog/ai-agents-automatiang-marketing-workflows",
+        "https://blog.hubspot.com/marketing/ai-campaign-planning",
+        "https://www.digitalcommerce360.com/2026/12/03/most-popular-paid-membership-programs/",
+        "https://www.digitalcommerce360.com/2026/12/03/instacart-extracart-multi-store-ordering/"
+      ],
+      "content_dates": [
+        "2026-12-02",
+        "2026-12-03"
+      ],
+      "sent_on_kst_date": "2026-12-04",
+      "selected_date": "2026-12-04",
+      "sent_at_kst": "2026-12-04T13:35:37.053705+09:00"
     }
   ]
 }
