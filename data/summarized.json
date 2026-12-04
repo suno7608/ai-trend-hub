@@ -1,58 +1,56 @@
 [
   {
-    "title": "How CPG brands use AI to produce campaign-ready assets at scale",
-    "link": "https://digiday.com/sponsored/how-cpg-brands-use-ai-to-produce-campaign-ready-assets-at-scale/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss",
-    "date_published": "2026-12-02",
-    "description": "Partner insights from Rocketium Before MegaFood changed its creative production process, making paid-media variations for just 15 products took more than 80 hours. The whole-food supplement brand still needed product detail pages, Amazon content and retailer-specific creative. Even with a campaign idea approved, turning it into everything the business needed took time. Generative AI seems […]",
+    "title": "Brands and retailers are taking a full-funnel approach to Reddit holiday advertising this BFCM",
+    "link": "https://digiday.com/media/brands-and-retailers-are-taking-a-full-funnel-approach-to-reddit-holiday-advertising-this-bfcm/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss",
+    "date_published": "2026-12-03",
+    "description": "Advertisers have run ads on Reddit for years, but more and more, they’re using the platform as a full-funnel tool for the holidays.",
     "source_id": "digiday",
     "source_name": "Digiday",
     "source_url": "https://digiday.com/feed",
     "categories": [
-      "ai_marketing",
-      "commerce"
+      "marketing",
+      "ai_marketing"
     ],
-    "relevance_score": 0.8,
+    "relevance_score": 0.62,
     "relevance_label": "high",
-    "title_en": "How CPG Brands Use AI to Produce Campaign-Ready Assets at Scale",
-    "summary_ko": "CPG 브랜드 MegaFood는 15개 제품의 유료 미디어 변형 소재를 제작하는 데 80시간 이상이 소요됐으나, 생성형 AI 도입으로 창작 생산 프로세스를 혁신했다. AI 솔루션 Rocketium을 활용해 제품 상세 페이지, 아마존 콘텐츠, 리테일러별 소재 등 다양한 캠페인 자산을 대규모로 신속하게 제작할 수 있게 됐다. 이는 캠페인 아이디어 승인 이후 실제 실행까지의 시간을 대폭 단축시키는 효과를 가져왔다.",
-    "summary_en": "CPG brand MegaFood previously spent over 80 hours producing paid-media variations for just 15 products before adopting AI-driven creative production. Using generative AI tools like Rocketium, brands can now scale campaign-ready assets including product detail pages, Amazon content, and retailer-specific creative much more efficiently. This transformation significantly reduces the time between campaign approval and full execution across channels.",
-    "so_what_ko": "LG D2C 조직은 다채널 캠페인 소재 제작에 생성형 AI를 도입해 제품별·채널별 맞춤 소재를 신속하게 대량 생산함으로써 마케팅 운영 효율을 높일 수 있다.",
-    "so_what_en": "LG D2C teams should explore generative AI creative platforms to dramatically reduce asset production time and scale personalized campaign materials across multiple retail and owned channels.",
+    "title_en": "Brands and Retailers Adopt Full-Funnel Reddit Strategy for BFCM Holiday Advertising",
+    "summary_ko": "브랜드와 리테일러들이 블랙프라이데이·사이버먼데이(BFCM) 시즌을 맞아 Reddit을 단순 광고 채널을 넘어 풀펀널 마케팅 도구로 활용하고 있다. 기존에는 인지도 제고 중심으로 Reddit 광고를 집행했으나, 이제는 구매 전환까지 아우르는 전략으로 진화하고 있다. 이는 Reddit 커뮤니티 특성상 구매 의도가 높은 소비자들이 모여 있어 하단 퍼널 성과도 기대할 수 있기 때문이다.",
+    "summary_en": "Brands and retailers are increasingly leveraging Reddit as a full-funnel advertising tool during the BFCM holiday season, moving beyond simple awareness campaigns. The platform's community-driven nature attracts high-intent consumers, making it effective for both upper and lower funnel marketing objectives. This shift reflects a broader trend of advertisers seeking alternative channels with engaged, purchase-ready audiences during peak retail periods.",
+    "so_what_ko": "LG D2C 조직은 Reddit의 테크·가전 관련 커뮤니티(예: r/hometheater, r/OLED)를 활용해 인지도부터 구매 전환까지 아우르는 풀펀널 캠페인을 테스트하고, 특히 신제품 출시 및 프로모션 시즌에 전략적으로 접근할 수 있다.",
+    "so_what_en": "LG D2C should explore Reddit's tech and home appliance communities (e.g., r/hometheater, r/OLED) for full-funnel holiday campaigns, leveraging high-intent audiences during key product launch and promotional windows.",
     "key_points": [
-      "MegaFood reduced 80+ hours of creative production time for 15 products using AI",
-      "Generative AI enables scalable production of product pages, Amazon content, and retailer-specific assets",
-      "AI bridges the gap between campaign ideation and multi-channel execution at speed",
-      "Rocketium is highlighted as a partner platform enabling this transformation"
+      "Reddit is evolving from a niche awareness platform to a full-funnel advertising tool for BFCM campaigns",
+      "High-intent community discussions on Reddit make it effective for lower-funnel conversion objectives",
+      "Brands are integrating Reddit into broader omnichannel holiday advertising strategies"
     ],
     "tags": [
-      "generative-ai",
-      "creative-production",
-      "cpg-marketing",
-      "campaign-automation",
-      "content-at-scale"
+      "reddit-advertising",
+      "full-funnel-marketing",
+      "bfcm",
+      "holiday-campaigns",
+      "social-commerce"
     ],
-    "confidence": 0.7,
+    "confidence": 0.6,
     "strategic_theme": "AI_MARKETING",
     "regions": [
-      "GLOBAL",
-      "AMER"
+      "AMER",
+      "GLOBAL"
     ],
-    "business_impact": "HIGH",
+    "business_impact": "MEDIUM",
     "sentiment": "OPPORTUNITY",
     "key_entities": [
-      "MegaFood",
-      "Rocketium",
-      "Amazon"
+      "Reddit",
+      "Digiday"
     ],
-    "one_line_insight_ko": "생성형 AI 기반 소재 제작 자동화는 D2C 브랜드가 대규모 멀티채널 캠페인을 훨씬 빠르고 효율적으로 실행할 수 있게 하는 핵심 역량이다.",
-    "one_line_insight_en": "Generative AI-powered creative automation is becoming a core competitive capability for D2C brands needing to scale campaign assets rapidly across multiple channels.",
+    "one_line_insight_ko": "Reddit이 BFCM 시즌 풀펀널 마케팅 채널로 부상하며, 테크·가전 브랜드에게 구매 의도 높은 소비자에 대한 새로운 접점을 제공하고 있다.",
+    "one_line_insight_en": "Reddit is emerging as a full-funnel holiday advertising channel, offering tech and appliance brands direct access to high-intent, community-engaged shoppers.",
     "ai_processed": true
   },
   {
-    "title": "Former RadioShack owners ordered to pay SEC over $6.6M",
-    "link": "https://www.retaildive.com/news/retail-ecommerce-ventures-pay-sec-over-6-million-tai-lopez/876148/",
-    "date_published": "2026-12-02",
-    "description": "Three leaders of the now-defunct Retail Ecommerce Ventures company settled a year after the agency alleged it ran a Ponzi scheme business.",
+    "title": "Could more store associates solve Dollar General’s FTC woes?",
+    "link": "https://www.retaildive.com/news/dollar-general-store-associates-solve-ftc-pricing-lawsuit-q3-earnings/876285/",
+    "date_published": "2026-12-03",
+    "description": "The retailer wouldn’t comment directly on the lawsuit, which alleged pricing discrepancies, but defended its existing labor investments.",
     "source_id": "retail_dive",
     "source_name": "Retail Dive",
     "source_url": "https://www.retaildive.com/feeds/news/",
@@ -60,26 +58,26 @@
       "commerce",
       "strategy"
     ],
-    "relevance_score": 0.2,
+    "relevance_score": 0.3,
     "relevance_label": "high",
-    "title_en": "Former RadioShack Owners Ordered to Pay SEC Over $6.6M in Ponzi Scheme Settlement",
-    "summary_ko": "라디오쉑의 전 소유주인 Retail Ecommerce Ventures(REV)의 세 명의 임원이 증권거래위원회(SEC)에 660만 달러 이상을 지불하라는 명령을 받았다. SEC는 REV가 폰지 사기 방식의 사업을 운영했다고 주장한 지 약 1년 만에 합의가 이루어졌다. 현재 사업이 중단된 REV는 한때 RadioShack, Pier 1 등 파산한 소매 브랜드를 인수해 이커머스로 재건하려 했던 기업이다.",
-    "summary_en": "Three leaders of the now-defunct Retail Ecommerce Ventures (REV) have settled with the SEC, agreeing to pay over $6.6 million following allegations that the company operated a Ponzi scheme. The settlement came approximately one year after the SEC filed its allegations against the firm. REV had previously acquired the brands of bankrupt retailers such as RadioShack and Pier 1, attempting to revive them through e-commerce.",
-    "so_what_ko": "이 사례는 D2C 이커머스 브랜드 재건 모델의 리스크를 상기시키며, 투명한 재무 운영과 거버넌스의 중요성을 강조한다.",
-    "so_what_en": "This case serves as a cautionary tale for D2C brand revival strategies built on acquired legacy assets, highlighting the critical importance of transparent financial governance and sustainable business models.",
+    "title_en": "Dollar General Faces FTC Pricing Lawsuit Amid Debate Over Store Associate Investment",
+    "summary_ko": "Dollar General이 가격 불일치 혐의로 FTC 소송에 직면한 가운데, 충분한 매장 직원 배치가 해결책이 될 수 있는지에 대한 논의가 이어지고 있다. 리테일러는 소송에 직접적인 언급을 피하면서도 기존 인력 투자를 방어하는 입장을 취했다. 이번 사태는 리테일 운영에서 가격 정확성과 인력 관리의 중요성을 재조명하고 있다.",
+    "summary_en": "Dollar General is facing an FTC lawsuit over alleged pricing discrepancies, with questions arising about whether increased store associate staffing could address the compliance issues. The retailer declined to comment directly on the lawsuit but defended its existing labor investments. The case highlights the operational and regulatory risks associated with inadequate in-store staffing and pricing accuracy.",
+    "so_what_ko": "LG D2C 조직은 온·오프라인 채널 전반에서 가격 일관성과 정확성을 보장하는 운영 프로세스를 강화해야 하며, 규제 리스크 방지 차원에서 가격 표시 정확성 모니터링 시스템 구축을 고려할 필요가 있다.",
+    "so_what_en": "LG D2C should ensure robust price accuracy and consistency across all channels, and consider investing in automated pricing monitoring systems to mitigate regulatory and reputational risks.",
     "key_points": [
-      "REV's three leaders settled with the SEC for over $6.6 million",
-      "SEC alleged REV operated a Ponzi scheme business model",
-      "REV had acquired bankrupt retail brands like RadioShack and Pier 1 for e-commerce revival",
-      "Settlement occurred approximately one year after initial SEC allegations"
+      "Dollar General faces FTC lawsuit alleging pricing discrepancies between shelf labels and checkout prices",
+      "Insufficient store staffing may be a contributing factor to pricing compliance failures",
+      "The case underscores operational risks of under-investment in frontline retail labor"
     ],
     "tags": [
-      "retail-fraud",
-      "sec-settlement",
-      "ecommerce-risk",
-      "brand-acquisition"
+      "retail-compliance",
+      "pricing-accuracy",
+      "ftc-regulation",
+      "store-operations",
+      "dollar-general"
     ],
-    "confidence": 0.9,
+    "confidence": 0.65,
     "strategic_theme": "RETAIL_TRANSFORMATION",
     "regions": [
       "AMER"
@@ -87,289 +85,235 @@
     "business_impact": "LOW",
     "sentiment": "NEUTRAL",
     "key_entities": [
-      "Retail Ecommerce Ventures",
-      "SEC",
-      "RadioShack",
-      "Pier 1",
-      "Tai Lopez"
+      "Dollar General",
+      "FTC"
     ],
-    "one_line_insight_ko": "파산 소매 브랜드의 이커머스 재건 모델은 지속 가능한 수익 구조 없이는 규제 리스크와 사기 위험에 노출될 수 있다.",
-    "one_line_insight_en": "E-commerce brand revival strategies built on distressed retail assets carry significant financial and regulatory risk without a sustainable underlying business model.",
+    "one_line_insight_ko": "Dollar General의 FTC 가격 소송은 리테일 운영에서 가격 정확성과 인력 투자 간의 연관성을 명확히 보여주는 규제 리스크 사례다.",
+    "one_line_insight_en": "Dollar General's FTC pricing lawsuit illustrates the regulatory and reputational risks of under-staffed retail operations failing to maintain price accuracy compliance.",
     "ai_processed": true
   },
   {
-    "title": "OpenAI Automated Its Own Work With AI Agents. Marketing Teams Can, Too",
-    "link": "https://www.marketingaiinstitute.com/blog/ai-agents-automatiang-marketing-workflows",
-    "date_published": "2026-12-02",
-    "description": "OpenAI has built what it calls its “Performance Factory”, a system of AI agents that can investigate and solve problems with performance. The company uses its Codex agents to investigate and fix slowdowns that make ChatGPT less responsive. Here is how the system works:",
-    "source_id": "marketing_ai_institute",
-    "source_name": "Marketing AI Institute",
-    "source_url": "https://www.marketingaiinstitute.com/blog/rss.xml",
+    "title": "Fulfillment’s role in retailers’ most popular paid membership programs",
+    "link": "https://www.digitalcommerce360.com/2026/12/03/most-popular-paid-membership-programs/",
+    "date_published": "2026-12-03",
+    "description": "From exclusive deal events to bundled perks, some of the most popular paid membership programs that retailers offer lean into omnichannel and fulfillment capabilities. Many of these benefits went on display when Walmart announced in October that it would package Walmart+ and Sam’s Club memberships into a single subscription. Free delivery is a key part […]\nThe post Fulfillment’s role in retailers’ most popular paid membership programs appeared first on Digital Commerce 360.",
+    "source_id": "digital_commerce_360",
+    "source_name": "Digital Commerce 360",
+    "source_url": "https://www.digitalcommerce360.com/feed",
     "categories": [
-      "ai_marketing",
-      "agentic_commerce",
-      "tech"
-    ],
-    "relevance_score": 0.9,
-    "relevance_label": "high",
-    "title_en": "OpenAI's 'Performance Factory' Shows How AI Agents Can Automate Marketing Workflows",
-    "summary_ko": "OpenAI는 'Performance Factory'라는 AI 에이전트 시스템을 구축해 ChatGPT의 성능 저하 문제를 Codex 에이전트가 자동으로 조사하고 해결하도록 했다. 이 시스템은 AI가 스스로 문제를 탐지하고, 원인을 분석하며, 수정까지 수행하는 자율적 워크플로우를 보여준다. Marketing AI Institute는 이와 동일한 AI 에이전트 접근 방식이 마케팅 팀의 반복적 워크플로우 자동화에도 적용 가능하다고 강조한다.",
-    "summary_en": "OpenAI has built a system called the 'Performance Factory,' which uses Codex AI agents to automatically investigate and resolve performance slowdowns in ChatGPT. The system demonstrates a fully autonomous workflow where AI agents detect issues, analyze root causes, and implement fixes without human intervention. The Marketing AI Institute highlights that the same agentic approach can be applied to automate repetitive marketing team workflows.",
-    "so_what_ko": "LG D2C 마케팅 팀은 OpenAI의 에이전트 자동화 모델을 참고해 캠페인 성과 모니터링, 보고서 생성, A/B 테스트 분석 등의 반복 업무를 AI 에이전트로 자동화할 수 있다.",
-    "so_what_en": "LG D2C marketing teams can draw inspiration from OpenAI's agentic automation model to automate repetitive tasks such as campaign performance monitoring, reporting, and A/B test analysis.",
-    "key_points": [
-      "OpenAI's 'Performance Factory' uses Codex AI agents to autonomously fix ChatGPT performance issues",
-      "The system demonstrates end-to-end autonomous problem detection, analysis, and resolution",
-      "The same agentic framework can be adapted for marketing workflow automation",
-      "AI agents can handle repetitive investigative and optimization tasks without human input"
-    ],
-    "tags": [
-      "ai-agents",
-      "workflow-automation",
-      "openai",
-      "marketing-automation",
-      "agentic-ai"
-    ],
-    "confidence": 0.8,
-    "strategic_theme": "AI_AGENT",
-    "regions": [
-      "GLOBAL"
-    ],
-    "business_impact": "HIGH",
-    "sentiment": "OPPORTUNITY",
-    "key_entities": [
-      "OpenAI",
-      "ChatGPT",
-      "Codex",
-      "Marketing AI Institute"
-    ],
-    "one_line_insight_ko": "OpenAI의 자율 AI 에이전트 시스템은 마케팅 팀이 반복적 운영 워크플로우를 자동화하는 실질적 청사진을 제공한다.",
-    "one_line_insight_en": "OpenAI's autonomous AI agent system offers a practical blueprint for marketing teams to fully automate repetitive operational workflows.",
-    "ai_processed": true
-  },
-  {
-    "title": "Conversational ads: What they are and how they work",
-    "link": "https://blog.hubspot.com/marketing/conversational-ads",
-    "date_published": "2026-12-02",
-    "description": "Conversational ads are paid advertising experiences that invite people into a two-way conversation through messaging apps, guided questions, or AI-powered interactions. In September 2026, the CDP Institute reported that ChatGPT was testing ads connecting users with branded AI agents, reflecting the format’s continued evolution.",
-    "source_id": "hubspot_marketing",
-    "source_name": "HubSpot Marketing Blog",
-    "source_url": "https://blog.hubspot.com/marketing/rss.xml",
-    "categories": [
-      "ai_marketing",
       "commerce",
-      "agentic_commerce"
-    ],
-    "relevance_score": 0.95,
-    "relevance_label": "high",
-    "title_en": "Conversational Ads: How AI-Powered Two-Way Ad Experiences Are Reshaping Digital Advertising",
-    "summary_ko": "대화형 광고(Conversational Ads)는 메시징 앱, 가이드 질문, AI 기반 인터랙션을 통해 소비자와 양방향 대화를 유도하는 유료 광고 형식이다. 2026년 9월 CDP 연구소는 ChatGPT가 사용자를 브랜드 AI 에이전트와 연결하는 광고 테스트를 진행 중이라고 보고했다. 이 형식은 단순 노출을 넘어 소비자가 브랜드와 직접 대화하며 정보를 얻고 구매 결정을 내릴 수 있는 새로운 광고 패러다임을 제시한다.",
-    "summary_en": "Conversational ads are a paid advertising format that invites consumers into two-way interactions through messaging apps, guided questions, or AI-powered experiences. In September 2026, the CDP Institute reported that ChatGPT was testing ads that connect users directly with branded AI agents, signaling the format's growing maturity. This format moves beyond passive ad exposure to enable active consumer-brand dialogue that can influence purchase decisions in real time.",
-    "so_what_ko": "LG D2C는 ChatGPT 및 메시징 플랫폼 기반 대화형 광고를 활용해 소비자와 제품 추천, 상담, 구매 유도를 하나의 광고 경험으로 통합하는 새로운 채널 전략을 검토해야 한다.",
-    "so_what_en": "LG D2C should explore conversational ad formats on ChatGPT and messaging platforms to integrate product recommendations, consultations, and purchase conversion into a single seamless ad experience.",
-    "key_points": [
-      "Conversational ads enable two-way consumer-brand dialogue via messaging apps or AI interactions",
-      "ChatGPT was reported testing ads linking users with branded AI agents as of September 2026",
-      "The format evolves advertising from passive exposure to active, guided purchase journeys",
-      "AI-powered conversational ads can personalize responses and offers in real time"
-    ],
-    "tags": [
-      "conversational-ads",
-      "ai-advertising",
-      "chatgpt-ads",
-      "branded-ai-agents",
-      "interactive-marketing"
-    ],
-    "confidence": 0.85,
-    "strategic_theme": "AI_MARKETING",
-    "regions": [
-      "GLOBAL"
-    ],
-    "business_impact": "HIGH",
-    "sentiment": "OPPORTUNITY",
-    "key_entities": [
-      "ChatGPT",
-      "OpenAI",
-      "CDP Institute",
-      "HubSpot"
-    ],
-    "one_line_insight_ko": "AI 기반 대화형 광고는 브랜드가 소비자와 실시간 양방향 소통으로 구매 여정을 직접 안내할 수 있는 차세대 광고 패러다임으로 부상하고 있다.",
-    "one_line_insight_en": "AI-powered conversational ads are emerging as a next-generation advertising paradigm that enables brands to guide consumers through the purchase journey via real-time two-way dialogue.",
-    "ai_processed": true
-  },
-  {
-    "title": "How to plan a marketing campaign with AI: Step by step",
-    "link": "https://blog.hubspot.com/marketing/ai-campaign-planning",
-    "date_published": "2026-12-02",
-    "description": "To plan a marketing campaign with AI, start with connected customer and performance data, set one measurable objective, and let AI draft the segments, offers, channels, and workflows. Then have a named person review every stage before launch and measure results against a baseline. AI campaign planning speeds up the drafting and analysis, but your team still decides the strategy, checks the claims, and approves what ships.",
-    "source_id": "hubspot_marketing",
-    "source_name": "HubSpot Marketing Blog",
-    "source_url": "https://blog.hubspot.com/marketing/rss.xml",
-    "categories": [
-      "ai_marketing",
-      "strategy"
-    ],
-    "relevance_score": 0.85,
-    "relevance_label": "high",
-    "title_en": "Step-by-Step Guide to Planning a Marketing Campaign with AI",
-    "summary_ko": "AI를 활용한 마케팅 캠페인 기획은 고객 데이터와 성과 데이터를 연결하고, 측정 가능한 단일 목표를 설정한 후 AI가 세그먼트, 오퍼, 채널, 워크플로우를 초안 작성하는 방식으로 진행된다. 각 단계마다 담당자가 AI의 출력물을 검토하고 승인한 후 출시하며, 결과는 기준선 대비 측정한다. AI는 초안 작성과 분석을 가속화하지만 전략 결정, 사실 확인, 최종 승인은 여전히 사람이 담당한다.",
-    "summary_en": "AI-assisted marketing campaign planning begins with connecting customer and performance data, setting a single measurable objective, and letting AI draft segments, offers, channels, and workflows. A designated human reviewer must approve each stage before launch, and results should be measured against a pre-established baseline. While AI accelerates drafting and analysis, human teams retain responsibility for strategy, fact-checking, and final approvals.",
-    "so_what_ko": "LG D2C 마케팅 팀은 AI를 캠페인 초안 및 분석 가속화 도구로 도입하되, 전략 판단과 최종 승인은 반드시 사람이 담당하는 하이브리드 운영 모델을 구축해야 한다.",
-    "so_what_en": "LG D2C marketing teams should adopt AI as an accelerator for campaign drafting and analysis while maintaining a human-in-the-loop governance model for strategic decisions and final approvals.",
-    "key_points": [
-      "Start AI campaign planning with connected customer and performance data plus one measurable objective",
-      "AI drafts segments, offers, channels, and workflows but humans review and approve each stage",
-      "Results must be measured against a pre-established baseline to validate AI-driven decisions",
-      "AI accelerates execution speed but does not replace human strategic judgment"
-    ],
-    "tags": [
-      "ai-campaign-planning",
-      "marketing-automation",
-      "human-in-the-loop",
-      "campaign-strategy",
-      "ai-workflow"
-    ],
-    "confidence": 0.85,
-    "strategic_theme": "AI_MARKETING",
-    "regions": [
-      "GLOBAL"
-    ],
-    "business_impact": "MEDIUM",
-    "sentiment": "OPPORTUNITY",
-    "key_entities": [
-      "HubSpot"
-    ],
-    "one_line_insight_ko": "AI 기반 캠페인 기획은 실행 속도를 높이지만, 전략적 판단과 품질 관리는 여전히 사람의 역할로 남아 하이브리드 운영 모델이 핵심이다.",
-    "one_line_insight_en": "AI-driven campaign planning accelerates execution but demands a human-in-the-loop governance model where people retain control over strategy and quality assurance.",
-    "ai_processed": true
-  },
-  {
-    "title": "The CDP space shifts again, as Zeta Global acquires Tealium",
-    "link": "https://martech.org/the-cdp-space-shifts-again-as-zeta-global-acquires-tealium/",
-    "date_published": "2026-12-02",
-    "description": "To sum up the CDP space in 2026: Data was nice, but decisioning and AI agents are even better. \nThe post The CDP space shifts again, as Zeta Global acquires Tealium appeared first on MarTech.",
-    "source_id": "martech_org",
-    "source_name": "MarTech.org",
-    "source_url": "https://martech.org/feed",
-    "categories": [
-      "ai_marketing",
-      "strategy"
-    ],
-    "relevance_score": 0.82,
-    "relevance_label": "high",
-    "title_en": "CDP Landscape Shifts: Zeta Global Acquires Tealium, Signaling Move from Data to AI Decisioning",
-    "summary_ko": "제타 글로벌이 텔리움을 인수하며 CDP 시장의 판도가 다시 한번 변화하고 있다. 2026년 CDP 트렌드의 핵심은 단순한 데이터 수집을 넘어 AI 기반 의사결정과 에이전트로의 전환이다. 이번 인수는 마케팅 기술 시장에서 통합 AI 플랫폼으로의 집중 현상을 가속화한다.",
-    "summary_en": "Zeta Global has acquired Tealium, marking another major consolidation in the Customer Data Platform space. The move reflects a broader industry shift from raw data management toward AI-driven decisioning and agent-based marketing. This acquisition signals that unified AI platforms are becoming the dominant model in martech.",
-    "so_what_ko": "LG D2C 조직은 단순 데이터 수집 플랫폼보다 AI 의사결정 기능을 갖춘 통합 CDP 솔루션 도입을 우선 검토해야 하며, 플랫폼 통합 흐름에 맞춰 기술 스택을 재평가해야 한다.",
-    "so_what_en": "LG D2C should prioritize evaluating integrated CDP solutions with AI decisioning capabilities over standalone data platforms, and reassess the martech stack in light of ongoing consolidation.",
-    "key_points": [
-      "Zeta Global acquires Tealium, reshaping the CDP competitive landscape",
-      "2026 CDP trend: shift from data collection to AI-driven decisioning and agents",
-      "Martech consolidation accelerating around unified AI platforms",
-      "Decisioning and AI agents are now the primary value drivers over raw data"
-    ],
-    "tags": [
-      "cdp",
-      "martech-consolidation",
-      "ai-decisioning",
-      "zeta-global",
-      "tealium"
-    ],
-    "confidence": 0.65,
-    "strategic_theme": "DATA_STRATEGY",
-    "regions": [
-      "GLOBAL",
-      "AMER"
-    ],
-    "business_impact": "HIGH",
-    "sentiment": "OPPORTUNITY",
-    "key_entities": [
-      "Zeta Global",
-      "Tealium",
-      "CDP"
-    ],
-    "one_line_insight_ko": "CDP 시장의 주도권이 데이터 관리에서 AI 에이전트 기반 의사결정으로 이동하고 있어, D2C 마케팅 기술 전략의 전면 재검토가 필요하다.",
-    "one_line_insight_en": "The CDP market is consolidating around AI decisioning and agents, making it critical for D2C organizations to evolve beyond data collection toward intelligent, action-oriented platforms.",
-    "ai_processed": true
-  },
-  {
-    "title": "4 soft skills critical for SEOs in 2027",
-    "link": "https://martech.org/4-soft-skills-critical-for-seos-in-2027/",
-    "date_published": "2026-12-02",
-    "description": "AI can generate recommendations in seconds. Knowing which ones to pursue and how to convince others to act on them can set you apart.\nThe post 4 soft skills critical for SEOs in 2027 appeared first on MarTech.",
-    "source_id": "martech_org",
-    "source_name": "MarTech.org",
-    "source_url": "https://martech.org/feed",
-    "categories": [
-      "ai_marketing",
       "strategy"
     ],
     "relevance_score": 0.55,
     "relevance_label": "high",
-    "title_en": "4 Soft Skills SEOs Need to Stay Relevant in an AI-Dominated 2027",
-    "summary_ko": "AI가 SEO 추천을 수초 내에 생성할 수 있는 시대에, 어떤 추천을 선택하고 조직을 설득하는 능력이 SEO 전문가의 핵심 역량으로 부상하고 있다. 기술적 역량만으로는 차별화가 어려워지면서, 커뮤니케이션·비판적 사고·협업 등 소프트 스킬의 중요성이 강조된다. 2027년을 앞두고 SEO 직군은 AI 도구를 활용하면서도 인간적 판단력을 갖춘 하이브리드 역량이 요구된다.",
-    "summary_en": "As AI tools can generate SEO recommendations in seconds, the ability to evaluate, prioritize, and persuade stakeholders to act on those insights is becoming the key differentiator for SEO professionals. Technical skills alone are no longer sufficient as AI commoditizes many routine tasks. The article highlights four soft skills—including critical thinking and communication—that SEOs must develop to remain valuable in 2027.",
-    "so_what_ko": "LG D2C 마케팅 팀은 AI 기반 SEO 도구 도입 시 도구 사용 능력뿐 아니라 결과를 해석하고 내부 이해관계자를 설득할 수 있는 인재 역량 개발에 함께 투자해야 한다.",
-    "so_what_en": "LG D2C marketing teams adopting AI-powered SEO tools must invest not only in tooling but also in developing team members' ability to critically evaluate AI outputs and drive organizational buy-in.",
+    "title_en": "Fulfillment Capabilities Become Core Differentiator in Retailers' Paid Membership Programs",
+    "summary_ko": "월마트의 Walmart+와 Sam's Club 멤버십 통합 발표 사례처럼, 주요 리테일러들의 유료 멤버십 프로그램이 이행(fulfillment) 역량을 핵심 혜택으로 내세우고 있다. 무료 배송, 빠른 배달, 옴니채널 혜택 등이 멤버십 가입의 주요 동인으로 작용하고 있다. 이는 단순 할인 혜택을 넘어 편의성과 물류 역량이 고객 로열티 프로그램의 경쟁력을 좌우하는 요소가 되었음을 보여준다.",
+    "summary_en": "Major retailers are differentiating their paid membership programs through fulfillment and omnichannel capabilities, as demonstrated by Walmart's bundling of Walmart+ and Sam's Club memberships. Free delivery and expedited fulfillment have emerged as primary drivers of paid membership value propositions. This trend signals a shift from discount-centric loyalty programs toward convenience and logistics-driven customer retention strategies.",
+    "so_what_ko": "LG D2C는 유료 멤버십 또는 구독 프로그램 설계 시 무료·빠른 배송, 설치 서비스 등 풀필먼트 혜택을 핵심 가치로 포함시켜 고객 로열티와 재구매율을 높이는 전략을 검토해야 한다.",
+    "so_what_en": "LG D2C should consider embedding fulfillment benefits—such as free delivery, expedited shipping, and installation services—as core pillars of any subscription or loyalty program to drive retention and repeat purchase.",
     "key_points": [
-      "AI can generate SEO recommendations instantly, raising the bar for human judgment",
-      "Soft skills such as critical thinking, communication, and persuasion are now differentiating factors",
-      "SEO professionals must develop hybrid competencies combining AI fluency with human insight",
-      "Organizational influence and stakeholder management are increasingly essential for SEOs"
+      "Walmart bundled Walmart+ and Sam's Club memberships, signaling convergence of fulfillment-driven loyalty programs",
+      "Free delivery is a key driver of paid membership value across top retail programs",
+      "Omnichannel fulfillment capabilities are becoming a primary competitive differentiator in loyalty strategies"
     ],
     "tags": [
-      "seo",
-      "soft-skills",
-      "ai-marketing",
-      "talent-development"
+      "paid-membership",
+      "fulfillment",
+      "omnichannel",
+      "loyalty-programs",
+      "retail-strategy"
     ],
-    "confidence": 0.6,
-    "strategic_theme": "AI_MARKETING",
+    "confidence": 0.7,
+    "strategic_theme": "CUSTOMER_EXPERIENCE",
     "regions": [
+      "AMER",
       "GLOBAL"
     ],
     "business_impact": "MEDIUM",
     "sentiment": "OPPORTUNITY",
     "key_entities": [
-      "SEO"
+      "Walmart",
+      "Walmart+",
+      "Sam's Club",
+      "Digital Commerce 360"
     ],
-    "one_line_insight_ko": "AI가 SEO 작업을 자동화할수록, 인간의 판단력과 설득력이 마케터의 핵심 경쟁력이 된다.",
-    "one_line_insight_en": "As AI automates SEO execution, human judgment and persuasion skills become the true competitive differentiators for marketing professionals.",
+    "one_line_insight_ko": "유료 멤버십 경쟁의 핵심이 할인에서 풀필먼트 역량으로 이동하고 있어, D2C 브랜드도 물류 편의성을 로열티 전략의 중심에 둬야 한다.",
+    "one_line_insight_en": "As fulfillment capabilities displace discounts as the core differentiator in paid membership programs, D2C brands must make logistics convenience a centerpiece of their loyalty strategy.",
     "ai_processed": true
   },
   {
-    "title": "Your customer journey wasn’t built for AI assistants",
-    "link": "https://martech.org/your-customer-journey-wasnt-built-for-ai-assistants/",
-    "date_published": "2026-12-02",
-    "description": "As consumers delegate buying tasks to AI assistants, rethink how your brand earns preference, demonstrates value, and drives sales.\nThe post Your customer journey wasn’t built for AI assistants appeared first on MarTech.",
-    "source_id": "martech_org",
-    "source_name": "MarTech.org",
-    "source_url": "https://martech.org/feed",
+    "title": "Instacart looks to drive more retail orders with ExtraCart",
+    "link": "https://www.digitalcommerce360.com/2026/12/03/instacart-extracart-multi-store-ordering/",
+    "date_published": "2026-12-03",
+    "description": "Instacart has launched a new feature that lets its users shop at two retailers without paying for a second delivery. On Wednesday (Dec. 2), the San Francisco-based delivery company rolled out ExtraCart nationwide in the U.S. After checking out at one store, customers now have 30 minutes to place an order from another nearby retailer. […]\nThe post Instacart looks to drive more retail orders with ExtraCart appeared first on Digital Commerce 360.",
+    "source_id": "digital_commerce_360",
+    "source_name": "Digital Commerce 360",
+    "source_url": "https://www.digitalcommerce360.com/feed",
     "categories": [
-      "agentic_commerce",
+      "commerce",
+      "strategy"
+    ],
+    "relevance_score": 0.6,
+    "relevance_label": "high",
+    "title_en": "Instacart Launches ExtraCart Feature Enabling Multi-Store Ordering with Single Delivery",
+    "summary_ko": "인스타카트가 미국 전역에 'ExtraCart' 기능을 출시해, 사용자가 한 매장에서 결제 후 30분 내 다른 인근 매장에서 추가 주문을 할 수 있으며 별도 배달비 없이 묶음 배송이 가능하다. 이 기능은 소비자의 쇼핑 편의성을 높이는 동시에 인스타카트 플랫폼 내 주문량 증대를 목표로 한다. 멀티스토어 주문 기능은 소비자 행동 패턴 변화와 함께 빠른 커머스(quick commerce) 생태계의 경쟁 심화를 반영한다.",
+    "summary_en": "Instacart has rolled out ExtraCart nationwide in the U.S., allowing users to place orders from two different retailers in a single delivery without paying an additional delivery fee. After checking out at one store, customers have a 30-minute window to add an order from a nearby retailer. The feature is designed to increase order volume on the Instacart platform while enhancing shopper convenience through multi-store bundling.",
+    "so_what_ko": "LG D2C는 인스타카트와 같은 빠른 배송 플랫폼과의 파트너십을 통해 가전 액세서리나 소모품의 즉시 배송 채널을 확대하고, 멀티스토어 쇼핑 트렌드를 활용한 번들 프로모션 기회를 모색할 수 있다.",
+    "so_what_en": "LG D2C should explore partnerships with quick-commerce platforms like Instacart to expand same-day delivery options for accessories and consumables, and leverage multi-store shopping trends for bundled promotional opportunities.",
+    "key_points": [
+      "ExtraCart allows Instacart users to order from two retailers in one delivery, with a 30-minute window after first checkout",
+      "The feature is available nationwide in the U.S. and aims to increase total order volume per session",
+      "Multi-store ordering represents a new convenience layer that could shift consumer expectations for delivery platforms"
+    ],
+    "tags": [
+      "instacart",
+      "quick-commerce",
+      "multi-store-ordering",
+      "last-mile-delivery",
+      "retail-tech"
+    ],
+    "confidence": 0.75,
+    "strategic_theme": "PLATFORM_ECOSYSTEM",
+    "regions": [
+      "AMER"
+    ],
+    "business_impact": "MEDIUM",
+    "sentiment": "OPPORTUNITY",
+    "key_entities": [
+      "Instacart",
+      "ExtraCart",
+      "Digital Commerce 360"
+    ],
+    "one_line_insight_ko": "인스타카트의 ExtraCart는 멀티스토어 묶음 배송으로 소비자 편의성을 극대화하며, D2C 브랜드에게 즉시 배송 채널 확장의 새로운 기회를 제공한다.",
+    "one_line_insight_en": "Instacart's ExtraCart raises the bar for delivery convenience by enabling multi-store bundling, creating new channel partnership opportunities for D2C brands seeking same-day reach.",
+    "ai_processed": true
+  },
+  {
+    "title": "Sociable: Snapchat expands AI-powered bot assistance to all advertisers",
+    "link": "https://www.marketingdive.com/news/sociable-snapchat-expands-ai-powered-bot-assistance-to-all-advertisers/876292/",
+    "date_published": "2026-12-03",
+    "description": "The tool, located in Snapchat Ads Manager, is designed to offer guidance on campaign set-up and streamline ad creation.",
+    "source_id": "marketing_dive",
+    "source_name": "Marketing Dive",
+    "source_url": "https://www.marketingdive.com/feeds/news/",
+    "categories": [
+      "marketing",
+      "ai_marketing"
+    ],
+    "relevance_score": 0.78,
+    "relevance_label": "high",
+    "title_en": "Snapchat Expands AI-Powered Ad Assistant to All Advertisers via Ads Manager",
+    "summary_ko": "스냅챗이 AI 기반 광고 지원 봇을 전체 광고주에게 개방하며, 캠페인 설정 가이드와 광고 소재 제작 간소화 기능을 Snapchat Ads Manager 내에서 제공한다. 이 도구는 광고 집행 경험이 적은 중소 광고주들도 손쉽게 캠페인을 구성할 수 있도록 돕는 것을 목표로 한다. AI 광고 도우미의 대중화는 소셜 미디어 플랫폼들이 광고 접근성 향상을 통해 광고주 저변 확대에 나서는 추세를 반영한다.",
+    "summary_en": "Snapchat has expanded its AI-powered advertising assistant bot to all advertisers through Snapchat Ads Manager, offering guidance on campaign setup and streamlining ad creation workflows. The tool is designed to lower the barrier to entry for smaller or less experienced advertisers by providing AI-driven campaign recommendations. This move reflects a broader industry trend of social platforms embedding AI assistance directly into ad management tools to grow their advertiser base.",
+    "so_what_ko": "LG D2C 마케팅팀은 Snapchat의 AI 광고 도우미를 활용해 젊은 소비자층을 타겟으로 한 캠페인을 보다 효율적으로 설정·최적화하고, AI 기반 광고 자동화 도구의 성과를 측정하여 플랫폼 전략에 반영할 수 있다.",
+    "so_what_en": "LG D2C marketing teams should pilot Snapchat's AI ad assistant for campaigns targeting younger demographics, using it as a benchmark to evaluate AI-driven ad automation tools across social platforms.",
+    "key_points": [
+      "Snapchat's AI-powered bot assistant is now available to all advertisers within Snapchat Ads Manager",
+      "The tool provides campaign setup guidance and streamlines the ad creation process",
+      "Expanding AI assistance to all advertisers lowers barriers to entry and broadens Snapchat's advertiser ecosystem"
+    ],
+    "tags": [
+      "snapchat",
+      "ai-advertising",
+      "ad-automation",
+      "social-media-marketing",
+      "campaign-optimization"
+    ],
+    "confidence": 0.72,
+    "strategic_theme": "AI_MARKETING",
+    "regions": [
+      "GLOBAL",
+      "AMER"
+    ],
+    "business_impact": "MEDIUM",
+    "sentiment": "OPPORTUNITY",
+    "key_entities": [
+      "Snapchat",
+      "Snapchat Ads Manager",
+      "Marketing Dive"
+    ],
+    "one_line_insight_ko": "Snapchat의 AI 광고 봇 전면 개방은 소셜 광고 플랫폼이 AI 자동화를 통해 광고주 접근성을 낮추고 생태계를 확장하는 흐름의 일환이다.",
+    "one_line_insight_en": "Snapchat's universal rollout of its AI ad assistant marks a pivotal step in social platforms democratizing ad creation through automation, lowering barriers for all advertiser tiers.",
+    "ai_processed": true
+  },
+  {
+    "title": "Sally Beauty teams with Uber for value-focused holiday campaign",
+    "link": "https://www.marketingdive.com/news/sally-beauty-teams-with-uber-for-value-focused-holiday-campaign/876209/",
+    "date_published": "2026-12-03",
+    "description": "The effort includes co-branded vehicles that will drive the streets of Los Angeles and a promotion code offering $10 off a ride to a Sally Beauty store.",
+    "source_id": "marketing_dive",
+    "source_name": "Marketing Dive",
+    "source_url": "https://www.marketingdive.com/feeds/news/",
+    "categories": [
+      "marketing"
+    ],
+    "relevance_score": 0.35,
+    "relevance_label": "high",
+    "title_en": "Sally Beauty Partners with Uber for Value-Driven Holiday Campaign in Los Angeles",
+    "summary_ko": "샐리 뷰티는 우버와 협력하여 로스앤젤레스 거리를 달리는 공동 브랜드 차량과 $10 할인 프로모션 코드를 제공하는 홀리데이 캠페인을 진행했다. 이 캠페인은 가치 중심의 소비자 혜택을 강조하며 오프라인 매장 방문을 유도하는 전략을 취한다. 두 브랜드의 협업은 라이드쉐어 플랫폼을 활용한 오프라인 매장 트래픽 유도의 사례로 주목된다.",
+    "summary_en": "Sally Beauty has teamed up with Uber for a value-focused holiday campaign featuring co-branded vehicles driving through Los Angeles streets. The campaign includes a promotional code offering customers $10 off a ride to a Sally Beauty store. The partnership leverages Uber's ride-share platform to drive physical foot traffic to Sally Beauty's retail locations.",
+    "so_what_ko": "라이드쉐어 플랫폼과의 협업을 통해 오프라인 매장 방문을 유도하는 전략은 LG D2C에서도 파트너십 기반 옴니채널 고객 유입 모델로 참고할 수 있다.",
+    "so_what_en": "Leveraging ride-share partnerships to drive in-store traffic offers LG D2C a potential omnichannel model for increasing physical retail engagement through strategic brand collaborations.",
+    "key_points": [
+      "Sally Beauty와 Uber의 공동 브랜드 차량이 LA 거리에서 운행됨",
+      "샐리 뷰티 매장 방문 시 $10 우버 할인 코드 제공",
+      "가치 중심 소비자 혜택을 통한 홀리데이 시즌 오프라인 트래픽 유도 전략"
+    ],
+    "tags": [
+      "brand-partnership",
+      "omnichannel",
+      "holiday-campaign",
+      "retail-traffic",
+      "ride-share"
+    ],
+    "confidence": 0.7,
+    "strategic_theme": "CUSTOMER_EXPERIENCE",
+    "regions": [
+      "AMER"
+    ],
+    "business_impact": "LOW",
+    "sentiment": "NEUTRAL",
+    "key_entities": [
+      "Sally Beauty",
+      "Uber"
+    ],
+    "one_line_insight_ko": "라이드쉐어 플랫폼을 오프라인 매장 유입 채널로 활용하는 크로스브랜드 협업 전략이 홀리데이 시즌 가치 소구에 효과적으로 활용될 수 있다.",
+    "one_line_insight_en": "Cross-brand partnerships with ride-share platforms can serve as a novel offline traffic channel, blending value-driven incentives with physical retail engagement during key seasonal periods.",
+    "ai_processed": true
+  },
+  {
+    "title": "AI agents obscure advertisers’ view into customer journey data: report",
+    "link": "https://www.marketingdive.com/news/ai-agents-obscure-advertisers-view-into-customer-journey-data-report/876282/",
+    "date_published": "2026-12-03",
+    "description": "The window into sales data has been resilient, but everything between first interaction and conversion is growing murkier, the IAB found.",
+    "source_id": "marketing_dive",
+    "source_name": "Marketing Dive",
+    "source_url": "https://www.marketingdive.com/feeds/news/",
+    "categories": [
       "ai_marketing",
       "strategy"
     ],
     "relevance_score": 0.95,
     "relevance_label": "high",
-    "title_en": "Your Customer Journey Wasn't Built for AI Assistants — Here's What to Do",
-    "summary_ko": "소비자들이 구매 결정을 AI 어시스턴트에게 위임하기 시작하면서 기존 고객 여정 설계가 근본적으로 도전받고 있다. 브랜드는 AI가 중간에서 선호도를 형성하고 구매를 유도하는 새로운 환경에서 어떻게 가치를 증명하고 선택받을지 재설계해야 한다. 에이전틱 커머스 시대에 맞는 브랜드 전략과 콘텐츠 최적화가 시급한 과제로 떠올랐다.",
-    "summary_en": "As consumers increasingly delegate purchasing decisions to AI assistants, traditional customer journey frameworks are becoming obsolete. Brands must rethink how they establish preference, demonstrate value, and generate sales in an environment where AI intermediaries filter and influence buying decisions. The article urges marketers to redesign touchpoints and content strategies for AI-mediated commerce.",
-    "so_what_ko": "LG D2C는 AI 어시스턴트가 제품 추천과 구매를 대행하는 에이전틱 커머스 환경을 대비해 브랜드 선호도 신호, 구조화된 제품 데이터, AI 친화적 콘텐츠 최적화 전략을 즉시 수립해야 한다.",
-    "so_what_en": "LG D2C must urgently develop strategies for agentic commerce—optimizing structured product data, brand preference signals, and AI-readable content to remain competitive as AI assistants take over purchasing decisions.",
+    "title_en": "IAB Report: AI Agents Are Obscuring Advertiser Visibility into Customer Journey Data",
+    "summary_ko": "IAB 보고서에 따르면 AI 에이전트의 확산으로 광고주들이 고객 여정 데이터에 대한 가시성을 잃어가고 있다. 판매 전환 데이터는 비교적 유지되고 있으나, 첫 접점부터 전환 사이의 중간 단계 데이터가 점점 불투명해지고 있다. 이는 AI가 소비자의 탐색 및 의사결정 과정을 대리 수행하면서 기존 어트리뷰션 모델에 심각한 도전을 제기하고 있음을 의미한다.",
+    "summary_en": "According to an IAB report, the proliferation of AI agents is significantly obscuring advertisers' ability to track customer journey data. While sales conversion data remains relatively intact, the visibility into everything between the first interaction and final conversion is becoming increasingly murky. This poses a fundamental challenge to existing attribution models as AI agents increasingly mediate consumer discovery and decision-making processes.",
+    "so_what_ko": "AI 에이전트가 소비자 구매 여정을 대리하면서 LG D2C의 기존 마케팅 어트리뷰션 모델이 무력화될 수 있으며, AI 환경에서도 작동하는 새로운 데이터 전략과 퍼스트파티 데이터 확보가 시급하다.",
+    "so_what_en": "As AI agents increasingly mediate consumer journeys, LG D2C must urgently rethink its attribution frameworks and invest in first-party data strategies that remain effective even when mid-funnel visibility is obscured.",
     "key_points": [
-      "Consumers are delegating buying tasks to AI assistants, disrupting traditional customer journeys",
-      "Brands need to rethink how to earn AI-mediated preference and drive sales",
-      "Existing touchpoints and content strategies must be redesigned for AI intermediaries",
-      "Agentic commerce represents a fundamental shift in how brand value is communicated and acted upon"
+      "IAB 보고서: AI 에이전트가 고객 여정 중간 데이터의 가시성을 저하시킴",
+      "전환(판매) 데이터는 유지되나 첫 접점~전환 사이 데이터가 불투명해짐",
+      "기존 광고 어트리뷰션 모델의 근본적 재검토 필요성 대두",
+      "AI가 소비자 탐색·의사결정을 대리함에 따라 광고주 인사이트 약화"
     ],
     "tags": [
-      "agentic-commerce",
-      "ai-assistants",
+      "ai-agents",
       "customer-journey",
-      "brand-strategy"
+      "data-attribution",
+      "agentic-commerce",
+      "advertising"
     ],
-    "confidence": 0.7,
+    "confidence": 0.85,
     "strategic_theme": "AI_AGENT",
     "regions": [
       "GLOBAL"
@@ -377,343 +321,386 @@
     "business_impact": "HIGH",
     "sentiment": "THREAT",
     "key_entities": [
-      "AI assistants"
+      "IAB",
+      "AI Agents"
     ],
-    "one_line_insight_ko": "AI 어시스턴트가 구매 결정을 대행하는 시대, D2C 브랜드는 사람이 아닌 AI에게 선택받는 전략을 새롭게 설계해야 한다.",
-    "one_line_insight_en": "In an era where AI assistants mediate purchases, D2C brands must redesign their strategies to earn preference from algorithms, not just consumers.",
+    "one_line_insight_ko": "AI 에이전트가 소비자 여정을 대리하면서 광고주의 중간 퍼널 데이터 가시성이 근본적으로 위협받고 있어, D2C 조직의 어트리뷰션 전략 전면 재설계가 불가피하다.",
+    "one_line_insight_en": "AI agents acting as consumer intermediaries are fundamentally undermining mid-funnel attribution visibility, making a complete overhaul of D2C marketing measurement strategies an urgent priority.",
     "ai_processed": true
   },
   {
-    "title": "With Super Bowl 61, Disney builds new template for tentpole advertising",
-    "link": "https://www.marketingdive.com/news/with-super-bowl-61-disney-builds-new-template-for-tentpole-advertising/876080/",
-    "date_published": "2026-12-02",
-    "description": "Along with airing on ESPN for the first time, Super Bowl LXI will draw on IP like “Star Wars” as a showcase for the company’s unified One Disney strategy.",
+    "title": "Abercrombie & Fitch casts real-life ‘Off Campus’ couple for holiday campaign",
+    "link": "https://www.marketingdive.com/news/abercrombie-fitch-casts-real-life-off-campus-couple-for-holiday-campaig/876264/",
+    "date_published": "2026-12-03",
+    "description": "Mika Abdalla and Josh Heuston, two of the stars of the hit Prime Video show, celebrate their first Christmas together in a rom-com-inspired brand video.",
     "source_id": "marketing_dive",
     "source_name": "Marketing Dive",
     "source_url": "https://www.marketingdive.com/feeds/news/",
     "categories": [
-      "marketing",
-      "strategy"
+      "marketing"
     ],
-    "relevance_score": 0.42,
+    "relevance_score": 0.25,
     "relevance_label": "high",
-    "title_en": "Disney Creates New Tentpole Advertising Template with Super Bowl LXI on ESPN",
-    "summary_ko": "디즈니는 슈퍼볼 61회를 ESPN에서 처음으로 중계하면서 '스타워즈' 등 자사 IP를 활용한 통합 광고 전략인 'One Disney' 모델을 선보일 계획이다. 이번 슈퍼볼은 디즈니의 미디어 자산과 IP를 유기적으로 연결하는 텐트폴 광고의 새로운 템플릿을 제시한다. 대형 스포츠 이벤트를 통합 브랜드 전략의 쇼케이스로 활용하는 디즈니의 접근법이 광고 업계에 새 기준을 제시할 것으로 보인다.",
-    "summary_en": "Disney is using Super Bowl LXI—airing on ESPN for the first time—as a showcase for its unified 'One Disney' brand strategy, leveraging IP such as Star Wars for advertising. The event represents a new template for tentpole advertising that integrates Disney's media assets and intellectual properties. Disney's approach signals a broader trend of using major live events as platforms for cohesive, cross-asset brand storytelling.",
-    "so_what_ko": "대형 스포츠 이벤트를 통합 브랜드 전략의 플랫폼으로 활용하는 디즈니 사례는, LG D2C가 주요 이벤트 마케팅 시 브랜드 IP와 미디어 채널을 유기적으로 연계하는 전략을 고려할 수 있음을 시사한다.",
-    "so_what_en": "Disney's integrated tentpole strategy offers LG D2C a reference model for leveraging major live events to unify brand messaging across channels and product lines.",
+    "title_en": "Abercrombie & Fitch Casts Real-Life 'Off Campus' Couple in Rom-Com Holiday Campaign",
+    "summary_ko": "아베크롬비 앤 피치는 아마존 프라임 비디오의 인기 드라마 '오프 캠퍼스' 실제 커플인 미카 아발라와 조시 휴스턴을 홀리데이 캠페인에 기용했다. 두 배우가 첫 크리스마스를 함께 보내는 로맨틱 코미디 형식의 브랜드 영상이 제작됐다. 이 캠페인은 콘텐츠 IP와 실제 연예인 관계를 활용한 감성적 스토리텔링 마케팅 전략을 보여준다.",
+    "summary_en": "Abercrombie & Fitch has cast Mika Abdalla and Josh Heuston, real-life couple and stars of the Prime Video hit 'Off Campus,' in its holiday brand campaign. The campaign features a rom-com-inspired video celebrating the couple's first Christmas together. This effort demonstrates a strategy of leveraging entertainment IP connections and authentic celebrity relationships for emotionally resonant seasonal storytelling.",
+    "so_what_ko": "IP 연계 셀러브리티 캐스팅을 통한 감성 스토리텔링은 브랜드 친밀감을 높이는 전략으로, LG D2C도 콘텐츠 플랫폼과의 협업을 통한 감성 마케팅 접근을 검토할 수 있다.",
+    "so_what_en": "Entertainment IP-linked celebrity casting for authentic storytelling offers LG D2C a reference model for emotionally engaging campaigns, particularly through collaborations with streaming platforms.",
     "key_points": [
-      "Super Bowl LXI airs on ESPN for the first time, expanding Disney's platform integration",
-      "Disney leverages IP like Star Wars as part of a unified 'One Disney' advertising strategy",
-      "Tentpole events are being used as showcases for cross-asset brand storytelling",
-      "This sets a new template for how media companies can use live sports for brand unification"
+      "Prime Video 드라마 'Off Campus' 실제 커플 배우를 브랜드 캠페인에 기용",
+      "로맨틱 코미디 형식의 감성 홀리데이 브랜드 영상 제작",
+      "콘텐츠 IP와 실제 연예인 관계를 활용한 진정성 있는 스토리텔링"
     ],
     "tags": [
-      "tentpole-advertising",
-      "disney",
-      "super-bowl",
-      "brand-strategy",
-      "media"
+      "celebrity-marketing",
+      "brand-storytelling",
+      "holiday-campaign",
+      "entertainment-ip",
+      "influencer"
     ],
     "confidence": 0.75,
     "strategic_theme": "AI_MARKETING",
+    "regions": [
+      "AMER",
+      "GLOBAL"
+    ],
+    "business_impact": "LOW",
+    "sentiment": "NEUTRAL",
+    "key_entities": [
+      "Abercrombie & Fitch",
+      "Prime Video",
+      "Mika Abdalla",
+      "Josh Heuston"
+    ],
+    "one_line_insight_ko": "스트리밍 IP와 연동된 실제 셀러브리티 관계를 활용한 감성 캠페인은 브랜드 진정성과 소비자 공감을 동시에 확보하는 효과적인 홀리데이 마케팅 전략이다.",
+    "one_line_insight_en": "Linking real celebrity relationships to entertainment IP creates authentic emotional resonance, offering brands a compelling formula for high-engagement holiday storytelling.",
+    "ai_processed": true
+  },
+  {
+    "title": "Reese’s reimagines Christmas traditions with Peanut Butter Tree farm",
+    "link": "https://www.marketingdive.com/news/reeses-reimagines-christmas-traditions-with-peanut-butter-tree-farm/876208/",
+    "date_published": "2026-12-03",
+    "description": "The Hershey brand is spotlighting its seasonal candy in a campaign that spans episodic social content, creator partnerships and experiential activations.",
+    "source_id": "marketing_dive",
+    "source_name": "Marketing Dive",
+    "source_url": "https://www.marketingdive.com/feeds/news/",
+    "categories": [
+      "marketing"
+    ],
+    "relevance_score": 0.28,
+    "relevance_label": "high",
+    "title_en": "Reese's Reimagines Holiday Traditions with Peanut Butter Tree Farm Campaign",
+    "summary_ko": "허쉬 브랜드 리세스는 계절 한정 캔디를 중심으로 에피소드형 소셜 콘텐츠, 크리에이터 파트너십, 체험형 액티베이션을 결합한 홀리데이 캠페인을 전개했다. 캠페인은 '피넛 버터 트리 팜'이라는 독특한 콘셉트로 크리스마스 전통을 재해석하는 창의적 접근을 택했다. 멀티채널 콘텐츠 전략과 오프라인 체험 요소를 결합하여 브랜드 경험을 확장하는 모델을 제시한다.",
+    "summary_en": "Reese's, a Hershey brand, launched a holiday campaign centered around its seasonal candy, combining episodic social content, creator partnerships, and experiential activations. The campaign reimagines Christmas traditions through the unique concept of a 'Peanut Butter Tree Farm.' It presents an integrated multi-channel content strategy that extends brand experience through both digital and physical touchpoints.",
+    "so_what_ko": "에피소드형 소셜 콘텐츠와 오프라인 체험 액티베이션을 결합한 멀티채널 캠페인 구조는 LG D2C의 시즌 마케팅에서 브랜드 세계관 구축과 소비자 참여를 동시에 강화하는 모델로 참고할 수 있다.",
+    "so_what_en": "The integration of episodic social content with experiential activations offers LG D2C a scalable model for building immersive brand worlds and deepening consumer engagement during seasonal campaigns.",
+    "key_points": [
+      "에피소드형 소셜 콘텐츠, 크리에이터 파트너십, 체험 액티베이션을 결합한 통합 캠페인",
+      "'피넛 버터 트리 팜'이라는 독창적 콘셉트로 크리스마스 전통 재해석",
+      "디지털과 오프라인 접점을 연결하는 멀티채널 브랜드 경험 확장 전략"
+    ],
+    "tags": [
+      "experiential-marketing",
+      "social-content",
+      "creator-partnership",
+      "holiday-campaign",
+      "brand-activation"
+    ],
+    "confidence": 0.72,
+    "strategic_theme": "CUSTOMER_EXPERIENCE",
     "regions": [
       "AMER"
     ],
     "business_impact": "LOW",
     "sentiment": "NEUTRAL",
     "key_entities": [
-      "Disney",
-      "ESPN",
-      "Super Bowl",
-      "Star Wars",
-      "One Disney"
+      "Reese's",
+      "Hershey"
     ],
-    "one_line_insight_ko": "디즈니는 슈퍼볼을 'One Disney' 전략의 쇼케이스로 활용하며 IP 통합 마케팅의 새 기준을 제시한다.",
-    "one_line_insight_en": "Disney is redefining tentpole advertising by using the Super Bowl as a unified showcase for its IP and media assets under the One Disney strategy.",
+    "one_line_insight_ko": "에피소드형 소셜 콘텐츠와 체험 액티베이션을 결합한 멀티채널 캠페인은 시즌 마케팅에서 브랜드 세계관을 확장하고 소비자 참여를 극대화하는 효과적인 전략이다.",
+    "one_line_insight_en": "Combining episodic social storytelling with physical experiential activations creates a powerful multi-touchpoint brand world that maximizes consumer engagement during seasonal campaigns.",
     "ai_processed": true
   },
   {
-    "title": "OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots",
-    "link": "https://openai.com/index/expanding-our-salesforce-partnership",
-    "date_published": "2026-12-02",
-    "description": "OpenAI and Salesforce expand their partnership to bring sales, marketing, and revenue operations workflows to ChatGPT and dots through the updated plugin.",
-    "source_id": "openai_blog",
-    "source_name": "OpenAI Blog",
-    "source_url": "https://openai.com/news/rss.xml",
+    "title": "How to improve brand visibility in AI search: 8 data-backed content changes to try",
+    "link": "https://blog.hubspot.com/marketing/improve-brand-visibility-ai-search",
+    "date_published": "2026-12-03",
+    "description": "So, you did the SEO work. Your pages rank in Google. Your traffic report looks good. Then a prospect turns to AI, and your brand is nowhere to be found. I’ve been there, and it feels like a big digital slap in the face.",
+    "source_id": "hubspot_marketing",
+    "source_name": "HubSpot Marketing Blog",
+    "source_url": "https://blog.hubspot.com/marketing/rss.xml",
     "categories": [
-      "agentic_commerce",
       "ai_marketing",
-      "tech"
+      "strategy"
     ],
-    "relevance_score": 0.92,
+    "relevance_score": 0.88,
     "relevance_label": "high",
-    "title_en": "OpenAI and Salesforce Expand Partnership to Bring CRM Workflows into ChatGPT",
-    "summary_ko": "오픈AI와 세일즈포스가 파트너십을 확대하여 영업, 마케팅, 매출 운영 워크플로우를 ChatGPT와 통합하는 플러그인을 출시했다. 이번 협력은 AI 에이전트가 CRM 데이터를 직접 활용해 비즈니스 의사결정을 지원하는 방향으로 진화하고 있음을 보여준다. 세일즈포스의 업무 프로세스가 ChatGPT 환경 안으로 들어오면서 에이전틱 비즈니스 운영의 가시적인 사례가 등장했다.",
-    "summary_en": "OpenAI and Salesforce have expanded their partnership through an updated plugin that brings sales, marketing, and revenue operations workflows directly into ChatGPT. This integration enables AI agents to leverage CRM data for business decision-making within a conversational AI environment. The collaboration represents a concrete step toward agentic business operations where AI assistants can execute complex enterprise workflows.",
-    "so_what_ko": "LG D2C는 ChatGPT와 세일즈포스 통합 사례를 참고하여 자사 CRM 및 커머스 데이터를 AI 에이전트와 연결하는 아키텍처 구축을 조기에 검토함으로써 에이전틱 운영 역량을 선제적으로 확보해야 한다.",
-    "so_what_en": "LG D2C should explore early integration of its CRM and commerce data with AI agent frameworks, using the OpenAI-Salesforce model as a reference for building agentic operational capabilities.",
+    "title_en": "8 Data-Backed Content Changes to Improve Brand Visibility in AI Search",
+    "summary_ko": "HubSpot 마케팅 블로그는 기존 SEO로 구글 검색 순위를 확보했더라도 AI 검색에서는 브랜드 노출이 되지 않는 문제를 지적하며, AI 검색 가시성 향상을 위한 8가지 데이터 기반 콘텐츠 전략을 제시했다. AI 검색 엔진은 기존 키워드 중심 SEO와 다른 콘텐츠 구조와 형식을 선호하며, 이에 맞는 최적화 전략이 필요하다. 브랜드가 AI 답변에 인용되기 위해서는 콘텐츠의 신뢰성, 구체성, 구조화된 정보 제공 방식을 근본적으로 재검토해야 한다.",
+    "summary_en": "HubSpot's marketing blog highlights the growing disconnect between traditional SEO success and AI search visibility, noting that brands ranking well on Google may be entirely absent from AI-generated responses. The article presents 8 data-backed content changes designed to improve brand discoverability within AI search environments. It underscores the need for brands to fundamentally rethink content structure, credibility signals, and information formatting to earn citations in AI-driven answers.",
+    "so_what_ko": "LG D2C는 기존 SEO 전략만으로는 AI 검색 환경에서의 브랜드 노출을 보장할 수 없으므로, AI 검색 최적화(AEO)를 위한 콘텐츠 전략 재설계와 구조화된 데이터 강화를 즉시 추진해야 한다.",
+    "so_what_en": "LG D2C cannot rely solely on traditional SEO to maintain brand visibility in AI search environments and must immediately pursue AI-optimized content strategies including structured data enhancement and authoritative content signals.",
     "key_points": [
-      "OpenAI and Salesforce expand partnership via an updated plugin connecting CRM workflows to ChatGPT",
-      "Sales, marketing, and revenue operations can now be accessed and acted on within ChatGPT",
-      "This signals a major step toward AI-agent-driven enterprise operations",
-      "The integration demonstrates how agentic AI is moving from concept to enterprise reality"
+      "기존 구글 SEO 순위가 AI 검색 노출로 이어지지 않는 새로운 가시성 문제 대두",
+      "AI 검색 가시성 향상을 위한 8가지 데이터 기반 콘텐츠 최적화 전략 제시",
+      "콘텐츠 신뢰성, 구체성, 구조화된 정보 제공이 AI 인용의 핵심 요소",
+      "브랜드의 AI 검색 최적화(AEO)를 위한 SEO 전략의 근본적 재검토 필요"
     ],
     "tags": [
-      "openai",
-      "salesforce",
-      "agentic-commerce",
-      "crm-integration",
-      "chatgpt"
+      "ai-search",
+      "seo-optimization",
+      "brand-visibility",
+      "content-strategy",
+      "aeo"
     ],
-    "confidence": 0.72,
-    "strategic_theme": "AI_AGENT",
+    "confidence": 0.82,
+    "strategic_theme": "AI_MARKETING",
     "regions": [
       "GLOBAL"
     ],
     "business_impact": "HIGH",
     "sentiment": "OPPORTUNITY",
     "key_entities": [
-      "OpenAI",
-      "Salesforce",
-      "ChatGPT"
+      "HubSpot",
+      "Google"
     ],
-    "one_line_insight_ko": "오픈AI-세일즈포스 통합은 AI 에이전트가 기업 영업·마케팅 워크플로우를 직접 실행하는 에이전틱 운영 시대의 본격적 개막을 알린다.",
-    "one_line_insight_en": "The OpenAI-Salesforce integration marks the practical arrival of agentic enterprise operations, where AI assistants can directly execute sales and marketing workflows.",
+    "one_line_insight_ko": "AI 검색 시대에는 기존 SEO 순위가 브랜드 가시성을 보장하지 않으므로, AI 답변에 인용되기 위한 구조화된 콘텐츠 전략으로의 전환이 D2C 브랜드의 핵심 과제가 된다.",
+    "one_line_insight_en": "In the AI search era, traditional SEO rankings no longer guarantee brand visibility, making the shift to structured, citation-worthy content strategies a critical imperative for D2C brands.",
     "ai_processed": true
   },
   {
-    "title": "Celebs Face the Music on Their Listening Habits in Spotify&#8217;s First Global Wrapped Ad",
-    "link": "https://www.adweek.com/creativity/celebs-face-the-music-on-their-listening-habits-in-spotifys-first-global-wrapped-ad/",
-    "date_published": "2026-12-02",
-    "description": "Spotify captures the fun banter and confessions surrounding Wrapped in its first global brand film for the annual campaign.",
-    "source_id": "adweek",
-    "source_name": "Adweek",
-    "source_url": "https://www.adweek.com/feed",
+    "title": "3 opportunities to close the AI value gap in marketing",
+    "link": "https://martech.org/3-opportunities-to-close-the-ai-value-gap-in-marketing/",
+    "date_published": "2026-12-03",
+    "description": "Takeaways from MAICON explore how marketers can turn AI experimentation into business results, develop new skills, and rethink the role of analytics.\nThe post 3 opportunities to close the AI value gap in marketing appeared first on MarTech.",
+    "source_id": "martech_org",
+    "source_name": "MarTech.org",
+    "source_url": "https://martech.org/feed",
     "categories": [
-      "marketing",
-      "ai_marketing"
+      "ai_marketing",
+      "marketing"
     ],
-    "relevance_score": 0.55,
+    "relevance_score": 0.75,
     "relevance_label": "high",
-    "title_en": "Spotify Launches First Global Wrapped Ad Featuring Celebrity Listening Confessions",
-    "summary_ko": "스포티파이는 연례 Wrapped 캠페인을 위한 최초의 글로벌 브랜드 필름을 공개했다. 이 광고는 셀러브리티들이 자신의 음악 청취 습관을 고백하고 유쾌하게 반응하는 모습을 담았다. Wrapped 캠페인 특유의 재미있는 분위기를 전 세계 시청자들에게 전달하는 것이 목표다.",
-    "summary_en": "Spotify has released its first-ever global brand film centered on its annual Wrapped campaign. The ad features celebrities reacting to and confessing their personal listening habits in a playful tone. This marks a significant expansion of the Wrapped campaign from a data-driven user feature to a full-scale global marketing moment.",
-    "so_what_ko": "LG D2C 관점에서, 사용자 데이터를 활용한 개인화 캠페인을 글로벌 브랜드 스토리텔링으로 확장하는 스포티파이의 전략은 고객 행동 데이터를 감성적 마케팅 콘텐츠로 전환하는 모범 사례로 참고할 수 있다.",
-    "so_what_en": "LG D2C teams can draw inspiration from Spotify's approach of transforming user behavioral data into emotionally resonant global marketing content, applying similar personalization storytelling to product usage insights.",
+    "title_en": "3 Opportunities to Close the AI Value Gap in Marketing",
+    "summary_ko": "MAICON 컨퍼런스의 주요 인사이트를 바탕으로, 마케터들이 AI 실험을 실질적인 비즈니스 성과로 전환하는 방법을 탐구한다. AI 도입의 기대와 실제 성과 사이의 격차를 줄이기 위해 새로운 역량 개발과 애널리틱스 역할 재정립이 필요하다. 마케터들은 AI 실험 단계를 넘어 구체적인 가치 창출로 나아가야 한다는 메시지를 전달한다.",
+    "summary_en": "Insights from MAICON highlight how marketers can bridge the gap between AI experimentation and tangible business results. The article emphasizes the need to develop new skills and rethink the role of analytics in an AI-driven marketing environment. Marketers are urged to move beyond experimentation and focus on generating measurable value from AI investments.",
+    "so_what_ko": "LG D2C 마케팅팀은 AI 파일럿 프로젝트를 명확한 KPI와 연결하여 실질적 비즈니스 성과로 전환하는 체계를 구축해야 한다.",
+    "so_what_en": "LG D2C marketing teams should link AI pilot projects to clear KPIs to systematically convert experimentation into measurable business outcomes.",
     "key_points": [
-      "Spotify's Wrapped campaign expanded into its first global brand film format",
-      "Celebrity participation adds cultural relevance and shareability to the campaign",
-      "The campaign turns personal data insights into entertaining, relatable content"
+      "AI 실험과 실제 비즈니스 성과 사이의 '가치 격차' 존재",
+      "마케터의 새로운 AI 관련 역량 개발 필요성 강조",
+      "애널리틱스의 역할을 AI 시대에 맞게 재정의해야 함"
     ],
     "tags": [
-      "brand-campaign",
-      "personalization",
-      "spotify-wrapped",
-      "celebrity-marketing",
-      "global-campaign"
+      "ai-value-gap",
+      "ai-marketing",
+      "martech",
+      "analytics",
+      "skill-development"
     ],
     "confidence": 0.6,
     "strategic_theme": "AI_MARKETING",
     "regions": [
-      "GLOBAL"
-    ],
-    "business_impact": "LOW",
-    "sentiment": "OPPORTUNITY",
-    "key_entities": [
-      "Spotify",
-      "Wrapped"
-    ],
-    "one_line_insight_ko": "스포티파이의 Wrapped는 개인 데이터를 글로벌 감성 마케팅 캠페인으로 전환하는 성공적 모델을 보여준다.",
-    "one_line_insight_en": "Spotify's Wrapped demonstrates how personal data can be transformed into a globally resonant emotional marketing campaign.",
-    "ai_processed": true
-  },
-  {
-    "title": "🔬 Why You Can't Simulate Depression in a Dish — Sri Kosuri, Octant",
-    "link": "https://latent.space/p/why_you_can_t_simulate_depression_in_a_dish_sri_kosuri_octant/",
-    "date_published": "2026-12-03",
-    "description": "What would a virtual cell have to predict before you trusted it? Octant co-founder and CEO Sri Kosuri joins Brandon Anderson and RJ Honicky to talk about where models fail in drug discovery and what changes when the people building them also run the ex...",
-    "source_id": "latent_space",
-    "source_name": "Latent Space (The AI Index)",
-    "source_url": "https://www.latent.space/feed",
-    "categories": [
-      "tech"
-    ],
-    "relevance_score": 0.15,
-    "relevance_label": "high",
-    "title_en": "Octant CEO Sri Kosuri Explains Why AI Models Still Fail at Drug Discovery and Cell Simulation",
-    "summary_ko": "생명공학 스타트업 Octant의 공동창업자 Sri Kosuri는 AI 모델이 약물 발견 분야에서 여전히 한계를 가지고 있다고 설명한다. 특히 우울증 같은 복잡한 질환은 세포 수준의 시뮬레이션만으로는 충분히 재현할 수 없다는 점이 강조된다. AI 모델 개발자가 직접 실험도 수행하는 환경이 될 때 더 의미 있는 발전이 가능하다고 주장한다.",
-    "summary_en": "Octant co-founder and CEO Sri Kosuri discusses the limitations of AI models in drug discovery, particularly the inability to simulate complex conditions like depression in a lab dish. He highlights where current models fail and what standards a virtual cell model must meet before it can be trusted. The conversation also explores how having model builders run experiments changes the development dynamic.",
-    "so_what_ko": "이 기사는 LG D2C 비즈니스와 직접적인 관련성이 낮으나, AI 모델의 신뢰성 검증 기준에 대한 논의는 AI 기반 의사결정 도구 도입 시 참고할 수 있다.",
-    "so_what_en": "While not directly relevant to D2C commerce, the discussion on AI model validation standards offers useful framing for evaluating the trustworthiness of AI tools adopted in business decision-making.",
-    "key_points": [
-      "AI models currently have significant limitations in simulating complex biological conditions",
-      "Drug discovery requires higher standards of model validation before AI can be trusted",
-      "Combining model development with hands-on experimentation improves AI outcomes"
-    ],
-    "tags": [
-      "ai-limitations",
-      "drug-discovery",
-      "biotech",
-      "model-validation"
-    ],
-    "confidence": 0.65,
-    "strategic_theme": "EMERGING_TECH",
-    "regions": [
+      "GLOBAL",
       "AMER"
     ],
-    "business_impact": "LOW",
-    "sentiment": "NEUTRAL",
+    "business_impact": "MEDIUM",
+    "sentiment": "OPPORTUNITY",
     "key_entities": [
-      "Octant",
-      "Sri Kosuri",
-      "Brandon Anderson",
-      "RJ Honicky"
+      "MAICON",
+      "MarTech"
     ],
-    "one_line_insight_ko": "AI 모델의 신뢰성은 도메인 전문성과 실험 검증의 결합 없이는 보장될 수 없다.",
-    "one_line_insight_en": "AI model trustworthiness in specialized domains cannot be established without combining domain expertise with rigorous experimental validation.",
+    "one_line_insight_ko": "AI 마케팅의 진정한 가치는 실험이 아닌 측정 가능한 비즈니스 성과와의 연결에서 나온다.",
+    "one_line_insight_en": "The real value of AI in marketing comes not from experimentation but from connecting initiatives to measurable business outcomes.",
     "ai_processed": true
   },
   {
-    "title": "OpenAI reverses Cursor cutoff after new deal with SpaceX",
-    "link": "https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex/",
+    "title": "5 strategic decisions to track across channels",
+    "link": "https://martech.org/5-strategic-decisions-to-track-across-channels/",
     "date_published": "2026-12-03",
-    "description": "Despite the long and rocky history of the leaders of these two companies, OpenAI has decided not to ditch Cursor after all.",
-    "source_id": "techcrunch_ai",
-    "source_name": "TechCrunch AI",
-    "source_url": "https://techcrunch.com/category/artificial-intelligence/feed/",
+    "description": "A consistent framework for tracking audience, message, creative, funnel stage, and product benefits helps turn campaign results into actionable customer insights.\nThe post 5 strategic decisions to track across channels appeared first on MarTech.",
+    "source_id": "martech_org",
+    "source_name": "MarTech.org",
+    "source_url": "https://martech.org/feed",
     "categories": [
-      "tech",
-      "strategy"
+      "marketing",
+      "ai_marketing"
     ],
-    "relevance_score": 0.45,
+    "relevance_score": 0.65,
     "relevance_label": "high",
-    "title_en": "OpenAI Reverses Cursor Cutoff Following New Deal with SpaceX",
-    "summary_ko": "OpenAI는 AI 코딩 도구 Cursor와의 협력 중단 결정을 번복하고 관계를 유지하기로 했다. 이 변화는 OpenAI와 SpaceX 간의 새로운 계약 체결 이후 이루어진 것으로, 두 회사 리더들 사이의 오랜 갈등에도 불구하고 협력 관계가 형성된 것이다. 이 사건은 AI 플랫폼 생태계 내 파트너십 역학의 복잡성을 보여준다.",
-    "summary_en": "OpenAI has reversed its decision to cut off access to Cursor, an AI-powered coding tool, following a new deal struck with SpaceX. Despite a long and contentious history between the leaders of the two companies, OpenAI opted to maintain the partnership. This development highlights the complex and shifting partnership dynamics within the rapidly evolving AI platform ecosystem.",
-    "so_what_ko": "AI 플랫폼 간 파트너십 역학은 빠르게 변화하고 있으며, LG D2C 조직이 AI 도구를 선택하고 의존할 때 공급망 리스크와 플랫폼 종속성을 고려해야 함을 시사한다.",
-    "so_what_en": "The volatile nature of AI platform partnerships underscores the need for LG D2C to assess vendor dependency risks when selecting and integrating AI tools into their commerce and marketing stack.",
+    "title_en": "5 Strategic Decisions to Track Across Marketing Channels for Actionable Customer Insights",
+    "summary_ko": "채널 전반에 걸쳐 오디언스, 메시지, 크리에이티브, 퍼널 단계, 제품 혜택이라는 5가지 요소를 일관된 프레임워크로 추적하면 캠페인 결과를 실행 가능한 고객 인사이트로 전환할 수 있다. 일관된 추적 체계는 채널별 분산된 데이터를 통합하여 의사결정의 질을 높인다. 이 프레임워크는 마케터가 캠페인 최적화와 고객 이해를 동시에 달성하도록 돕는다.",
+    "summary_en": "A consistent framework tracking five key elements—audience, message, creative, funnel stage, and product benefits—across channels helps transform campaign results into actionable customer insights. Standardized tracking enables marketers to unify fragmented cross-channel data for better decision-making. This approach allows marketers to simultaneously optimize campaigns and deepen customer understanding.",
+    "so_what_ko": "LG D2C는 다채널 캠페인 운영 시 이 5가지 추적 요소를 표준화하여 고객 데이터를 통합적으로 활용하고 마케팅 ROI를 개선해야 한다.",
+    "so_what_en": "LG D2C should standardize these five tracking dimensions across multichannel campaigns to unify customer data and improve marketing ROI.",
     "key_points": [
-      "OpenAI reversed its decision to cut off Cursor after a new deal with SpaceX",
-      "The reversal occurred despite known tensions between company leadership",
-      "AI platform partnership decisions can shift rapidly, creating uncertainty for dependent tools"
+      "오디언스·메시지·크리에이티브·퍼널 단계·제품 혜택의 5가지 전략적 추적 요소 제시",
+      "채널 전반에 걸친 일관된 프레임워크가 인사이트 품질을 높임",
+      "캠페인 결과를 실행 가능한 고객 인사이트로 전환하는 방법론 제공"
     ],
     "tags": [
-      "openai",
-      "cursor",
-      "spacex",
-      "ai-partnerships",
-      "platform-ecosystem"
+      "cross-channel-tracking",
+      "campaign-analytics",
+      "customer-insights",
+      "marketing-framework"
     ],
-    "confidence": 0.55,
-    "strategic_theme": "PLATFORM_ECOSYSTEM",
+    "confidence": 0.6,
+    "strategic_theme": "DATA_STRATEGY",
+    "regions": [
+      "GLOBAL"
+    ],
+    "business_impact": "MEDIUM",
+    "sentiment": "OPPORTUNITY",
+    "key_entities": [
+      "MarTech"
+    ],
+    "one_line_insight_ko": "채널을 초월한 5가지 일관된 추적 기준이 단편적 캠페인 데이터를 전략적 고객 인텔리전스로 전환하는 열쇠다.",
+    "one_line_insight_en": "A five-dimensional cross-channel tracking framework is the key to converting fragmented campaign data into strategic customer intelligence.",
+    "ai_processed": true
+  },
+  {
+    "title": "Why the post-click experience is performance marketing’s next frontier",
+    "link": "https://digiday.com/sponsored/why-the-post-click-experience-is-performance-marketings-next-frontier/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss",
+    "date_published": "2026-12-03",
+    "description": "Michael Rubenstein, co-founder and co-CEO, Firsthand For years, performance marketers have gotten increasingly sophisticated at finding and acquiring customers. They’ve optimized audiences, bids, creative and campaigns to better capture consumer intent. Yet the moment someone clicks, much of that intelligence gets left behind. Even the most sophisticated campaigns often lead to landing pages built in […]",
+    "source_id": "digiday",
+    "source_name": "Digiday",
+    "source_url": "https://digiday.com/feed",
+    "categories": [
+      "marketing",
+      "commerce",
+      "ai_marketing"
+    ],
+    "relevance_score": 0.78,
+    "relevance_label": "high",
+    "title_en": "Post-Click Experience Is Performance Marketing's Next Frontier, Says Firsthand Co-CEO",
+    "summary_ko": "퍼포먼스 마케터들은 오디언스 타겟팅, 입찰, 크리에이티브 최적화에는 고도로 정교해졌지만, 클릭 이후 랜딩 페이지 경험은 여전히 개선되지 않은 채 남아 있다. Firsthand의 공동 창업자 겸 공동 CEO Michael Rubenstein은 클릭 이후의 경험이 퍼포먼스 마케팅의 다음 성장 영역임을 주장한다. 클릭 전에 축적된 소비자 인텔리전스를 클릭 후 경험에도 연속적으로 적용하는 것이 전환율 향상의 핵심이다.",
+    "summary_en": "Performance marketers have become highly sophisticated at pre-click optimization—targeting audiences, bidding, and creative—but the post-click landing page experience has largely been left behind. Michael Rubenstein, co-founder and co-CEO of Firsthand, argues that the post-click experience represents performance marketing's next major frontier. Carrying pre-click consumer intelligence into the post-click journey is essential for improving conversion rates.",
+    "so_what_ko": "LG D2C는 광고 클릭 후 랜딩 페이지와 구매 여정을 광고 타겟팅 데이터와 연동하여 개인화된 포스트-클릭 경험을 구축해야 한다.",
+    "so_what_en": "LG D2C should integrate ad targeting data into post-click landing pages and purchase journeys to create personalized post-click experiences that boost conversions.",
+    "key_points": [
+      "클릭 이전 최적화는 고도화됐지만 클릭 이후 경험은 여전히 낙후된 상태",
+      "소비자 인텐트 데이터를 클릭 후 경험에도 일관되게 적용해야 함",
+      "포스트-클릭 경험 최적화가 퍼포먼스 마케팅의 차세대 경쟁 우위"
+    ],
+    "tags": [
+      "post-click-experience",
+      "performance-marketing",
+      "conversion-optimization",
+      "landing-page",
+      "customer-experience"
+    ],
+    "confidence": 0.7,
+    "strategic_theme": "CUSTOMER_EXPERIENCE",
     "regions": [
       "GLOBAL",
       "AMER"
     ],
-    "business_impact": "LOW",
-    "sentiment": "NEUTRAL",
+    "business_impact": "HIGH",
+    "sentiment": "OPPORTUNITY",
     "key_entities": [
-      "OpenAI",
-      "Cursor",
-      "SpaceX"
+      "Firsthand",
+      "Michael Rubenstein"
     ],
-    "one_line_insight_ko": "AI 플랫폼 생태계에서 파트너십은 비즈니스 이해관계에 따라 급변할 수 있어 도구 의존성 리스크 관리가 필수다.",
-    "one_line_insight_en": "AI platform partnerships can shift rapidly based on business interests, making vendor dependency risk management essential for organizations relying on these tools.",
+    "one_line_insight_ko": "클릭 전 정교한 타겟팅 데이터를 클릭 후 경험에도 연속 적용하는 것이 퍼포먼스 마케팅의 미개척 성장 영역이다.",
+    "one_line_insight_en": "Extending pre-click targeting intelligence into the post-click experience is performance marketing's most underexploited growth frontier.",
     "ai_processed": true
   },
   {
-    "title": "Macy’s hits its stride",
-    "link": "https://www.retaildive.com/news/macys-hits-its-stride-q3/876122/",
-    "date_published": "2026-12-02",
-    "description": "Tepid Q3 growth belies the department store’s progress in improving vendor relationships and stores and, longer term, gaining market share.",
-    "source_id": "retail_dive",
-    "source_name": "Retail Dive",
-    "source_url": "https://www.retaildive.com/feeds/news/",
-    "categories": [
-      "commerce",
-      "strategy"
-    ],
-    "relevance_score": 0.45,
-    "relevance_label": "high",
-    "title_en": "Macy's Shows Steady Progress in Q3 Despite Tepid Growth, Improving Vendor and Store Strategy",
-    "summary_ko": "메이시스는 3분기에 미미한 성장을 기록했지만, 벤더 관계 개선과 매장 운영 강화 측면에서 의미 있는 진전을 이루었다. 백화점 체인은 장기적으로 시장 점유율을 확대하기 위한 전략을 꾸준히 실행하고 있다. 단기 수익보다 구조적 체질 개선에 집중하는 행보가 주목된다.",
-    "summary_en": "Macy's reported tepid Q3 growth but demonstrated meaningful progress in improving vendor relationships and store operations. The department store chain is focused on a longer-term strategy aimed at gaining market share beyond short-term revenue gains. Analysts note that the underlying structural improvements may position Macy's for more sustained future growth.",
-    "so_what_ko": "전통 소매업체가 단기 성장보다 구조적 개선에 집중하는 전략은 LG D2C 조직이 채널 최적화와 파트너십 강화를 장기 성과 지표로 평가할 때 참고할 수 있는 사례다.",
-    "so_what_en": "Macy's focus on structural improvements over short-term metrics offers a relevant reference for LG D2C in evaluating long-term channel and partnership health as key performance indicators.",
-    "key_points": [
-      "Macy's Q3 growth was modest but structural operational progress was notable",
-      "Vendor relationship improvement is a key pillar of Macy's long-term strategy",
-      "Department stores face ongoing pressure but can find competitive footing through operational excellence"
-    ],
-    "tags": [
-      "retail-strategy",
-      "macys",
-      "vendor-relations",
-      "department-store",
-      "market-share"
-    ],
-    "confidence": 0.65,
-    "strategic_theme": "RETAIL_TRANSFORMATION",
-    "regions": [
-      "AMER"
-    ],
-    "business_impact": "LOW",
-    "sentiment": "NEUTRAL",
-    "key_entities": [
-      "Macy's"
-    ],
-    "one_line_insight_ko": "메이시스의 구조적 체질 개선 전략은 단기 실적보다 장기 경쟁력 확보에 집중하는 소매업 전환의 모범 사례다.",
-    "one_line_insight_en": "Macy's structural turnaround strategy illustrates how traditional retailers can prioritize long-term competitiveness over short-term performance metrics.",
-    "ai_processed": true
-  },
-  {
-    "title": "Don Julio, DoorDash tap Lil Jon and Big Sean to assist last-minute gift-givers",
-    "link": "https://www.marketingdive.com/news/don-julio-doordash-tap-lil-jon-and-big-sean-to-assist-last-minute-gift-giv/876115/",
-    "date_published": "2026-12-02",
-    "description": "The tequila brand is taking advantage of an increase in premium spirits orders over the season with a 15-second spot and a holiday chain.",
-    "source_id": "marketing_dive",
-    "source_name": "Marketing Dive",
-    "source_url": "https://www.marketingdive.com/feeds/news/",
+    "title": "For Geico, the ‘e’ in GEO stands for entertainment",
+    "link": "https://digiday.com/marketing/for-geico-the-e-in-geo-stands-for-entertainment/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss",
+    "date_published": "2026-12-03",
+    "description": "Geico marketing exec Sialoren Spaulding said the insurer brand hopes to meet zero-click challenges through better brand advertising.",
+    "source_id": "digiday",
+    "source_name": "Digiday",
+    "source_url": "https://digiday.com/feed",
     "categories": [
       "marketing",
-      "commerce"
+      "ai_marketing",
+      "strategy"
     ],
-    "relevance_score": 0.5,
+    "relevance_score": 0.82,
     "relevance_label": "high",
-    "title_en": "Don Julio and DoorDash Partner with Lil Jon and Big Sean for Last-Minute Holiday Gift Campaign",
-    "summary_ko": "프리미엄 테킬라 브랜드 돈 훌리오(Don Julio)와 DoorDash는 연말 시즌 막바지 선물 수요를 겨냥해 래퍼 Lil Jon과 Big Sean을 기용한 15초 광고를 선보였다. 연휴 기간 프리미엄 주류 주문 증가 트렌드를 적극 활용한 캠페인이다. 짧은 포맷의 광고와 함께 홀리데이 체인 형식의 콘텐츠도 함께 운영된다.",
-    "summary_en": "Don Julio and DoorDash have teamed up with rappers Lil Jon and Big Sean to target last-minute holiday gift shoppers with a 15-second spot and a holiday chain activation. The campaign capitalizes on a noted increase in premium spirits orders during the holiday season. The partnership combines on-demand delivery convenience with celebrity-driven brand awareness to drive seasonal sales.",
-    "so_what_ko": "프리미엄 브랜드가 온디맨드 배송 플랫폼과 협력해 막바지 소비자 수요를 공략하는 전략은 LG D2C 조직이 계절성 수요 급증 시 채널 파트너십과 짧은 포맷 광고를 활용하는 방식에 시사점을 준다.",
-    "so_what_en": "Don Julio and DoorDash's last-minute gifting strategy shows how premium brands can leverage delivery platform partnerships and short-format ads to capture seasonal demand spikes relevant to LG D2C seasonal campaign planning.",
+    "title_en": "Geico Bets on Entertainment-Led Brand Advertising to Navigate Zero-Click AI Search Era",
+    "summary_ko": "Geico의 마케팅 임원 Sialoren Spaulding은 AI 검색의 확산으로 인한 '제로 클릭' 환경에 대응하기 위해 엔터테인먼트 중심의 브랜드 광고 전략을 추진하고 있다. GEO(Generative Engine Optimization)에서 'E'가 엔터테인먼트를 의미한다는 Geico의 접근법은 AI 시대 브랜드 인지도 구축의 새로운 방향을 제시한다. 클릭 없이도 소비자 마음에 남는 브랜드 경험을 만드는 것이 핵심 전략이다.",
+    "summary_en": "Geico's marketing executive Sialoren Spaulding is pursuing an entertainment-led brand advertising strategy to address zero-click challenges posed by AI-driven search. Geico's approach reframes GEO (Generative Engine Optimization) with 'E' standing for entertainment, signaling a new direction for brand awareness in the AI era. Building memorable brand experiences that resonate even without a click is the core strategic priority.",
+    "so_what_ko": "LG D2C는 AI 검색 환경에서 클릭 감소에 대비해 엔터테인먼트 콘텐츠 중심의 브랜드 광고 투자를 강화하여 소비자 마음 속 브랜드 점유율을 높여야 한다.",
+    "so_what_en": "LG D2C should increase investment in entertainment-led brand content to maintain brand salience in an AI search environment where direct clicks are declining.",
     "key_points": [
-      "Don Julio and DoorDash co-activated a holiday campaign targeting last-minute gift shoppers",
-      "Celebrity ambassadors Lil Jon and Big Sean add cultural relevance to the campaign",
-      "Premium spirits on-demand delivery orders are rising during the holiday season",
-      "15-second ad format paired with a holiday chain maximizes reach efficiency"
+      "AI 검색 확산으로 제로 클릭 현상이 심화되어 브랜드 광고 전략 재편 필요",
+      "Geico는 GEO의 'E'를 엔터테인먼트로 정의하며 콘텐츠 중심 브랜드 전략 추진",
+      "클릭 없이도 브랜드 인지도와 호감도를 구축하는 것이 AI 시대 마케팅 과제"
     ],
     "tags": [
-      "holiday-marketing",
-      "celebrity-endorsement",
-      "doordash",
-      "don-julio",
-      "seasonal-campaign"
+      "zero-click",
+      "geo",
+      "brand-advertising",
+      "ai-search",
+      "generative-engine-optimization"
     ],
     "confidence": 0.7,
     "strategic_theme": "AI_MARKETING",
     "regions": [
       "AMER"
     ],
-    "business_impact": "LOW",
+    "business_impact": "HIGH",
     "sentiment": "OPPORTUNITY",
     "key_entities": [
-      "Don Julio",
-      "DoorDash",
-      "Lil Jon",
-      "Big Sean"
+      "Geico",
+      "Sialoren Spaulding",
+      "Digiday"
     ],
-    "one_line_insight_ko": "프리미엄 브랜드와 온디맨드 플랫폼의 협업은 연말 막바지 수요를 효과적으로 공략하는 강력한 D2C 마케팅 전술이 될 수 있다.",
-    "one_line_insight_en": "Premium brand and on-demand platform co-campaigns represent a powerful tactic for capturing last-minute seasonal demand in D2C marketing.",
+    "one_line_insight_ko": "AI 검색의 제로 클릭 시대에는 엔터테인먼트 중심 브랜드 광고가 소비자 접점을 유지하는 핵심 전략이 된다.",
+    "one_line_insight_en": "In the zero-click AI search era, entertainment-led brand advertising becomes the critical strategy for maintaining consumer touchpoints.",
+    "ai_processed": true
+  },
+  {
+    "title": "Forget B2B: AI Marketing Startups Are Building for B2A",
+    "link": "https://www.adweek.com/media/forget-b2b-ai-marketing-startups-are-building-for-b2a/",
+    "date_published": "2026-12-03",
+    "description": "Over two days in San Francisco, AI marketing startups made their case that the future belongs to brands that can talk to agents, agencies that bring judgment, and anyone who owns the context.",
+    "source_id": "adweek",
+    "source_name": "Adweek",
+    "source_url": "https://www.adweek.com/feed",
+    "categories": [
+      "ai_marketing",
+      "agentic_commerce",
+      "strategy"
+    ],
+    "relevance_score": 0.95,
+    "relevance_label": "high",
+    "title_en": "AI Marketing Startups Pivot to B2A: Building for AI Agents, Not Just Human Buyers",
+    "summary_ko": "샌프란시스코에서 열린 AI 마케팅 스타트업 행사에서, 미래의 마케팅은 인간이 아닌 AI 에이전트를 대상으로 하는 B2A(Business-to-Agent) 모델로 전환될 것이라는 주장이 제기됐다. AI 에이전트가 소비자 대신 구매 결정을 내리는 환경에서는 브랜드가 에이전트와 직접 소통할 수 있어야 한다. 컨텍스트(context)를 소유한 브랜드와 판단력을 갖춘 에이전시가 미래 경쟁에서 우위를 점할 것으로 전망된다.",
+    "summary_en": "At a San Francisco AI marketing event, startups argued that the future of marketing is shifting to a B2A (Business-to-Agent) model, where brands must communicate directly with AI agents rather than human buyers. In an environment where AI agents make purchasing decisions on behalf of consumers, brands need to optimize for agent-readable context. Brands that own the context and agencies that bring human judgment are seen as the winners in this emerging landscape.",
+    "so_what_ko": "LG D2C는 AI 에이전트가 소비자 구매를 대행하는 B2A 환경에 대비해 제품 정보, 가격, 혜택 데이터를 AI 에이전트가 쉽게 처리할 수 있는 구조화된 형태로 최적화해야 한다.",
+    "so_what_en": "LG D2C must prepare for the B2A paradigm by structuring product information, pricing, and benefits data in machine-readable formats optimized for AI agent consumption and decision-making.",
+    "key_points": [
+      "B2B에서 B2A(Business-to-Agent)로의 마케팅 패러다임 전환 가속화",
+      "AI 에이전트가 소비자 대신 구매 결정을 내리는 에이전틱 커머스 시대 도래",
+      "브랜드 컨텍스트 소유권과 에이전시의 인간적 판단력이 미래 경쟁 우위의 핵심",
+      "AI 에이전트 친화적 브랜드 데이터 구조화가 새로운 마케팅 필수 역량"
+    ],
+    "tags": [
+      "b2a",
+      "ai-agents",
+      "agentic-commerce",
+      "ai-marketing",
+      "brand-strategy"
+    ],
+    "confidence": 0.75,
+    "strategic_theme": "AI_AGENT",
+    "regions": [
+      "GLOBAL",
+      "AMER"
+    ],
+    "business_impact": "HIGH",
+    "sentiment": "OPPORTUNITY",
+    "key_entities": [
+      "Adweek"
+    ],
+    "one_line_insight_ko": "마케팅의 미래는 인간 소비자가 아닌 AI 에이전트를 대상으로 하는 B2A 패러다임으로 근본적으로 재편되고 있다.",
+    "one_line_insight_en": "Marketing's future is being fundamentally rewritten around B2A—where brands must win over AI agents, not just human consumers.",
     "ai_processed": true
   }
 ]
