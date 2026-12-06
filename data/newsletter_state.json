@@ -4,7 +4,6 @@
   "last_recipient_count": 59,
   "last_news_items": 12,
   "recently_sent_content_dates": [
-    "2026-11-21",
     "2026-11-22",
     "2026-11-23",
     "2026-11-24",
@@ -17,42 +16,19 @@
     "2026-12-02",
     "2026-12-03",
     "2026-12-04",
-    "2026-12-05"
+    "2026-12-05",
+    "2026-12-06"
   ],
   "last_sent_content_date": "2026-04-12",
-  "last_sent_date_ko": "2026-12-05",
-  "last_sent_date_en": "2026-12-05",
-  "last_sent_content_date_en": "2026-12-04",
-  "last_sent_at_kst_en": "2026-12-05T21:15:20.738793+09:00",
+  "last_sent_date_ko": "2026-12-06",
+  "last_sent_date_en": "2026-12-06",
+  "last_sent_content_date_en": "2026-12-05",
+  "last_sent_at_kst_en": "2026-12-06T21:11:40.900327+09:00",
   "last_recipient_count_en": 2,
-  "last_sent_content_date_ko": "2026-12-04",
-  "last_sent_at_kst_ko": "2026-12-05T21:15:18.652896+09:00",
+  "last_sent_content_date_ko": "2026-12-05",
+  "last_sent_at_kst_ko": "2026-12-06T21:11:38.423280+09:00",
   "last_recipient_count_ko": 66,
   "recently_sent_articles_ko": [
-    {
-      "fingerprint": "38f8aa7bb2fccf58",
-      "urls": [
-        "https://podcast.smarterx.ai/shownotes/253",
-        "https://blog.hubspot.com/marketing/ai-search-volatility",
-        "https://www.marketingdive.com/news/campaign-trail-tiffany-tells-human-holiday-story-with-hollywood-talent/874914/",
-        "https://www.marketingdive.com/news/coca-cola-pivots-from-divisive-ai-generated-ads-for-holiday-campaign/875215/",
-        "https://www.marketingaiinstitute.com/blog/how-to-build-a-marketing-agent",
-        "https://martech.org/how-psychology-can-make-ai-powered-customer-personas-more-useful/",
-        "https://martech.org/intuit-finds-a-buyer-for-mailchimp-in-bending-spoons/",
-        "https://www.marketingdive.com/news/walmart-mulls-role-advertising-will-play-in-an-agentic-shopping-world/875185/",
-        "https://www.retaildive.com/news/mall-of-america-debuts-ai-concierge-mallie/875089/",
-        "https://www.modernretail.co/operations/on-is-making-a-bigger-play-for-american-shoppers-one-store-at-a-time/?utm_campaign=modernretaildis&utm_medium=rss&utm_source=general-rss",
-        "https://www.retaildive.com/news/nyc-surveillance-pricing-ban-fabfitfun-walmart/875277/",
-        "https://www.practicalecommerce.com/top-ecommerce-fraud-risks-for-2027"
-      ],
-      "content_dates": [
-        "2026-11-19",
-        "2026-11-20"
-      ],
-      "sent_on_kst_date": "2026-11-21",
-      "selected_date": "2026-11-21",
-      "sent_at_kst": "2026-11-21T20:23:11.177178+09:00"
-    },
     {
       "fingerprint": "cd2e5a2d0ad52ab5",
       "urls": [
@@ -353,33 +329,33 @@
       "sent_on_kst_date": "2026-12-05",
       "selected_date": "2026-12-05",
       "sent_at_kst": "2026-12-05T21:15:18.652896+09:00"
+    },
+    {
+      "fingerprint": "670a55f3f25fa074",
+      "urls": [
+        "https://www.retaildive.com/news/amazon-hundreds-job-cuts-retail-hr/876352/",
+        "https://digiday.com/marketing/as-ai-shopping-assistants-multiply-retailers-race-to-take-back-the-purchase-funnel/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss",
+        "https://www.modernretail.co/marketing/modern-retail-research-a-frame-brands-ritual-and-other-brands-prioritize-new-customer-acquisition-this-holiday-season/?utm_campaign=modernretaildis&utm_medium=rss&utm_source=general-rss",
+        "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
+        "https://www.digitalcommerce360.com/2026/12/04/signet-jewelers-website-redesign/",
+        "https://www.salesforce.com/blog/a2a-persuasion/",
+        "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/",
+        "https://martech.org/ai-can-predict-customer-behavior-but-can-your-organization-act-on-it/",
+        "https://martech.org/agentic-ai-could-bring-programmatic-back-to-its-roots-in-2027/",
+        "https://blog.hubspot.com/marketing/crm-with-email-automation-for-moving-company",
+        "https://martech.org/consumers-want-the-human-touch-from-brands-more-than-ever/",
+        "https://martech.org/mops-must-move-from-context-to-coherence-in-2027/"
+      ],
+      "content_dates": [
+        "2026-12-04",
+        "2026-12-05"
+      ],
+      "sent_on_kst_date": "2026-12-06",
+      "selected_date": "2026-12-06",
+      "sent_at_kst": "2026-12-06T21:11:38.423280+09:00"
     }
   ],
   "recently_sent_articles_en": [
-    {
-      "fingerprint": "38f8aa7bb2fccf58",
-      "urls": [
-        "https://blog.hubspot.com/marketing/ai-search-volatility",
-        "https://www.marketingdive.com/news/coca-cola-pivots-from-divisive-ai-generated-ads-for-holiday-campaign/875215/",
-        "https://www.marketingaiinstitute.com/blog/how-to-build-a-marketing-agent",
-        "https://martech.org/how-psychology-can-make-ai-powered-customer-personas-more-useful/",
-        "https://podcast.smarterx.ai/shownotes/253",
-        "https://martech.org/intuit-finds-a-buyer-for-mailchimp-in-bending-spoons/",
-        "https://www.marketingdive.com/news/campaign-trail-tiffany-tells-human-holiday-story-with-hollywood-talent/874914/",
-        "https://www.marketingdive.com/news/walmart-mulls-role-advertising-will-play-in-an-agentic-shopping-world/875185/",
-        "https://www.retaildive.com/news/mall-of-america-debuts-ai-concierge-mallie/875089/",
-        "https://www.retaildive.com/news/nyc-surveillance-pricing-ban-fabfitfun-walmart/875277/",
-        "https://www.modernretail.co/operations/on-is-making-a-bigger-play-for-american-shoppers-one-store-at-a-time/?utm_campaign=modernretaildis&utm_medium=rss&utm_source=general-rss",
-        "https://www.practicalecommerce.com/top-ecommerce-fraud-risks-for-2027"
-      ],
-      "content_dates": [
-        "2026-11-19",
-        "2026-11-20"
-      ],
-      "sent_on_kst_date": "2026-11-21",
-      "selected_date": "2026-11-21",
-      "sent_at_kst": "2026-11-21T20:23:13.960563+09:00"
-    },
     {
       "fingerprint": "02ba7a6a30102cf7",
       "urls": [
@@ -679,6 +655,30 @@
       "sent_on_kst_date": "2026-12-05",
       "selected_date": "2026-12-05",
       "sent_at_kst": "2026-12-05T21:15:20.738793+09:00"
+    },
+    {
+      "fingerprint": "670a55f3f25fa074",
+      "urls": [
+        "https://www.retaildive.com/news/amazon-hundreds-job-cuts-retail-hr/876352/",
+        "https://www.modernretail.co/marketing/modern-retail-research-a-frame-brands-ritual-and-other-brands-prioritize-new-customer-acquisition-this-holiday-season/?utm_campaign=modernretaildis&utm_medium=rss&utm_source=general-rss",
+        "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
+        "https://digiday.com/marketing/as-ai-shopping-assistants-multiply-retailers-race-to-take-back-the-purchase-funnel/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss",
+        "https://www.digitalcommerce360.com/2026/12/04/signet-jewelers-website-redesign/",
+        "https://www.salesforce.com/blog/a2a-persuasion/",
+        "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/",
+        "https://martech.org/ai-can-predict-customer-behavior-but-can-your-organization-act-on-it/",
+        "https://martech.org/agentic-ai-could-bring-programmatic-back-to-its-roots-in-2027/",
+        "https://martech.org/consumers-want-the-human-touch-from-brands-more-than-ever/",
+        "https://blog.hubspot.com/marketing/crm-with-email-automation-for-moving-company",
+        "https://martech.org/mops-must-move-from-context-to-coherence-in-2027/"
+      ],
+      "content_dates": [
+        "2026-12-04",
+        "2026-12-05"
+      ],
+      "sent_on_kst_date": "2026-12-06",
+      "selected_date": "2026-12-06",
+      "sent_at_kst": "2026-12-06T21:11:40.900327+09:00"
     }
   ]
 }
