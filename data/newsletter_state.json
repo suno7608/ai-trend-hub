@@ -2,9 +2,8 @@
   "last_sent_date": "2026-04-12",
   "last_sent_at_kst": "2026-04-12T16:22:20.398220+09:00",
   "last_recipient_count": 59,
-  "last_news_items": 12,
+  "last_news_items": 10,
   "recently_sent_content_dates": [
-    "2026-11-22",
     "2026-11-23",
     "2026-11-24",
     "2026-11-25",
@@ -17,42 +16,19 @@
     "2026-12-03",
     "2026-12-04",
     "2026-12-05",
-    "2026-12-06"
+    "2026-12-06",
+    "2026-12-07"
   ],
   "last_sent_content_date": "2026-04-12",
-  "last_sent_date_ko": "2026-12-06",
-  "last_sent_date_en": "2026-12-06",
-  "last_sent_content_date_en": "2026-12-05",
-  "last_sent_at_kst_en": "2026-12-06T21:11:40.900327+09:00",
+  "last_sent_date_ko": "2026-12-07",
+  "last_sent_date_en": "2026-12-07",
+  "last_sent_content_date_en": "2026-12-07",
+  "last_sent_at_kst_en": "2026-12-07T22:48:57.888055+09:00",
   "last_recipient_count_en": 2,
-  "last_sent_content_date_ko": "2026-12-05",
-  "last_sent_at_kst_ko": "2026-12-06T21:11:38.423280+09:00",
+  "last_sent_content_date_ko": "2026-12-07",
+  "last_sent_at_kst_ko": "2026-12-07T22:48:55.419581+09:00",
   "last_recipient_count_ko": 66,
   "recently_sent_articles_ko": [
-    {
-      "fingerprint": "cd2e5a2d0ad52ab5",
-      "urls": [
-        "https://blog.hubspot.com/marketing/ai-search-volatility",
-        "https://www.marketingdive.com/news/campaign-trail-tiffany-tells-human-holiday-story-with-hollywood-talent/874914/",
-        "https://martech.org/intuit-finds-a-buyer-for-mailchimp-in-bending-spoons/",
-        "https://techcrunch.com/2026/11/21/all-the-ai-agents-that-can-live-in-your-text-messages/",
-        "https://www.modernretail.co/operations/on-is-making-a-bigger-play-for-american-shoppers-one-store-at-a-time/?utm_campaign=modernretaildis&utm_medium=rss&utm_source=general-rss",
-        "https://www.retaildive.com/news/nyc-surveillance-pricing-ban-fabfitfun-walmart/875277/",
-        "https://www.modernretail.co/operations/walmarts-convenience-lures-high-income-shoppers/?utm_campaign=modernretaildis&utm_medium=rss&utm_source=general-rss",
-        "https://www.adweek.com/creativity/ai-is-off-the-festive-dinner-menu-in-cokes-2026-holiday-ad/",
-        "https://www.salesforce.com/blog/small-business/ai-orchestrator-basics/",
-        "https://www.salesforce.com/blog/self-evolving-systems/",
-        "https://www.practicalecommerce.com/ceos-need-ai-agents-says-appsumo-vet",
-        "https://martech.org/give-holiday-shoppers-more-value-without-relying-on-discounts/"
-      ],
-      "content_dates": [
-        "2026-11-20",
-        "2026-11-21"
-      ],
-      "sent_on_kst_date": "2026-11-22",
-      "selected_date": "2026-11-22",
-      "sent_at_kst": "2026-11-22T20:42:40.051613+09:00"
-    },
     {
       "fingerprint": "b60ce0f386a534cd",
       "urls": [
@@ -353,33 +329,32 @@
       "sent_on_kst_date": "2026-12-06",
       "selected_date": "2026-12-06",
       "sent_at_kst": "2026-12-06T21:11:38.423280+09:00"
+    },
+    {
+      "fingerprint": "2f0352f51c7e7697",
+      "urls": [
+        "https://www.practicalecommerce.com/ai-agents-blur-ecommerce-authorization",
+        "https://www.modernretail.co/operations/home-depot/?utm_campaign=modernretaildis&utm_medium=rss&utm_source=general-rss",
+        "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
+        "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/",
+        "https://martech.org/ad-measurement-needs-more-speed-and-accuracy-in-2027/",
+        "https://www.marketingdive.com/news/how-hinge-turns-gen-z-dating-insights-into-relatable-campaigns/876391/",
+        "https://digiday.com/media-buying/velocity-media-group-aims-to-consolidate-small-dooh-platforms-and-taps-john-partilla-as-ceo/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss",
+        "https://www.adweek.com/agencies/wpp-media-global-ad-growth-to-drop-25-points-in-2027-without-a-major-tentpole/",
+        "https://www.modernretail.co/marketing/what-2026s-holiday-campaigns-reveal-about-the-future-of-creator-marketing/?utm_campaign=modernretaildis&utm_medium=rss&utm_source=general-rss",
+        "https://martech.org/why-ai-marketing-projects-fall-short-despite-promising-metrics/"
+      ],
+      "content_dates": [
+        "2026-12-05",
+        "2026-12-06",
+        "2026-12-07"
+      ],
+      "sent_on_kst_date": "2026-12-07",
+      "selected_date": "2026-12-07",
+      "sent_at_kst": "2026-12-07T22:48:55.419581+09:00"
     }
   ],
   "recently_sent_articles_en": [
-    {
-      "fingerprint": "02ba7a6a30102cf7",
-      "urls": [
-        "https://blog.hubspot.com/marketing/ai-search-volatility",
-        "https://martech.org/intuit-finds-a-buyer-for-mailchimp-in-bending-spoons/",
-        "https://www.marketingdive.com/news/campaign-trail-tiffany-tells-human-holiday-story-with-hollywood-talent/874914/",
-        "https://www.retaildive.com/news/nyc-surveillance-pricing-ban-fabfitfun-walmart/875277/",
-        "https://www.modernretail.co/operations/on-is-making-a-bigger-play-for-american-shoppers-one-store-at-a-time/?utm_campaign=modernretaildis&utm_medium=rss&utm_source=general-rss",
-        "https://techcrunch.com/2026/11/21/all-the-ai-agents-that-can-live-in-your-text-messages/",
-        "https://www.modernretail.co/operations/walmarts-convenience-lures-high-income-shoppers/?utm_campaign=modernretaildis&utm_medium=rss&utm_source=general-rss",
-        "https://www.salesforce.com/blog/small-business/ai-orchestrator-basics/",
-        "https://techcrunch.com/2026/11/21/is-selling-an-ai-version-of-your-face-to-this-microdrama-startup-the-future-of-hollywood/",
-        "https://www.practicalecommerce.com/ceos-need-ai-agents-says-appsumo-vet",
-        "https://www.adweek.com/creativity/ai-is-off-the-festive-dinner-menu-in-cokes-2026-holiday-ad/",
-        "https://digiday.com/marketing/why-more-brands-are-paying-creators-to-make-their-ads/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss"
-      ],
-      "content_dates": [
-        "2026-11-20",
-        "2026-11-21"
-      ],
-      "sent_on_kst_date": "2026-11-22",
-      "selected_date": "2026-11-22",
-      "sent_at_kst": "2026-11-22T20:42:42.846608+09:00"
-    },
     {
       "fingerprint": "b60ce0f386a534cd",
       "urls": [
@@ -679,6 +654,29 @@
       "sent_on_kst_date": "2026-12-06",
       "selected_date": "2026-12-06",
       "sent_at_kst": "2026-12-06T21:11:40.900327+09:00"
+    },
+    {
+      "fingerprint": "2f0352f51c7e7697",
+      "urls": [
+        "https://www.practicalecommerce.com/ai-agents-blur-ecommerce-authorization",
+        "https://www.modernretail.co/operations/home-depot/?utm_campaign=modernretaildis&utm_medium=rss&utm_source=general-rss",
+        "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
+        "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/",
+        "https://www.modernretail.co/marketing/what-2026s-holiday-campaigns-reveal-about-the-future-of-creator-marketing/?utm_campaign=modernretaildis&utm_medium=rss&utm_source=general-rss",
+        "https://martech.org/ad-measurement-needs-more-speed-and-accuracy-in-2027/",
+        "https://www.marketingdive.com/news/how-hinge-turns-gen-z-dating-insights-into-relatable-campaigns/876391/",
+        "https://digiday.com/media-buying/velocity-media-group-aims-to-consolidate-small-dooh-platforms-and-taps-john-partilla-as-ceo/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss",
+        "https://www.adweek.com/agencies/wpp-media-global-ad-growth-to-drop-25-points-in-2027-without-a-major-tentpole/",
+        "https://martech.org/why-ai-marketing-projects-fall-short-despite-promising-metrics/"
+      ],
+      "content_dates": [
+        "2026-12-05",
+        "2026-12-06",
+        "2026-12-07"
+      ],
+      "sent_on_kst_date": "2026-12-07",
+      "selected_date": "2026-12-07",
+      "sent_at_kst": "2026-12-07T22:48:57.888055+09:00"
     }
   ]
 }
