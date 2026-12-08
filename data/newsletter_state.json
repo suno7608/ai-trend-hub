@@ -2,9 +2,8 @@
   "last_sent_date": "2026-04-12",
   "last_sent_at_kst": "2026-04-12T16:22:20.398220+09:00",
   "last_recipient_count": 59,
-  "last_news_items": 10,
+  "last_news_items": 12,
   "recently_sent_content_dates": [
-    "2026-11-23",
     "2026-11-24",
     "2026-11-25",
     "2026-11-26",
@@ -17,38 +16,19 @@
     "2026-12-04",
     "2026-12-05",
     "2026-12-06",
-    "2026-12-07"
+    "2026-12-07",
+    "2026-12-08"
   ],
   "last_sent_content_date": "2026-04-12",
-  "last_sent_date_ko": "2026-12-07",
-  "last_sent_date_en": "2026-12-07",
-  "last_sent_content_date_en": "2026-12-07",
-  "last_sent_at_kst_en": "2026-12-07T22:48:57.888055+09:00",
+  "last_sent_date_ko": "2026-12-08",
+  "last_sent_date_en": "2026-12-08",
+  "last_sent_content_date_en": "2026-12-08",
+  "last_sent_at_kst_en": "2026-12-08T23:43:12.196814+09:00",
   "last_recipient_count_en": 2,
-  "last_sent_content_date_ko": "2026-12-07",
-  "last_sent_at_kst_ko": "2026-12-07T22:48:55.419581+09:00",
+  "last_sent_content_date_ko": "2026-12-08",
+  "last_sent_at_kst_ko": "2026-12-08T23:43:08.698122+09:00",
   "last_recipient_count_ko": 66,
   "recently_sent_articles_ko": [
-    {
-      "fingerprint": "b60ce0f386a534cd",
-      "urls": [
-        "https://digiday.com/media-buying/brands-boost-black-friday-ctv-retail-and-search-spending/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss",
-        "https://www.adweek.com/media/chatgpts-agent-writes-its-own-queries-to-serve-ads-advertisers-dont-get-to-see-them/",
-        "https://digiday.com/marketing/d-research-brands-holiday-marketing-tactics-shift-in-2026/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss",
-        "https://digiday.com/marketing/gap-inc-is-betting-on-fashiontainment-to-fuel-growth/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss",
-        "https://martech.org/whats-missing-from-your-2027-marketing-ai-budget/",
-        "https://techcrunch.com/2026/11/21/all-the-ai-agents-that-can-live-in-your-text-messages/",
-        "https://techcrunch.com/2026/11/21/is-selling-an-ai-version-of-your-face-to-this-microdrama-startup-the-future-of-hollywood/",
-        "https://www.adweek.com/commerce/why-airlines-are-suddenly-racing-to-launch-media-networks/"
-      ],
-      "content_dates": [
-        "2026-11-21",
-        "2026-11-23"
-      ],
-      "sent_on_kst_date": "2026-11-23",
-      "selected_date": "2026-11-23",
-      "sent_at_kst": "2026-11-23T22:07:06.453087+09:00"
-    },
     {
       "fingerprint": "470d6c2680263e0f",
       "urls": [
@@ -352,29 +332,34 @@
       "sent_on_kst_date": "2026-12-07",
       "selected_date": "2026-12-07",
       "sent_at_kst": "2026-12-07T22:48:55.419581+09:00"
+    },
+    {
+      "fingerprint": "d6efb57ac7ff5151",
+      "urls": [
+        "https://martech.org/why-ai-overviews-can-surface-your-personal-information-and-how-to-stop-it/",
+        "https://www.practicalecommerce.com/ai-agents-blur-ecommerce-authorization",
+        "https://www.retaildive.com/news/black-friday-cyber-monday-apparel-retailers-deep-discounting-drives-sales/876491/",
+        "https://techcrunch.com/2026/12/08/grubhub-co-founders-ai-native-food-ordering-startup-bites-raises-6-million/",
+        "https://www.digitalcommerce360.com/2026/12/07/home-depot-material-list-builder-ai-features/",
+        "https://www.digitalcommerce360.com/2026/12/07/ikea-expands-stores-roles-in-fulfillment-with-made4net-software-rollout/",
+        "https://www.modernretail.co/operations/home-depot/?utm_campaign=modernretaildis&utm_medium=rss&utm_source=general-rss",
+        "https://www.practicalecommerce.com/track-google-ai-traffic-to-your-store",
+        "https://www.modernretail.co/operations/unseasonably-warm-weather-hurt-q3-sales-was-it-preventable/?utm_campaign=modernretaildis&utm_medium=rss&utm_source=general-rss",
+        "https://martech.org/ai-agents-will-make-cx-tougher-in-2027/",
+        "https://martech.org/ad-measurement-needs-more-speed-and-accuracy-in-2027/",
+        "https://www.marketingdive.com/news/how-hinge-turns-gen-z-dating-insights-into-relatable-campaigns/876391/"
+      ],
+      "content_dates": [
+        "2026-12-06",
+        "2026-12-07",
+        "2026-12-08"
+      ],
+      "sent_on_kst_date": "2026-12-08",
+      "selected_date": "2026-12-08",
+      "sent_at_kst": "2026-12-08T23:43:08.698122+09:00"
     }
   ],
   "recently_sent_articles_en": [
-    {
-      "fingerprint": "b60ce0f386a534cd",
-      "urls": [
-        "https://digiday.com/media-buying/brands-boost-black-friday-ctv-retail-and-search-spending/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss",
-        "https://digiday.com/marketing/d-research-brands-holiday-marketing-tactics-shift-in-2026/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss",
-        "https://www.adweek.com/media/chatgpts-agent-writes-its-own-queries-to-serve-ads-advertisers-dont-get-to-see-them/",
-        "https://digiday.com/marketing/gap-inc-is-betting-on-fashiontainment-to-fuel-growth/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss",
-        "https://martech.org/whats-missing-from-your-2027-marketing-ai-budget/",
-        "https://techcrunch.com/2026/11/21/all-the-ai-agents-that-can-live-in-your-text-messages/",
-        "https://techcrunch.com/2026/11/21/is-selling-an-ai-version-of-your-face-to-this-microdrama-startup-the-future-of-hollywood/",
-        "https://www.adweek.com/commerce/why-airlines-are-suddenly-racing-to-launch-media-networks/"
-      ],
-      "content_dates": [
-        "2026-11-21",
-        "2026-11-23"
-      ],
-      "sent_on_kst_date": "2026-11-23",
-      "selected_date": "2026-11-23",
-      "sent_at_kst": "2026-11-23T22:07:08.434251+09:00"
-    },
     {
       "fingerprint": "a2c38303eeeabb93",
       "urls": [
@@ -677,6 +662,31 @@
       "sent_on_kst_date": "2026-12-07",
       "selected_date": "2026-12-07",
       "sent_at_kst": "2026-12-07T22:48:57.888055+09:00"
+    },
+    {
+      "fingerprint": "55c228e4e1bbe962",
+      "urls": [
+        "https://martech.org/why-ai-overviews-can-surface-your-personal-information-and-how-to-stop-it/",
+        "https://www.practicalecommerce.com/ai-agents-blur-ecommerce-authorization",
+        "https://www.modernretail.co/operations/unseasonably-warm-weather-hurt-q3-sales-was-it-preventable/?utm_campaign=modernretaildis&utm_medium=rss&utm_source=general-rss",
+        "https://www.retaildive.com/news/black-friday-cyber-monday-apparel-retailers-deep-discounting-drives-sales/876491/",
+        "https://www.practicalecommerce.com/track-google-ai-traffic-to-your-store",
+        "https://techcrunch.com/2026/12/08/grubhub-co-founders-ai-native-food-ordering-startup-bites-raises-6-million/",
+        "https://www.digitalcommerce360.com/2026/12/07/home-depot-material-list-builder-ai-features/",
+        "https://www.digitalcommerce360.com/2026/12/07/ikea-expands-stores-roles-in-fulfillment-with-made4net-software-rollout/",
+        "https://www.modernretail.co/operations/home-depot/?utm_campaign=modernretaildis&utm_medium=rss&utm_source=general-rss",
+        "https://www.modernretail.co/marketing/what-2026s-holiday-campaigns-reveal-about-the-future-of-creator-marketing/?utm_campaign=modernretaildis&utm_medium=rss&utm_source=general-rss",
+        "https://martech.org/ai-agents-will-make-cx-tougher-in-2027/",
+        "https://martech.org/ad-measurement-needs-more-speed-and-accuracy-in-2027/"
+      ],
+      "content_dates": [
+        "2026-12-06",
+        "2026-12-07",
+        "2026-12-08"
+      ],
+      "sent_on_kst_date": "2026-12-08",
+      "selected_date": "2026-12-08",
+      "sent_at_kst": "2026-12-08T23:43:12.196814+09:00"
     }
   ]
 }
