@@ -1,97 +1,58 @@
 [
   {
-    "title": "The permitting maze behind EV charging rollouts: What retailers need to know before breaking ground",
-    "link": "https://www.retaildive.com/spons/the-permitting-maze-behind-ev-charging-rollouts-what-retailers-need-to-kno/874159/",
-    "date_published": "2026-12-07",
-    "description": "Four property types are ready for EV chargers now. Utility capacity is where to start.",
-    "source_id": "retail_dive",
-    "source_name": "Retail Dive",
-    "source_url": "https://www.retaildive.com/feeds/news/",
+    "title": "Ikea expands stores’ roles in fulfillment with Made4net software rollout",
+    "link": "https://www.digitalcommerce360.com/2026/12/07/ikea-expands-stores-roles-in-fulfillment-with-made4net-software-rollout/",
+    "date_published": "2026-12-08",
+    "description": "Ikea is turning its stores into mini fulfillment centers, and to do that, the company is using Made4net, a supply chain software provider owned by Ikea’s largest franchisee, Ingka Group. Made4net announced that its omnichannel fulfillment software is already live in 25 Ikea stores across 10 countries, letting stores pick, pack and hand off online […]\nThe post Ikea expands stores’ roles in fulfillment with Made4net software rollout appeared first on Digital Commerce 360.",
+    "source_id": "digital_commerce_360",
+    "source_name": "Digital Commerce 360",
+    "source_url": "https://www.digitalcommerce360.com/feed",
     "categories": [
-      "commerce"
+      "commerce",
+      "strategy"
     ],
-    "relevance_score": 0.1,
+    "relevance_score": 0.65,
     "relevance_label": "high",
-    "title_en": "Navigating the Permitting Maze Behind EV Charging Rollouts: A Guide for Retailers",
-    "summary_ko": "소매업체들이 EV 충전 인프라를 구축하기 위해서는 복잡한 허가 절차를 먼저 이해해야 한다. 네 가지 부동산 유형이 EV 충전기 설치에 즉시 적합하며, 유틸리티 용량 확인이 첫 단계로 권장된다. 소매업체들은 착공 전 허가 절차의 복잡성을 사전에 파악하는 것이 중요하다.",
-    "summary_en": "Retailers looking to install EV charging infrastructure must first navigate a complex permitting process before breaking ground. Four specific property types are identified as immediately ready for EV charger installation. Utility capacity assessment is highlighted as the critical starting point for any EV charging rollout.",
-    "so_what_ko": "LG D2C 관점에서 EV 충전 인프라는 오프라인 고객 접점 확장과 연관될 수 있으나, 이 기사는 AI 커머스 또는 마케팅과 직접적인 연관성이 낮아 전략적 우선순위가 낮다.",
-    "so_what_en": "While EV charging infrastructure could be a future touchpoint for LG's physical retail or service locations, this article has limited direct relevance to AI-driven D2C commerce or marketing strategy.",
+    "title_en": "Ikea Turns Stores into Fulfillment Hubs with Made4net Omnichannel Software",
+    "summary_ko": "이케아는 Made4net의 옴니채널 풀필먼트 소프트웨어를 도입해 오프라인 매장을 미니 풀필먼트 센터로 전환하고 있다. 해당 솔루션은 현재 10개국 25개 이케아 매장에 적용되어 온라인 주문의 피킹, 패킹, 인도 작업을 지원한다. 이케아의 최대 프랜차이즈 운영사인 Ingka Group이 Made4net을 소유하고 있어 전략적 연계가 긴밀하다.",
+    "summary_en": "Ikea is transforming its physical stores into mini fulfillment centers by deploying Made4net's omnichannel fulfillment software. The solution is already live in 25 Ikea stores across 10 countries, enabling in-store picking, packing, and handoff of online orders. Made4net is owned by Ingka Group, Ikea's largest franchisee, creating a tightly integrated strategic partnership.",
+    "so_what_ko": "LG D2C 조직은 오프라인 거점을 온라인 주문 처리의 허브로 활용하는 이케아의 옴니채널 풀필먼트 전략을 벤치마킹하여, 자사 서비스 센터나 쇼룸을 라스트마일 배송 거점으로 전환하는 방안을 검토할 수 있다.",
+    "so_what_en": "LG D2C should evaluate converting existing service centers or showrooms into last-mile fulfillment hubs, mirroring Ikea's store-as-fulfillment strategy to reduce delivery costs and improve speed.",
     "key_points": [
-      "Four property types are immediately ready for EV charger installation",
-      "Utility capacity is the recommended first step before any EV charging rollout",
-      "Complex permitting processes are a key barrier retailers must navigate",
-      "Pre-ground-breaking planning is essential to avoid costly delays"
+      "Made4net omnichannel software is live in 25 Ikea stores across 10 countries",
+      "Stores are being repositioned as mini fulfillment centers for online order processing",
+      "Made4net is owned by Ingka Group, Ikea's largest franchisee, enabling deep integration",
+      "Strategy reflects broader retail trend of leveraging physical footprint for e-commerce efficiency"
     ],
     "tags": [
-      "ev-charging",
-      "retail-infrastructure",
-      "permitting",
-      "sustainability"
+      "omnichannel-fulfillment",
+      "retail-logistics",
+      "store-as-warehouse",
+      "supply-chain",
+      "d2c-operations"
     ],
-    "confidence": 0.5,
+    "confidence": 0.75,
     "strategic_theme": "RETAIL_TRANSFORMATION",
     "regions": [
-      "AMER"
-    ],
-    "business_impact": "LOW",
-    "sentiment": "NEUTRAL",
-    "key_entities": [
-      "Retail Dive"
-    ],
-    "one_line_insight_ko": "EV 충전 인프라 확장을 고려하는 소매업체는 복잡한 허가 절차와 유틸리티 용량을 선제적으로 검토해야 한다.",
-    "one_line_insight_en": "Retailers planning EV charging installations must prioritize utility capacity assessments and permitting navigation before any physical rollout begins.",
-    "ai_processed": true
-  },
-  {
-    "title": "Why retail is positioned to win the flexible credential opportunity",
-    "link": "https://www.retaildive.com/spons/why-retail-is-positioned-to-win-the-flexible-credential-opportunity-2/876465/",
-    "date_published": "2026-12-07",
-    "description": "Shoppers juggle debit, credit and BNPL. Here’s why retail is poised to win with one flexible card.",
-    "source_id": "retail_dive",
-    "source_name": "Retail Dive",
-    "source_url": "https://www.retaildive.com/feeds/news/",
-    "categories": [
-      "commerce"
-    ],
-    "relevance_score": 0.45,
-    "relevance_label": "high",
-    "title_en": "Why Retail Is Positioned to Win with Flexible Payment Credentials Combining Debit, Credit, and BNPL",
-    "summary_ko": "소비자들이 직불카드, 신용카드, BNPL(선구매 후결제) 등 다양한 결제 수단을 동시에 활용하는 환경에서 소매업체들은 유연한 단일 결제 카드 솔루션으로 경쟁 우위를 확보할 기회를 맞고 있다. 유연한 크리덴셜 카드는 소비자에게 하나의 카드로 다양한 결제 방식을 선택할 수 있는 편의성을 제공한다. 이러한 결제 혁신은 소매업체가 고객 충성도를 높이고 전환율을 개선하는 데 기여할 수 있다.",
-    "summary_en": "As shoppers increasingly juggle multiple payment methods including debit, credit, and BNPL options, retail is positioned to capture a significant opportunity through flexible credential payment cards. A single flexible card solution could consolidate these payment preferences, simplifying the checkout experience for consumers. This payment innovation presents retailers with a potential avenue to boost customer loyalty and conversion rates.",
-    "so_what_ko": "LG D2C 채널에서 유연한 결제 옵션(BNPL 포함)을 도입하면 고가 가전제품 구매 장벽을 낮추고 전환율을 개선할 수 있으므로, 결제 파트너십 전략을 검토할 필요가 있다.",
-    "so_what_en": "LG D2C should explore flexible payment credential partnerships to lower purchase barriers for high-ticket appliances, potentially integrating BNPL options to improve conversion and customer acquisition.",
-    "key_points": [
-      "Consumers are increasingly managing multiple payment types: debit, credit, and BNPL",
-      "Flexible credential cards offer a unified payment experience from a single card",
-      "Retail sector is well-positioned to capitalize on this payment flexibility trend",
-      "Simplified checkout experiences can drive loyalty and higher conversion rates"
-    ],
-    "tags": [
-      "bnpl",
-      "flexible-payments",
-      "retail-fintech",
-      "checkout-experience"
-    ],
-    "confidence": 0.55,
-    "strategic_theme": "CUSTOMER_EXPERIENCE",
-    "regions": [
-      "GLOBAL"
+      "GLOBAL",
+      "EMEA"
     ],
     "business_impact": "MEDIUM",
     "sentiment": "OPPORTUNITY",
     "key_entities": [
-      "Retail Dive"
+      "Ikea",
+      "Made4net",
+      "Ingka Group"
     ],
-    "one_line_insight_ko": "유연한 결제 크리덴셜은 소비자의 다양한 결제 니즈를 하나로 통합해 소매업체의 전환율과 고객 충성도를 동시에 높일 수 있는 차별화 기회다.",
-    "one_line_insight_en": "Flexible payment credentials that unify debit, credit, and BNPL into one card represent a key differentiation opportunity for retailers to drive conversion and loyalty.",
+    "one_line_insight_ko": "이케아의 매장 풀필먼트 전환 전략은 물리적 거점을 D2C 물류 경쟁력으로 바꾸는 옴니채널의 핵심 사례다.",
+    "one_line_insight_en": "Ikea's store-as-fulfillment model demonstrates how physical retail assets can become a core D2C logistics advantage.",
     "ai_processed": true
   },
   {
-    "title": "How Hinge turns Gen Z dating insights into relatable campaigns",
-    "link": "https://www.marketingdive.com/news/how-hinge-turns-gen-z-dating-insights-into-relatable-campaigns/876391/",
-    "date_published": "2026-12-07",
-    "description": "Chief Marketing and Communications Officer Tamika Young digs into the humorous “More Than A Profile” campaign.",
+    "title": "The best campaigns of 2026 show how brands are listening to consumers",
+    "link": "https://www.marketingdive.com/news/the-best-campaigns-of-2026-show-how-brands-are-listening-to-consumers/876346/",
+    "date_published": "2026-12-08",
+    "description": "Superlative work from brands including Burger King, Coach and Coke showed marketers building for the long term rather than chasing quick hits of attention.",
     "source_id": "marketing_dive",
     "source_name": "Marketing Dive",
     "source_url": "https://www.marketingdive.com/feeds/news/",
@@ -99,213 +60,26 @@
       "marketing",
       "ai_marketing"
     ],
-    "relevance_score": 0.55,
+    "relevance_score": 0.45,
     "relevance_label": "high",
-    "title_en": "How Hinge Transforms Gen Z Dating Insights into Relatable Marketing Campaigns",
-    "summary_ko": "데이팅 앱 Hinge의 최고마케팅책임자 Tamika Young은 Gen Z 사용자들의 데이팅 인사이트를 활용해 유머러스한 'More Than A Profile' 캠페인을 성공적으로 전개했다. 이 캠페인은 단순한 프로필 너머의 인간적인 연결에 초점을 맞추며 Gen Z의 공감을 이끌어냈다. Hinge는 소비자 데이터와 문화적 인사이트를 창의적 마케팅에 접목해 브랜드 관련성을 높이는 전략을 구사하고 있다.",
-    "summary_en": "Hinge's Chief Marketing and Communications Officer Tamika Young explains how the dating app leverages Gen Z dating insights to create the humorous 'More Than A Profile' campaign. The campaign focuses on human connection beyond superficial profile data, resonating deeply with Gen Z audiences. Hinge's approach demonstrates how consumer behavioral data can be translated into culturally relevant and emotionally engaging marketing narratives.",
-    "so_what_ko": "LG D2C 마케팅팀은 Hinge처럼 소비자 행동 데이터와 문화적 인사이트를 결합해 Gen Z 타깃 캠페인에 감성적 공감 요소를 강화하는 전략을 참고할 수 있다.",
-    "so_what_en": "LG D2C marketing teams can draw inspiration from Hinge's data-to-creative strategy, using consumer behavioral insights to craft emotionally resonant Gen Z-targeted campaigns that go beyond product features.",
+    "title_en": "Best Campaigns of 2026: Burger King, Coach, and Coke Lead with Long-Term Brand Building",
+    "summary_ko": "2026년 최고의 마케팅 캠페인들은 버거킹, 코치, 코카콜라 등 브랜드들이 단기적 주목 획득보다 장기적 소비자 관계 구축에 집중했음을 보여준다. 이들 브랜드는 소비자의 목소리에 귀 기울이는 방식으로 캠페인을 설계해 차별화된 성과를 거뒀다. 이는 마케터들이 즉각적 반응보다 지속 가능한 브랜드 가치를 우선시하는 트렌드를 반영한다.",
+    "summary_en": "The standout marketing campaigns of 2026, featuring brands like Burger King, Coach, and Coca-Cola, demonstrated a clear shift toward long-term brand building over short-term attention grabs. These brands distinguished themselves by actively listening to consumer needs and designing campaigns around genuine audience insights. The trend signals a broader industry move toward sustainable brand equity over viral, fleeting moments.",
+    "so_what_ko": "LG D2C 마케팅팀은 단기 전환율 중심의 퍼포먼스 마케팅에서 벗어나, 소비자 인사이트 기반의 장기 브랜드 내러티브 구축으로 전략적 균형을 재조정해야 한다.",
+    "so_what_en": "LG D2C marketing teams should rebalance their strategy away from short-term conversion metrics toward long-term brand storytelling grounded in deep consumer listening.",
     "key_points": [
-      "Hinge's 'More Than A Profile' campaign uses humor to connect with Gen Z audiences",
-      "CMO Tamika Young emphasizes translating user data insights into relatable creative content",
-      "The campaign highlights human connection beyond profile data, aligning with Gen Z values",
-      "Data-driven creative strategy is central to Hinge's brand relevance with younger consumers"
+      "Top 2026 campaigns prioritized long-term brand building over short-term viral attention",
+      "Burger King, Coach, and Coca-Cola were highlighted as exemplary brands",
+      "Consumer listening was the common thread across winning campaigns",
+      "원문에서 구체적인 캠페인 내용이나 성과 지표는 확인되지 않음"
     ],
     "tags": [
-      "gen-z-marketing",
+      "brand-building",
       "consumer-insights",
-      "brand-campaigns",
-      "data-driven-creative"
+      "marketing-campaigns",
+      "long-term-strategy"
     ],
-    "confidence": 0.7,
-    "strategic_theme": "AI_MARKETING",
-    "regions": [
-      "AMER",
-      "GLOBAL"
-    ],
-    "business_impact": "MEDIUM",
-    "sentiment": "OPPORTUNITY",
-    "key_entities": [
-      "Hinge",
-      "Tamika Young",
-      "More Than A Profile"
-    ],
-    "one_line_insight_ko": "소비자 데이터를 유머와 감성 스토리텔링으로 전환하는 Hinge의 접근법은 Gen Z를 겨냥한 LG D2C 캠페인 전략에 중요한 창의적 참고 사례가 된다.",
-    "one_line_insight_en": "Hinge's strategy of converting consumer behavioral data into humorous, emotionally resonant narratives offers a compelling creative blueprint for LG D2C campaigns targeting Gen Z.",
-    "ai_processed": true
-  },
-  {
-    "title": "Ad measurement needs more speed and accuracy in 2027",
-    "link": "https://martech.org/ad-measurement-needs-more-speed-and-accuracy-in-2027/",
-    "date_published": "2026-12-07",
-    "description": "AI offers ways to shorten measurement windows while complicating how advertisers distinguish human activity, legitimate AI interactions, and fraud.\nThe post Ad measurement needs more speed and accuracy in 2027 appeared first on MarTech.",
-    "source_id": "martech_org",
-    "source_name": "MarTech.org",
-    "source_url": "https://martech.org/feed",
-    "categories": [
-      "marketing",
-      "ai_marketing"
-    ],
-    "relevance_score": 0.82,
-    "relevance_label": "high",
-    "title_en": "Ad Measurement Requires Greater Speed and Accuracy in 2027 as AI Complicates Attribution",
-    "summary_ko": "2027년을 앞두고 광고 측정 분야는 더 빠르고 정확한 방법론이 요구되고 있으며, AI가 측정 창(window)을 단축시키는 동시에 인간 활동과 AI 인터랙션, 사기를 구분하는 복잡성을 증가시키고 있다. 광고주들은 합법적인 AI 기반 인터랙션과 봇 사기를 구별해야 하는 새로운 도전에 직면해 있다. AI의 발전으로 광고 측정 패러다임 자체가 근본적으로 변화하고 있어 마케터들의 전략적 대응이 필요하다.",
-    "summary_en": "As 2027 approaches, the advertising measurement landscape demands faster and more accurate methodologies to keep pace with an increasingly complex environment. AI is simultaneously helping to shorten measurement windows while complicating advertisers' ability to distinguish between genuine human activity, legitimate AI interactions, and fraudulent bot traffic. Marketers must adapt their attribution frameworks to account for the growing role of AI-driven interactions in campaign performance data.",
-    "so_what_ko": "LG D2C 마케팅 조직은 AI 기반 광고 측정 도구를 조기 도입하고, AI 인터랙션과 인간 활동을 구분할 수 있는 측정 프레임워크를 구축해 광고 효율성과 ROI 정확도를 높여야 한다.",
-    "so_what_en": "LG D2C marketing teams should proactively invest in AI-enhanced measurement tools and establish frameworks that differentiate AI interactions from human engagement to ensure accurate ROI reporting and budget optimization.",
-    "key_points": [
-      "AI is shortening ad measurement windows, enabling faster campaign optimization",
-      "Distinguishing human activity, legitimate AI interactions, and ad fraud is a growing challenge",
-      "Traditional attribution models are becoming insufficient in an AI-mediated advertising ecosystem",
-      "2027 will require new measurement standards that account for AI-driven consumer touchpoints"
-    ],
-    "tags": [
-      "ad-measurement",
-      "attribution",
-      "ad-fraud",
-      "ai-marketing",
-      "martech"
-    ],
-    "confidence": 0.78,
-    "strategic_theme": "DATA_STRATEGY",
-    "regions": [
-      "GLOBAL"
-    ],
-    "business_impact": "HIGH",
-    "sentiment": "OPPORTUNITY",
-    "key_entities": [
-      "MarTech.org"
-    ],
-    "one_line_insight_ko": "AI가 광고 생태계에 깊이 통합될수록 인간·AI·봇 활동을 정밀하게 구분하는 측정 체계 구축이 2027년 마케터의 핵심 과제가 된다.",
-    "one_line_insight_en": "As AI embeds deeper into the ad ecosystem, building measurement frameworks that accurately distinguish human, AI, and bot activity becomes the defining marketing challenge of 2027.",
-    "ai_processed": true
-  },
-  {
-    "title": "Why AI marketing projects fall short despite promising metrics",
-    "link": "https://martech.org/why-ai-marketing-projects-fall-short-despite-promising-metrics/",
-    "date_published": "2026-12-07",
-    "description": "What turned a campaign with zero replies into five discovery meetings? A shift in how the team defined, owned, and pursued success.\nThe post Why AI marketing projects fall short despite promising metrics appeared first on MarTech.",
-    "source_id": "martech_org",
-    "source_name": "MarTech.org",
-    "source_url": "https://martech.org/feed",
-    "categories": [
-      "marketing",
-      "ai_marketing",
-      "strategy"
-    ],
-    "relevance_score": 0.88,
-    "relevance_label": "high",
-    "title_en": "Why AI Marketing Projects Fall Short Despite Promising Metrics: Lessons from the Field",
-    "summary_ko": "AI 마케팅 프로젝트들이 유망한 지표에도 불구하고 실질적 비즈니스 성과로 이어지지 않는 근본적인 원인은 성공의 정의와 책임 소재, 그리고 성과 추구 방식의 문제에 있다. 답장 하나 없던 캠페인을 5건의 비즈니스 미팅으로 전환시킨 사례는 팀이 성공을 어떻게 정의하고, 주인의식을 갖고, 목표를 추구하는가에 달려 있음을 보여준다. AI 마케팅의 진정한 성공을 위해서는 허상의 지표(vanity metrics)를 넘어 실질적인 비즈니스 임팩트 중심의 접근이 필요하다.",
-    "summary_en": "AI marketing projects frequently fail to translate promising metrics into real business outcomes due to fundamental issues in how teams define success, assign ownership, and pursue goals. A case study demonstrates how a campaign that generated zero replies was transformed into five discovery meetings by reframing the team's definition and ownership of success. The article argues that overcoming vanity metrics in favor of meaningful business impact is the critical shift AI marketing teams must make.",
-    "so_what_ko": "LG D2C AI 마케팅 팀은 클릭률·노출수 같은 표면적 지표 대신 실질적 비즈니스 성과(전환, 매출, 고객 획득)를 KPI로 설정하고, AI 프로젝트의 성공 기준과 팀 책임 구조를 명확히 재정의해야 한다.",
-    "so_what_en": "LG D2C AI marketing teams must redefine success metrics away from vanity indicators toward tangible business outcomes like conversions and revenue, while clarifying ownership structures to ensure AI projects deliver measurable impact.",
-    "key_points": [
-      "AI marketing projects often fail not due to technology limitations but due to misaligned success definitions",
-      "Team ownership and accountability are critical factors in converting AI marketing potential into results",
-      "A campaign with zero replies became five discovery meetings by shifting how success was defined and pursued",
-      "Moving beyond vanity metrics to business impact metrics is essential for AI marketing ROI"
-    ],
-    "tags": [
-      "ai-marketing",
-      "marketing-strategy",
-      "kpi",
-      "campaign-performance",
-      "martech"
-    ],
-    "confidence": 0.82,
-    "strategic_theme": "AI_MARKETING",
-    "regions": [
-      "GLOBAL"
-    ],
-    "business_impact": "HIGH",
-    "sentiment": "OPPORTUNITY",
-    "key_entities": [
-      "MarTech.org"
-    ],
-    "one_line_insight_ko": "AI 마케팅 프로젝트의 실패는 기술이 아닌 성공 기준의 불명확성과 팀 책임 구조의 부재에서 비롯되며, 이를 바로잡는 것이 진정한 ROI의 출발점이다.",
-    "one_line_insight_en": "AI marketing project failures stem not from technology gaps but from unclear success definitions and lack of team ownership—fixing these is the true starting point for meaningful ROI.",
-    "ai_processed": true
-  },
-  {
-    "title": "Ulta Beauty signs on as the NFL’s first exclusive beauty retail partner",
-    "link": "https://digiday.com/marketing/ulta-beauty-signs-on-as-the-nfls-first-exclusive-beauty-retail-partner/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss",
-    "date_published": "2026-12-07",
-    "description": "Ulta Beauty joins a growing number of retailers and brands with professional sports partnerships.",
-    "source_id": "digiday",
-    "source_name": "Digiday",
-    "source_url": "https://digiday.com/feed",
-    "categories": [
-      "marketing",
-      "strategy"
-    ],
-    "relevance_score": 0.4,
-    "relevance_label": "high",
-    "title_en": "Ulta Beauty Becomes NFL's First Exclusive Beauty Retail Partner",
-    "summary_ko": "울타 뷰티가 NFL의 첫 번째 독점 뷰티 리테일 파트너로 합류하며 프로 스포츠 파트너십을 맺은 소매업체 및 브랜드 대열에 합류했다. 이번 파트너십은 스포츠 팬덤과 뷰티 소비자층 간의 접점을 공략하는 마케팅 전략의 일환으로 보인다. NFL과의 독점 협약을 통해 울타 뷰티는 대규모 스포츠 미디어 노출과 브랜드 인지도 확대를 기대할 수 있다.",
-    "summary_en": "Ulta Beauty has signed on as the NFL's first exclusive beauty retail partner, joining a growing number of retailers leveraging professional sports partnerships. The deal positions Ulta Beauty to tap into the NFL's massive fan base, including a rapidly growing female audience. This partnership represents a strategic move to expand brand visibility through sports media and live event platforms.",
-    "so_what_ko": "LG D2C는 스포츠 파트너십을 통한 브랜드 노출 전략을 참고하여, 대형 스포츠 이벤트나 리그와의 협업을 통해 가전 제품의 라이프스타일 마케팅을 강화할 수 있다.",
-    "so_what_en": "LG D2C should consider how exclusive sports partnerships can amplify brand reach and lifestyle positioning, particularly for targeting broader consumer demographics through high-viewership sporting events.",
-    "key_points": [
-      "Ulta Beauty is the NFL's first-ever exclusive beauty retail partner",
-      "Professional sports partnerships are a growing trend among retailers and consumer brands",
-      "The deal offers significant media exposure and access to NFL's expanding female fan base"
-    ],
-    "tags": [
-      "sports-partnership",
-      "retail-marketing",
-      "brand-awareness",
-      "nfl",
-      "beauty-retail"
-    ],
-    "confidence": 0.6,
-    "strategic_theme": "AI_MARKETING",
-    "regions": [
-      "AMER"
-    ],
-    "business_impact": "LOW",
-    "sentiment": "OPPORTUNITY",
-    "key_entities": [
-      "Ulta Beauty",
-      "NFL"
-    ],
-    "one_line_insight_ko": "울타 뷰티의 NFL 독점 파트너십은 스포츠 미디어를 통한 뷰티 리테일의 소비자 접점 확대 전략을 보여주는 사례다.",
-    "one_line_insight_en": "Ulta Beauty's exclusive NFL deal illustrates how retailers are leveraging sports media partnerships to expand consumer reach and brand relevance.",
-    "ai_processed": true
-  },
-  {
-    "title": "What 2026’s holiday campaigns reveal about the future of creator marketing",
-    "link": "https://www.modernretail.co/marketing/what-2026s-holiday-campaigns-reveal-about-the-future-of-creator-marketing/?utm_campaign=modernretaildis&utm_medium=rss&utm_source=general-rss",
-    "date_published": "2026-12-07",
-    "description": "How brands are approaching the creator marketing holiday season signals broader changes coming in the creator economy next year.",
-    "source_id": "modern_retail",
-    "source_name": "Modern Retail",
-    "source_url": "https://www.modernretail.co/feed/",
-    "categories": [
-      "marketing",
-      "ai_marketing"
-    ],
-    "relevance_score": 0.55,
-    "relevance_label": "high",
-    "title_en": "2026 Holiday Campaigns Signal Broader Shifts in the Future of Creator Marketing",
-    "summary_ko": "2026년 홀리데이 시즌 캠페인은 크리에이터 마케팅의 미래를 엿볼 수 있는 중요한 신호를 보내고 있으며, 브랜드들이 크리에이터 이코노미에 접근하는 방식에 광범위한 변화가 예고되고 있다. 브랜드들은 홀리데이 시즌을 활용해 크리에이터와의 협업 방식을 실험하고 있으며, 이는 내년도 크리에이터 경제의 판도를 바꿀 수 있다. 단순한 인플루언서 홍보를 넘어 보다 진정성 있는 콘텐츠 파트너십으로의 전환이 핵심 트렌드로 부상하고 있다.",
-    "summary_en": "Brand approaches to creator marketing during the 2026 holiday season are signaling broader changes anticipated in the creator economy heading into 2027. Brands are experimenting with new collaboration models with creators beyond traditional influencer promotions, moving toward more authentic content partnerships. The holiday campaigns serve as a testing ground for strategies that are expected to reshape creator marketing in the coming year.",
-    "so_what_ko": "LG D2C는 홀리데이 시즌 크리에이터 마케팅 트렌드를 분석하여, 단순 제품 홍보를 넘어 브랜드 스토리텔링과 진정성을 강조하는 크리에이터 협업 전략을 2027년에 도입해야 한다.",
-    "so_what_en": "LG D2C should analyze evolving creator collaboration models from the 2026 holiday season to design more authentic, story-driven creator partnerships that resonate with consumers in 2027.",
-    "key_points": [
-      "2026 holiday campaigns are serving as a bellwether for the future of creator marketing",
-      "Brands are shifting toward more authentic, partnership-driven creator collaborations",
-      "Creator economy dynamics are expected to significantly change heading into 2027"
-    ],
-    "tags": [
-      "creator-marketing",
-      "influencer-strategy",
-      "holiday-campaigns",
-      "creator-economy",
-      "d2c-marketing"
-    ],
-    "confidence": 0.6,
+    "confidence": 0.55,
     "strategic_theme": "AI_MARKETING",
     "regions": [
       "GLOBAL",
@@ -314,46 +88,99 @@
     "business_impact": "MEDIUM",
     "sentiment": "OPPORTUNITY",
     "key_entities": [
-      "Modern Retail"
+      "Burger King",
+      "Coach",
+      "Coca-Cola"
     ],
-    "one_line_insight_ko": "2026년 홀리데이 크리에이터 캠페인은 단순 광고를 넘어 진정성 중심의 콘텐츠 파트너십으로의 전환이 크리에이터 이코노미의 핵심 방향임을 시사한다.",
-    "one_line_insight_en": "The 2026 holiday creator campaigns signal a decisive shift toward authenticity-driven content partnerships as the defining model for the evolving creator economy.",
+    "one_line_insight_ko": "2026년 최고의 캠페인은 소비자 경청에 기반한 장기 브랜드 투자가 단기 주목 경쟁보다 더 강한 차별점을 만든다는 것을 증명했다.",
+    "one_line_insight_en": "The best campaigns of 2026 prove that long-term brand investment rooted in consumer listening outperforms the race for short-term attention.",
     "ai_processed": true
   },
   {
-    "title": "AI Agents Blur Ecommerce Authorization",
-    "link": "https://www.practicalecommerce.com/ai-agents-blur-ecommerce-authorization",
-    "date_published": "2026-12-06",
-    "description": "With agentic commerce, authentication is not the same as authorization.\nThe post AI Agents Blur Ecommerce Authorization appeared first on Practical Ecommerce.",
-    "source_id": "practical_ecommerce",
-    "source_name": "Practical Ecommerce",
-    "source_url": "https://www.practicalecommerce.com/feed",
+    "title": "Grubhub co-founder’s AI-native food ordering startup Bites raises $6 million",
+    "link": "https://techcrunch.com/2026/12/08/grubhub-co-founders-ai-native-food-ordering-startup-bites-raises-6-million/",
+    "date_published": "2026-12-08",
+    "description": "Bites is focused on disrupting the online food ordering and delivery market by connecting consumers directly with restaurants through its app and AI assistants like ChatGPT, rather than relying on third-party marketplaces like DoorDash and Uber Eats.",
+    "source_id": "techcrunch_commerce",
+    "source_name": "TechCrunch Commerce",
+    "source_url": "https://techcrunch.com/category/commerce/feed",
     "categories": [
       "commerce",
+      "agentic_commerce"
+    ],
+    "relevance_score": 0.85,
+    "relevance_label": "high",
+    "title_en": "Grubhub Co-Founder's AI-Native Food Ordering Startup Bites Raises $6M to Bypass Delivery Platforms",
+    "summary_ko": "그럽허브 공동창업자가 설립한 AI 네이티브 푸드 오더링 스타트업 Bites가 600만 달러의 시드 투자를 유치했다. Bites는 DoorDash, Uber Eats 같은 제3자 마켓플레이스를 거치지 않고, 자체 앱과 ChatGPT 같은 AI 어시스턴트를 통해 소비자와 레스토랑을 직접 연결하는 모델을 추구한다. 이는 AI 에이전트가 커머스 중개 구조를 근본적으로 재편할 수 있음을 보여주는 사례다.",
+    "summary_en": "Bites, an AI-native food ordering startup co-founded by a Grubhub co-founder, has raised $6 million in funding. The company aims to disrupt the food delivery market by connecting consumers directly with restaurants through its app and AI assistants like ChatGPT, eliminating reliance on third-party platforms like DoorDash and Uber Eats. This model highlights how AI agents are beginning to reshape the intermediary layer in commerce.",
+    "so_what_ko": "LG D2C는 AI 어시스턴트가 소비자의 구매 여정에서 중간 플랫폼 역할을 대체하는 흐름에 주목하여, ChatGPT 등 AI 채널과의 직접 연동을 통한 에이전틱 커머스 접점 확보 전략을 조기에 수립해야 한다.",
+    "so_what_en": "LG D2C should proactively develop integration strategies with AI assistants like ChatGPT to secure direct commerce touchpoints before AI agents fully displace traditional discovery and ordering platforms.",
+    "key_points": [
+      "Bites raised $6 million to build an AI-native food ordering platform",
+      "Model bypasses third-party marketplaces by connecting consumers directly with restaurants via AI assistants including ChatGPT",
+      "Co-founded by a Grubhub co-founder, bringing deep domain expertise in food delivery disruption",
+      "Demonstrates AI agents emerging as new commerce intermediaries replacing traditional platforms"
+    ],
+    "tags": [
+      "ai-native-commerce",
+      "agentic-commerce",
+      "food-delivery",
+      "chatgpt",
+      "d2c-disruption"
+    ],
+    "confidence": 0.8,
+    "strategic_theme": "AI_COMMERCE",
+    "regions": [
+      "AMER",
+      "GLOBAL"
+    ],
+    "business_impact": "HIGH",
+    "sentiment": "OPPORTUNITY",
+    "key_entities": [
+      "Bites",
+      "ChatGPT",
+      "DoorDash",
+      "Uber Eats",
+      "Grubhub"
+    ],
+    "one_line_insight_ko": "AI 어시스턴트가 직접 주문 채널이 되는 Bites의 모델은 플랫폼 없는 D2C 커머스의 미래를 보여준다.",
+    "one_line_insight_en": "Bites' AI-native model—where AI assistants become the direct ordering channel—signals a platform-free future for D2C commerce.",
+    "ai_processed": true
+  },
+  {
+    "title": "AI agents will make CX tougher in 2027",
+    "link": "https://martech.org/ai-agents-will-make-cx-tougher-in-2027/",
+    "date_published": "2026-12-08",
+    "description": "As AI agents handle purchases and service requests on people's behalf, brands risk losing valuable insights into customer needs and motivations.\nThe post AI agents will make CX tougher in 2027 appeared first on MarTech.",
+    "source_id": "martech_org",
+    "source_name": "MarTech.org",
+    "source_url": "https://martech.org/feed",
+    "categories": [
+      "marketing",
       "agentic_commerce",
-      "tech"
+      "ai_marketing"
     ],
     "relevance_score": 0.92,
     "relevance_label": "high",
-    "title_en": "AI Agents Challenge Ecommerce Authorization Frameworks in Agentic Commerce Era",
-    "summary_ko": "AI 에이전트의 확산으로 이커머스에서 인증(authentication)과 권한 부여(authorization)의 경계가 모호해지고 있으며, 에이전틱 커머스 환경에서는 이 둘이 동일하지 않다는 점이 핵심 과제로 떠오르고 있다. AI 에이전트가 사용자를 대신해 구매를 실행하는 과정에서 기존 보안 및 권한 체계가 충분히 대응하지 못하는 취약점이 드러나고 있다. 이커머스 기업들은 AI 에이전트가 개입된 거래에서 발생할 수 있는 무단 행위를 방지하기 위한 새로운 권한 부여 프레임워크 마련이 시급하다.",
-    "summary_en": "The rise of AI agents in ecommerce is creating a critical distinction between authentication and authorization, with agentic commerce exposing gaps in existing security frameworks. AI agents acting on behalf of users can be authenticated but may execute transactions beyond what users actually intended or authorized, creating new risk vectors. Ecommerce operators must develop updated authorization frameworks specifically designed to govern AI agent-driven transactions.",
-    "so_what_ko": "LG D2C는 AI 에이전트 기반 구매 프로세스 도입 시, 사용자 인증과 별개로 세분화된 권한 부여 체계를 구축하여 무단 거래 리스크를 선제적으로 차단해야 한다.",
-    "so_what_en": "LG D2C must proactively build granular authorization frameworks separate from authentication to prevent unauthorized AI agent-driven transactions as agentic commerce capabilities are integrated into the D2C platform.",
+    "title_en": "AI Agents Will Make Customer Experience Harder to Read in 2027",
+    "summary_ko": "2027년에는 AI 에이전트가 소비자를 대신해 구매 및 서비스 요청을 처리함에 따라, 브랜드가 고객의 실제 니즈와 동기를 파악하기 더 어려워질 것으로 전망된다. AI 에이전트가 중간에서 의사결정을 대행하면서 브랜드와 소비자 사이의 직접적인 인사이트 수집 경로가 차단될 위험이 있다. 이는 고객 경험(CX) 전략 수립에 근본적인 도전을 제기한다.",
+    "summary_en": "As AI agents increasingly handle purchases and service requests on behalf of consumers, brands face a growing risk of losing direct visibility into customer needs and motivations by 2027. The intermediary role of AI agents creates a data gap between brands and their end customers, disrupting traditional CX insight pipelines. This shift poses a fundamental challenge to how brands understand and respond to their audiences.",
+    "so_what_ko": "LG D2C는 AI 에이전트가 고객 접점을 대체하기 전에, 퍼스트파티 데이터 수집 체계와 에이전트 인터랙션 로그 분석 역량을 선제적으로 강화하여 고객 인사이트 공백을 최소화해야 한다.",
+    "so_what_en": "LG D2C must proactively strengthen first-party data infrastructure and develop capabilities to analyze AI agent interaction signals before the agent layer erodes direct customer insight access.",
     "key_points": [
-      "In agentic commerce, authentication does not equal authorization — a critical and often overlooked distinction",
-      "AI agents acting on behalf of consumers can bypass traditional ecommerce authorization controls",
-      "Ecommerce platforms need new security and governance frameworks to manage AI agent-initiated transactions",
-      "The gap between authentication and authorization represents a significant emerging risk in AI-driven commerce"
+      "AI agents acting on behalf of consumers will obscure brand visibility into true customer needs by 2027",
+      "Traditional CX insight channels are at risk as AI agents intermediate between brands and customers",
+      "Brands must rethink how they gather and interpret customer motivation data in an agent-mediated world",
+      "원문에서 구체적 사례나 솔루션 제안은 확인되지 않음"
     ],
     "tags": [
-      "agentic-commerce",
       "ai-agents",
-      "ecommerce-security",
-      "authorization",
-      "ai-commerce"
+      "customer-experience",
+      "cx-strategy",
+      "agentic-commerce",
+      "data-loss-risk"
     ],
-    "confidence": 0.8,
+    "confidence": 0.78,
     "strategic_theme": "AI_AGENT",
     "regions": [
       "GLOBAL"
@@ -361,202 +188,491 @@
     "business_impact": "HIGH",
     "sentiment": "THREAT",
     "key_entities": [
-      "Practical Ecommerce"
+      "AI agents"
     ],
-    "one_line_insight_ko": "AI 에이전트의 이커머스 개입이 늘어남에 따라 인증과 권한 부여를 분리하는 새로운 보안 체계 구축이 에이전틱 커머스의 필수 과제로 부상했다.",
-    "one_line_insight_en": "As AI agents increasingly mediate ecommerce transactions, building distinct authorization frameworks beyond mere authentication becomes a critical imperative for agentic commerce security.",
+    "one_line_insight_ko": "AI 에이전트가 고객을 대신해 구매를 결정하는 시대에는 브랜드가 고객을 '직접 이해'하는 능력 자체가 경쟁 우위가 된다.",
+    "one_line_insight_en": "In an AI agent-mediated commerce world, a brand's ability to maintain direct customer understanding becomes its most critical competitive differentiator.",
     "ai_processed": true
   },
   {
-    "title": "BNPL use surges for holiday retail",
-    "link": "https://www.paymentsdive.com/news/bnpl-use-surges-for-holiday-retail/876380/",
-    "date_published": "2026-12-04",
-    "description": "Buy now, pay later spending increased as cash-strapped consumers turned to the financing tool over the Black Friday-Cyber Monday weekend.",
-    "source_id": "payments_dive",
-    "source_name": "Payments Dive",
-    "source_url": "https://www.paymentsdive.com/feeds/news/",
+    "title": "How to do real-time personalization right",
+    "link": "https://martech.org/how-to-do-real-time-personalization-right/",
+    "date_published": "2026-12-08",
+    "description": "AI can predict what customers want, but effective personalization requires responding when buyers correct assumptions or change direction.\nThe post How to do real-time personalization right appeared first on MarTech.",
+    "source_id": "martech_org",
+    "source_name": "MarTech.org",
+    "source_url": "https://martech.org/feed",
     "categories": [
-      "commerce",
-      "strategy"
+      "marketing",
+      "ai_marketing"
     ],
-    "relevance_score": 0.6,
+    "relevance_score": 0.88,
     "relevance_label": "high",
-    "title_en": "BNPL Spending Surges Over Black Friday-Cyber Monday as Cash-Strapped Consumers Seek Flexibility",
-    "summary_ko": "2026년 블랙 프라이데이-사이버 먼데이 주말 동안 현금이 부족한 소비자들이 선구매 후결제(BNPL) 서비스를 적극 활용하면서 BNPL 지출이 큰 폭으로 증가했다. 이는 경기 압박 속에서 소비자들이 대형 구매를 분할 결제로 해결하려는 경향이 강해지고 있음을 보여준다. BNPL의 급증은 홀리데이 리테일 시즌의 결제 패턴 변화와 소비자 재정 여건의 현실을 반영한다.",
-    "summary_en": "Buy now, pay later (BNPL) spending surged significantly during the Black Friday-Cyber Monday weekend as financially pressured consumers increasingly turned to the financing tool. The spike highlights a broader trend of consumers relying on flexible payment options to manage large purchases amid ongoing economic pressures. The growth of BNPL during peak retail periods signals a structural shift in how consumers prefer to finance holiday spending.",
-    "so_what_ko": "LG D2C는 고가 가전 제품 구매 시 BNPL 옵션을 강화하여 소비자의 가격 부담을 낮추고 전환율을 높이는 전략을 홀리데이 시즌에 적극 적용해야 한다.",
-    "so_what_en": "LG D2C should expand and prominently feature BNPL payment options for high-ticket appliance purchases to lower purchase barriers and improve conversion rates, especially during peak holiday retail periods.",
+    "title_en": "Real-Time Personalization Done Right: AI Must Adapt When Customers Change Direction",
+    "summary_ko": "AI는 고객이 원하는 것을 예측할 수 있지만, 효과적인 실시간 개인화는 고객이 가정을 수정하거나 방향을 바꿀 때 즉각적으로 대응하는 능력에 달려 있다. 단순한 예측을 넘어 고객의 실시간 행동 변화에 반응하는 적응형 개인화가 핵심이다. 이는 AI 개인화 시스템이 정적 모델이 아닌 동적 반응 메커니즘으로 설계되어야 함을 의미한다.",
+    "summary_en": "While AI can effectively predict customer preferences, true real-time personalization requires the ability to respond dynamically when buyers correct assumptions or shift their intent mid-journey. Effective personalization goes beyond predictive modeling to embrace adaptive, responsive systems that follow the customer's live signals. This underscores the need for personalization engines built on dynamic feedback loops rather than static predictions.",
+    "so_what_ko": "LG D2C의 AI 개인화 시스템은 초기 예측 정확도뿐만 아니라, 고객이 추천을 거부하거나 행동을 바꿀 때 실시간으로 모델을 조정하는 적응 반응 속도를 핵심 KPI로 설정해야 한다.",
+    "so_what_en": "LG D2C should set adaptive response speed—how quickly the personalization system recalibrates when customers reject recommendations or change direction—as a core KPI alongside prediction accuracy.",
     "key_points": [
-      "BNPL spending surged during the Black Friday-Cyber Monday 2026 weekend",
-      "Cash-strapped consumers are increasingly relying on BNPL as a primary financing tool for holiday purchases",
-      "The trend reflects broader consumer financial pressure and a structural shift in holiday payment behavior"
+      "Effective real-time personalization requires adaptive response when customers change intent, not just initial prediction",
+      "AI personalization systems must be built as dynamic feedback loops, not static recommendation engines",
+      "Customer correction signals are as valuable as predictive data for personalization accuracy",
+      "원문에서 구체적 기술 솔루션이나 사례는 확인되지 않음"
     ],
     "tags": [
-      "bnpl",
-      "holiday-retail",
-      "consumer-finance",
-      "payment-trends",
-      "ecommerce"
+      "real-time-personalization",
+      "ai-personalization",
+      "customer-intent",
+      "adaptive-ai",
+      "cx-optimization"
     ],
-    "confidence": 0.75,
-    "strategic_theme": "RETAIL_TRANSFORMATION",
+    "confidence": 0.76,
+    "strategic_theme": "AI_PERSONALIZATION",
     "regions": [
-      "AMER",
+      "GLOBAL"
+    ],
+    "business_impact": "HIGH",
+    "sentiment": "OPPORTUNITY",
+    "key_entities": [
+      "AI personalization"
+    ],
+    "one_line_insight_ko": "진정한 AI 개인화의 경쟁력은 예측 정확도가 아니라, 고객이 방향을 바꿀 때 얼마나 빠르게 적응하느냐에 달려 있다.",
+    "one_line_insight_en": "The real competitive edge in AI personalization lies not in prediction accuracy but in how rapidly the system adapts when customers change direction.",
+    "ai_processed": true
+  },
+  {
+    "title": "Why AI Overviews can surface your personal information, and how to stop it by Erase.com",
+    "link": "https://martech.org/why-ai-overviews-can-surface-your-personal-information-and-how-to-stop-it/",
+    "date_published": "2026-12-08",
+    "description": "People-search pages crowd name searches for clients and executives. Here's how they rank, how removal works, and what to tell clients.\nThe post Why AI Overviews can surface your personal information, and how to stop it appeared first on MarTech.",
+    "source_id": "martech_org",
+    "source_name": "MarTech.org",
+    "source_url": "https://martech.org/feed",
+    "categories": [
+      "ai_marketing",
+      "marketing"
+    ],
+    "relevance_score": 0.55,
+    "relevance_label": "high",
+    "title_en": "How AI Overviews Surface Personal Information in Search Results and Steps to Prevent It",
+    "summary_ko": "구글 AI 오버뷰가 사람 검색 페이지를 통해 개인 및 임원의 개인정보를 노출시킬 수 있다는 문제가 제기되었다. Erase.com은 이러한 people-search 페이지가 AI 오버뷰에 노출되는 메커니즘과 정보 삭제 방법을 설명한다. 마케터들은 클라이언트와 임원의 개인정보 보호를 위해 선제적 대응이 필요하다.",
+    "summary_en": "Google AI Overviews can surface personal information about individuals and executives through people-search pages that rank prominently in name searches. Erase.com outlines how these pages gain visibility within AI-generated search summaries and what removal options exist. Marketers are advised to proactively manage this exposure for clients and corporate leaders.",
+    "so_what_ko": "LG D2C 임원 및 브랜드 관련 인물의 개인정보가 AI 검색 결과에 노출될 수 있으므로, 디지털 평판 관리 및 정보 삭제 프로세스를 사전에 수립해야 한다.",
+    "so_what_en": "LG D2C should establish proactive digital reputation management and data removal processes to prevent personal information of executives and brand representatives from being surfaced in AI-powered search overviews.",
+    "key_points": [
+      "Google AI Overviews can prominently display personal data from people-search aggregator sites",
+      "Name searches for clients and executives are particularly vulnerable to this exposure",
+      "Removal workflows exist but require deliberate action from marketers or individuals",
+      "This is a growing concern for brand reputation and privacy management in the AI search era"
+    ],
+    "tags": [
+      "ai-overviews",
+      "privacy",
+      "search-visibility",
+      "reputation-management",
+      "martech"
+    ],
+    "confidence": 0.65,
+    "strategic_theme": "AI_MARKETING",
+    "regions": [
       "GLOBAL"
     ],
     "business_impact": "MEDIUM",
-    "sentiment": "OPPORTUNITY",
+    "sentiment": "THREAT",
     "key_entities": [
-      "Payments Dive"
+      "Google AI Overviews",
+      "Erase.com",
+      "MarTech"
     ],
-    "one_line_insight_ko": "BNPL의 홀리데이 시즌 급증은 소비자 재정 압박이 가중되는 환경에서 유연한 결제 옵션이 D2C 전환율 제고의 핵심 레버가 되고 있음을 보여준다.",
-    "one_line_insight_en": "The holiday BNPL surge signals that flexible payment options have become a critical conversion lever for D2C retailers as consumer financial pressure intensifies.",
+    "one_line_insight_ko": "AI 검색 오버뷰 시대에 임원과 브랜드 관계자의 개인정보 노출 위험이 커지면서 디지털 평판 관리가 마케팅 필수 과제로 부상했다.",
+    "one_line_insight_en": "As AI Overviews amplify personal data exposure in search, proactive digital reputation management has become a critical marketing imperative.",
     "ai_processed": true
   },
   {
-    "title": "Memflation, AI and the slow death of BYOD: 5 mobility trends for 2027",
-    "link": "https://www.retaildive.com/spons/memflation-ai-and-the-slow-death-of-byod-5-mobility-trends-for-2027/875810/",
+    "title": "Grubhub co-founder’s AI-native food ordering startup Bites raises $6 million",
+    "link": "https://techcrunch.com/2026/12/08/grubhub-co-founders-ai-native-food-ordering-startup-bites-raises-6-million/",
+    "date_published": "2026-12-08",
+    "description": "Bites is focused on disrupting the online food ordering and delivery market by connecting consumers directly with restaurants through its app and AI assistants like ChatGPT, rather than relying on third-party marketplaces like DoorDash and Uber Eats.",
+    "source_id": "techcrunch_ai",
+    "source_name": "TechCrunch AI",
+    "source_url": "https://techcrunch.com/category/artificial-intelligence/feed/",
+    "categories": [
+      "commerce",
+      "agentic_commerce",
+      "ai_marketing"
+    ],
+    "relevance_score": 0.85,
+    "relevance_label": "high",
+    "title_en": "Grubhub Co-Founder Launches AI-Native Food Ordering Startup Bites, Raises $6M",
+    "summary_ko": "Grubhub 공동창업자가 설립한 AI 네이티브 음식 주문 스타트업 Bites가 600만 달러 투자를 유치했다. Bites는 DoorDash, Uber Eats 같은 제3자 마켓플레이스 없이 소비자와 레스토랑을 직접 연결하는 D2C 모델을 추구하며, ChatGPT 같은 AI 어시스턴트를 주문 채널로 활용한다. 이 모델은 AI 에이전트를 통한 커머스의 새로운 가능성을 보여준다.",
+    "summary_en": "Bites, a food ordering startup founded by a Grubhub co-founder, has raised $6 million to build an AI-native platform that connects consumers directly with restaurants. The startup bypasses third-party marketplaces like DoorDash and Uber Eats, instead leveraging AI assistants such as ChatGPT as ordering channels. This approach represents an emerging model of agentic commerce where AI intermediaries facilitate direct consumer-to-brand transactions.",
+    "so_what_ko": "AI 어시스턴트를 직접 판매 채널로 활용하는 Bites의 D2C 모델은 LG가 ChatGPT 등 AI 에이전트를 통한 제품 판매 및 고객 직접 연결 전략을 검토하는 데 중요한 선례가 된다.",
+    "so_what_en": "Bites' AI-native D2C model signals that LG should explore integrating AI assistants like ChatGPT as direct commerce channels, reducing dependency on third-party retail platforms and enabling deeper consumer relationships.",
+    "key_points": [
+      "Bites raised $6M to build an AI-native food ordering platform bypassing traditional marketplaces",
+      "The platform connects consumers directly to restaurants via its app and AI assistants like ChatGPT",
+      "This represents a new agentic commerce model where AI acts as the transaction intermediary",
+      "Founded by a Grubhub co-founder, signaling experienced entrepreneurial conviction in AI-driven D2C"
+    ],
+    "tags": [
+      "agentic-commerce",
+      "ai-native",
+      "d2c",
+      "food-tech",
+      "chatgpt"
+    ],
+    "confidence": 0.8,
+    "strategic_theme": "AI_AGENT",
+    "regions": [
+      "AMER"
+    ],
+    "business_impact": "HIGH",
+    "sentiment": "OPPORTUNITY",
+    "key_entities": [
+      "Bites",
+      "ChatGPT",
+      "Grubhub",
+      "DoorDash",
+      "Uber Eats"
+    ],
+    "one_line_insight_ko": "AI 어시스턴트를 직접 주문 채널로 삼는 Bites의 등장은 에이전틱 커머스가 외식을 넘어 전 산업의 D2C 모델을 재편할 가능성을 시사한다.",
+    "one_line_insight_en": "Bites' AI-native D2C model demonstrates that agentic commerce—where AI assistants mediate purchases—is poised to disrupt traditional marketplace dependency across industries.",
+    "ai_processed": true
+  },
+  {
+    "title": "Track Google AI Traffic to Your Store",
+    "link": "https://www.practicalecommerce.com/track-google-ai-traffic-to-your-store",
     "date_published": "2026-12-07",
-    "description": "Memflation, AI and the end of BYOD: the 5 mobility trends reshaping device strategy in 2027.",
+    "description": "Search Console's Generative AI report now includes clicks from AI Overviews and AI Mode.\nThe post Track Google AI Traffic to Your Store appeared first on Practical Ecommerce.",
+    "source_id": "practical_ecommerce",
+    "source_name": "Practical Ecommerce",
+    "source_url": "https://www.practicalecommerce.com/feed",
+    "categories": [
+      "commerce",
+      "ai_marketing"
+    ],
+    "relevance_score": 0.82,
+    "relevance_label": "high",
+    "title_en": "Google Search Console Now Tracks AI Overview and AI Mode Traffic for E-commerce Stores",
+    "summary_ko": "구글 서치 콘솔의 생성형 AI 리포트가 AI 오버뷰 및 AI 모드에서 발생하는 클릭 트래픽을 이커머스 사이트별로 추적할 수 있도록 업데이트되었다. 이를 통해 온라인 쇼핑몰 운영자는 AI 기반 검색에서 자사 콘텐츠가 얼마나 노출·클릭되는지 정량적으로 측정할 수 있게 되었다. AI 검색 트래픽 가시성 확보는 SEO 전략 수립에 핵심 데이터로 활용될 전망이다.",
+    "summary_en": "Google Search Console has updated its Generative AI report to include clicks originating from AI Overviews and AI Mode, giving e-commerce operators new visibility into AI-driven search traffic. Store owners can now quantitatively measure how their content performs within AI-generated search experiences. This data is expected to become a critical input for SEO and content strategies tailored to the AI search era.",
+    "so_what_ko": "LG D2C 쇼핑몰은 구글 서치 콘솔의 AI 트래픽 리포트를 즉시 활용해 AI 오버뷰 내 자사 제품 노출 현황을 파악하고, 이를 기반으로 AI 검색 최적화 전략을 수립해야 한다.",
+    "so_what_en": "LG D2C teams should immediately leverage Google Search Console's new AI traffic reports to benchmark product visibility within AI Overviews and AI Mode, then optimize content accordingly to capture this emerging traffic source.",
+    "key_points": [
+      "Google Search Console's Generative AI report now tracks clicks from AI Overviews and AI Mode",
+      "E-commerce stores can for the first time quantify traffic from AI-powered search experiences",
+      "This enables data-driven SEO strategies specifically targeting AI search visibility",
+      "Actionable for any brand with an online storefront seeking to understand AI search impact"
+    ],
+    "tags": [
+      "google-search-console",
+      "ai-overviews",
+      "seo",
+      "ecommerce-analytics",
+      "ai-search"
+    ],
+    "confidence": 0.85,
+    "strategic_theme": "AI_MARKETING",
+    "regions": [
+      "GLOBAL"
+    ],
+    "business_impact": "HIGH",
+    "sentiment": "OPPORTUNITY",
+    "key_entities": [
+      "Google Search Console",
+      "Google AI Overviews",
+      "Google AI Mode"
+    ],
+    "one_line_insight_ko": "구글 서치 콘솔의 AI 트래픽 추적 기능은 AI 검색 시대의 SEO 경쟁에서 데이터 기반 선점 전략을 가능하게 하는 핵심 도구가 되었다.",
+    "one_line_insight_en": "Google Search Console's new AI traffic tracking capability gives e-commerce brands the data foundation needed to compete for visibility in the rapidly growing AI-powered search landscape.",
+    "ai_processed": true
+  },
+  {
+    "title": "Black Friday and Cyber Monday apparel spending driven by deep discounts",
+    "link": "https://www.retaildive.com/news/black-friday-cyber-monday-apparel-retailers-deep-discounting-drives-sales/876491/",
+    "date_published": "2026-12-07",
+    "description": "A slow fall season created excess inventory heading into the four-day shopping period, which led to incremental discounts despite an overall year-over-year retail sales increase.",
     "source_id": "retail_dive",
     "source_name": "Retail Dive",
     "source_url": "https://www.retaildive.com/feeds/news/",
     "categories": [
-      "tech",
+      "commerce",
+      "strategy"
+    ],
+    "relevance_score": 0.52,
+    "relevance_label": "high",
+    "title_en": "Deep Discounts Drive Black Friday and Cyber Monday Apparel Sales Amid Excess Inventory",
+    "summary_ko": "부진한 가을 시즌으로 인한 재고 과잉이 블랙프라이데이·사이버먼데이 의류 카테고리의 대폭 할인을 촉발했다. 전체 소매 매출은 전년 대비 증가했지만, 의류 부문은 깊은 할인 없이는 소비자를 끌어들이기 어려운 상황이었다. 이는 소비자의 가격 민감도 상승과 프로모션 의존도 심화를 보여주는 사례다.",
+    "summary_en": "A slow fall season led to excess apparel inventory heading into the Black Friday and Cyber Monday shopping period, compelling retailers to offer deep incremental discounts to move stock. Overall retail sales showed a year-over-year increase, but the apparel segment was notably dependent on heavy promotional activity to drive consumer spending. This trend highlights growing consumer price sensitivity and deepening reliance on discount-driven retail strategies.",
+    "so_what_ko": "LG D2C는 과도한 할인 경쟁 대신 AI 기반 개인화 프로모션과 재고 최적화 전략을 강화해 수익성을 유지하면서 성수기 매출을 극대화하는 방향을 모색해야 한다.",
+    "so_what_en": "LG D2C should invest in AI-driven inventory optimization and personalized promotions to avoid margin-eroding blanket discounting, ensuring peak season profitability rather than purely volume-driven sales.",
+    "key_points": [
+      "Excess inventory from a slow fall season forced apparel retailers into deep discounting during BFCM",
+      "Overall retail sales rose year-over-year, but apparel gains were heavily promotion-dependent",
+      "Consumer price sensitivity is intensifying, raising risks for brands without disciplined inventory management",
+      "Deep discounting strategies can erode brand equity and long-term margin health"
+    ],
+    "tags": [
+      "black-friday",
+      "retail-discounting",
+      "inventory-management",
+      "consumer-spending",
+      "promotions"
+    ],
+    "confidence": 0.75,
+    "strategic_theme": "RETAIL_TRANSFORMATION",
+    "regions": [
+      "AMER"
+    ],
+    "business_impact": "MEDIUM",
+    "sentiment": "NEUTRAL",
+    "key_entities": [
+      "Black Friday",
+      "Cyber Monday"
+    ],
+    "one_line_insight_ko": "재고 과잉에 따른 과도한 할인 경쟁은 D2C 브랜드에게 AI 기반 수요 예측과 개인화 프로모션의 필요성을 더욱 부각시킨다.",
+    "one_line_insight_en": "Excess inventory-driven discounting across BFCM underscores the urgent need for D2C brands to adopt AI-powered demand forecasting and targeted promotions to protect margins.",
+    "ai_processed": true
+  },
+  {
+    "title": "All Children’s Place stores to close despite $31M bid",
+    "link": "https://www.retaildive.com/news/childrens-place-stores-close-despite-bankruptcy-bid/876541/",
+    "date_published": "2026-12-07",
+    "description": "As part of the retailer’s bankruptcy, its largest shareholder has offered cash for its intellectual property but not its operations.",
+    "source_id": "retail_dive",
+    "source_name": "Retail Dive",
+    "source_url": "https://www.retaildive.com/feeds/news/",
+    "categories": [
+      "commerce",
       "strategy"
     ],
     "relevance_score": 0.45,
     "relevance_label": "high",
-    "title_en": "Five Mobility Trends Reshaping Device Strategy in 2027: Memflation, AI, and the End of BYOD",
-    "summary_ko": "2027년을 앞두고 메모리 인플레이션(Memflation), AI 통합, BYOD(개인 기기 사용) 모델의 쇠퇴 등 5가지 주요 모빌리티 트렌드가 기업의 디바이스 전략을 근본적으로 재편하고 있다. AI의 디바이스 통합이 가속화되면서 기업들은 AI 기능을 지원하는 고성능 단말기에 대한 수요 증가와 함께 보안 및 관리 체계의 변화를 요구받고 있다. BYOD의 점진적 종말은 기업이 디바이스 관리와 데이터 보안을 보다 직접적으로 통제하는 방향으로 전환하고 있음을 의미한다.",
-    "summary_en": "Five key mobility trends are set to reshape enterprise device strategy in 2027, including memflation (memory cost inflation), deeper AI integration into devices, and the gradual decline of bring-your-own-device (BYOD) policies. The accelerating integration of AI capabilities into mobile and enterprise devices is driving demand for higher-performance hardware and prompting changes in device management and security approaches. The slow death of BYOD signals a corporate shift toward greater direct control over device procurement, management, and data security.",
-    "so_what_ko": "LG D2C는 AI 기능 탑재 디바이스 수요 증가와 BYOD 축소 트렌드를 활용하여, 기업 고객을 대상으로 한 AI 지원 스마트 디바이스 솔루션 및 B2B D2C 채널 전략을 강화할 수 있다.",
-    "so_what_en": "LG D2C can leverage the growing enterprise demand for AI-capable devices and the decline of BYOD to strengthen B2B-focused D2C offerings for AI-integrated smart device solutions.",
+    "title_en": "Children's Place to Close All Stores After Bankruptcy Bidder Targets Only IP, Not Operations",
+    "summary_ko": "Children's Place가 파산 절차 중 최대 주주로부터 3,100만 달러 규모의 지식재산권 인수 제안을 받았으나, 운영 사업은 포함되지 않아 모든 매장 폐쇄가 불가피해졌다. 이는 오프라인 소매업의 지속적인 구조적 위기를 보여주는 사례로, 브랜드 자산만이 가치를 인정받는 현실을 반영한다. 물리적 운영 없이 IP만 보존되는 형태의 소매 청산이 늘어나는 추세다.",
+    "summary_en": "Children's Place is set to close all its physical stores after the retailer's largest shareholder submitted a $31 million bankruptcy bid covering only its intellectual property, excluding store operations. The move reflects a broader trend in which struggling brick-and-mortar retailers retain brand IP value even as physical operations become unviable. This case illustrates the accelerating structural decline of traditional retail formats and the growing primacy of digital brand assets.",
+    "so_what_ko": "오프라인 의존 소매업체의 연이은 파산은 LG D2C가 디지털 채널과 브랜드 IP 중심의 사업 구조를 강화하고, 물리적 유통에 대한 과도한 의존을 경계해야 함을 시사한다.",
+    "so_what_en": "The Children's Place bankruptcy reinforces that LG D2C must prioritize digital-first channel development and brand IP resilience, reducing overreliance on physical retail partners that face structural decline.",
     "key_points": [
-      "Memflation (memory cost inflation) is a rising pressure on enterprise device budgets in 2027",
-      "AI integration into mobile and enterprise devices is accelerating, driving hardware upgrade cycles",
-      "BYOD policies are gradually declining as enterprises seek greater control over devices and data security",
-      "These five mobility trends collectively signal a major shift in enterprise device procurement and management strategy"
+      "Children's Place will close all stores as the $31M bankruptcy bid covers only IP, not operations",
+      "The largest shareholder sees value in brand intellectual property but not in physical retail infrastructure",
+      "This reflects the ongoing structural deterioration of brick-and-mortar retail, especially in apparel",
+      "Brand IP preservation without operational continuity is an emerging pattern in retail bankruptcies"
     ],
     "tags": [
-      "mobility-trends",
-      "byod",
-      "ai-devices",
-      "enterprise-tech",
-      "memflation"
+      "retail-bankruptcy",
+      "brick-and-mortar",
+      "brand-ip",
+      "retail-decline",
+      "d2c-shift"
     ],
-    "confidence": 0.65,
-    "strategic_theme": "EMERGING_TECH",
+    "confidence": 0.85,
+    "strategic_theme": "RETAIL_TRANSFORMATION",
     "regions": [
-      "GLOBAL"
-    ],
-    "business_impact": "MEDIUM",
-    "sentiment": "OPPORTUNITY",
-    "key_entities": [
-      "Retail Dive"
-    ],
-    "one_line_insight_ko": "AI 통합과 BYOD의 종말로 대표되는 2027년 모빌리티 트렌드는 기업의 디바이스 전략을 AI 지원 고성능 단말 중심으로 전면 재편할 것이다.",
-    "one_line_insight_en": "The 2027 mobility trends of AI device integration and BYOD decline signal a fundamental enterprise shift toward AI-capable, centrally managed device ecosystems.",
-    "ai_processed": true
-  },
-  {
-    "title": "OpenAI’s chief scientist: “We must establish a stopping point”",
-    "link": "https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/",
-    "date_published": "2026-12-07",
-    "description": "Each time I speak to OpenAI’s chief scientist, Jakub Pachocki, he sounds more worried about the future than he did the time before. “The scenario I am most concerned about is that we will enter an arms race on AI,” he told me last Tuesday. “I’m worried that unchecked development could lead to systems that…",
-    "source_id": "mit_tech_review_ai",
-    "source_name": "MIT Technology Review (AI)",
-    "source_url": "https://www.technologyreview.com/topic/artificial-intelligence/feed",
-    "categories": [
-      "tech",
-      "strategy"
-    ],
-    "relevance_score": 0.4,
-    "relevance_label": "high",
-    "title_en": "OpenAI Chief Scientist Jakub Pachocki Warns of AI Arms Race and Calls for Development Stopping Points",
-    "summary_ko": "OpenAI의 수석 과학자 Jakub Pachocki는 AI 개발의 무분별한 경쟁이 통제 불가능한 시스템으로 이어질 수 있다고 경고했다. 그는 AI 개발에 명확한 중단점을 설정해야 한다고 강조하며, 현재 상황에 대한 우려가 갈수록 커지고 있다고 밝혔다. 이는 AI 기술의 급속한 발전 속에서 안전성과 윤리적 기준 마련이 시급하다는 업계의 목소리를 반영한다.",
-    "summary_en": "OpenAI's chief scientist Jakub Pachocki expressed growing concern about unchecked AI development potentially leading to an arms race among major AI players. He called for establishing clear stopping points in AI development to prevent systems from advancing beyond safe and controllable bounds. His warnings reflect increasing anxiety within leading AI organizations about the trajectory and governance of frontier AI systems.",
-    "so_what_ko": "AI 기술 도입을 가속화하는 LG D2C 조직은 AI 거버넌스 및 안전 기준을 사전에 내재화하여 규제 리스크와 평판 리스크에 대비해야 한다.",
-    "so_what_en": "LG D2C should proactively embed AI governance and safety standards into its AI adoption roadmap to mitigate regulatory and reputational risks as the industry faces increasing scrutiny.",
-    "key_points": [
-      "OpenAI 수석 과학자가 AI 개발 경쟁의 위험성에 대해 공개적으로 경고",
-      "통제되지 않은 AI 개발이 위험한 시스템 출현으로 이어질 수 있다는 우려 제기",
-      "AI 개발에 명확한 중단점(stopping point) 설정 필요성 강조"
-    ],
-    "tags": [
-      "ai-safety",
-      "ai-governance",
-      "openai",
-      "frontier-ai",
-      "ai-regulation"
-    ],
-    "confidence": 0.6,
-    "strategic_theme": "EMERGING_TECH",
-    "regions": [
-      "GLOBAL"
+      "AMER"
     ],
     "business_impact": "LOW",
     "sentiment": "NEUTRAL",
     "key_entities": [
-      "OpenAI",
-      "Jakub Pachocki"
+      "Children's Place"
     ],
-    "one_line_insight_ko": "AI 선도 기업 내부에서조차 무분별한 개발 경쟁에 대한 경고가 나오는 만큼, 기업의 AI 도입 전략에 안전 거버넌스 프레임워크를 반드시 포함해야 한다.",
-    "one_line_insight_en": "With even leading AI insiders sounding alarms over unchecked development, businesses must embed safety governance into their AI adoption strategies before regulatory pressure forces it.",
+    "one_line_insight_ko": "Children's Place의 IP만 남긴 파산은 오프라인 소매의 구조적 종말을 가속화하며 디지털 D2C 전환의 전략적 당위성을 재확인시킨다.",
+    "one_line_insight_en": "Children's Place's IP-only bankruptcy signals the accelerating end of traditional retail operations, reinforcing the strategic urgency of digital-first D2C transformation.",
     "ai_processed": true
   },
   {
-    "title": "Velocity Media Group aims to consolidate small DOOH platforms and taps John Partilla as CEO",
-    "link": "https://digiday.com/media-buying/velocity-media-group-aims-to-consolidate-small-dooh-platforms-and-taps-john-partilla-as-ceo/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss",
+    "title": "FullBeauty pushes for Destination XL merger",
+    "link": "https://www.retaildive.com/news/fullbeauty-pushes-destination-xl-merger/876518/",
     "date_published": "2026-12-07",
-    "description": "The new company plans to consolidate and scale several DOOH firms into one sellable option to make it easier for agencies and brands.",
-    "source_id": "digiday",
-    "source_name": "Digiday",
-    "source_url": "https://digiday.com/feed",
+    "description": "The two plus-sized apparel retailers have been at odds regarding the deal. DXL will hold a special meeting regarding the matter on Dec. 21.",
+    "source_id": "retail_dive",
+    "source_name": "Retail Dive",
+    "source_url": "https://www.retaildive.com/feeds/news/",
     "categories": [
-      "marketing",
+      "commerce",
       "strategy"
     ],
-    "relevance_score": 0.5,
+    "relevance_score": 0.2,
     "relevance_label": "high",
-    "title_en": "Velocity Media Group Launches to Consolidate Fragmented DOOH Platforms, Names John Partilla as CEO",
-    "summary_ko": "Velocity Media Group은 분산된 소규모 DOOH(디지털 옥외광고) 플랫폼들을 통합하여 에이전시와 브랜드에 단일화된 구매 옵션을 제공하려는 목적으로 설립됐다. 존 파르틸라(John Partilla)가 CEO로 선임되어 이 통합 전략을 이끌게 된다. 이 움직임은 파편화된 DOOH 시장에서 규모의 경제를 실현하고 광고주들의 구매 편의성을 높이려는 시도로 평가된다.",
-    "summary_en": "Velocity Media Group has been formed with the goal of consolidating multiple small DOOH (Digital Out-of-Home) platforms into a single, scalable advertising option for agencies and brands. The company has appointed John Partilla as its inaugural CEO to lead the consolidation strategy. This initiative aims to address the fragmented nature of the DOOH market by creating a more streamlined and sellable inventory solution.",
-    "so_what_ko": "DOOH 시장의 통합이 가속화될 경우 LG D2C는 옥외광고 채널을 보다 효율적으로 활용할 수 있는 기회가 생기며, 통합 플랫폼과의 파트너십을 미리 검토할 필요가 있다.",
-    "so_what_en": "As DOOH consolidation creates larger, more accessible inventory pools, LG D2C should evaluate partnerships with emerging aggregator platforms to improve omnichannel marketing efficiency.",
+    "title_en": "FullBeauty Pushes for Merger with Destination XL Amid Ongoing Dispute",
+    "summary_ko": "플러스 사이즈 의류 소매업체 FullBeauty가 Destination XL(DXL)과의 합병을 추진하고 있으나 양사는 거래를 둘러싸고 갈등을 빚고 있다. DXL은 12월 21일 이 사안을 논의하기 위한 특별 주주총회를 개최할 예정이다. 두 플러스 사이즈 의류 브랜드 간의 합병 성사 여부는 업계의 주목을 받고 있다.",
+    "summary_en": "Plus-sized apparel retailer FullBeauty is pushing for a merger with Destination XL (DXL), though the two companies remain at odds over the deal. DXL is scheduled to hold a special shareholder meeting on December 21 to address the matter. The outcome of this merger between two plus-size retail brands is being closely watched by the industry.",
+    "so_what_ko": "플러스 사이즈 의류 시장에서의 합병 움직임은 D2C 브랜드들이 타깃 고객층 확보 및 규모의 경제를 위한 전략적 파트너십을 고려할 필요성을 시사한다.",
+    "so_what_en": "Consolidation in the plus-size apparel segment highlights the pressure on niche D2C retailers to scale; LG D2C should monitor how sector consolidation reshapes competitive dynamics in targeted consumer markets.",
     "key_points": [
-      "Velocity Media Group이 소규모 DOOH 플랫폼 통합을 목표로 설립",
-      "John Partilla가 신임 CEO로 선임되어 통합 전략 추진",
-      "에이전시와 브랜드를 위한 단일 구매 창구 제공이 핵심 가치 제안"
+      "FullBeauty is actively pursuing a merger with Destination XL despite disagreements between the two parties",
+      "DXL will hold a special meeting on December 21 to deliberate on the proposed merger",
+      "Both companies operate in the plus-sized apparel niche, making consolidation a strategic consideration"
     ],
     "tags": [
-      "dooh",
-      "adtech",
-      "media-consolidation",
-      "out-of-home-advertising",
-      "ad-buying"
+      "retail-merger",
+      "plus-size-apparel",
+      "d2c-consolidation",
+      "specialty-retail"
     ],
-    "confidence": 0.65,
-    "strategic_theme": "PLATFORM_ECOSYSTEM",
+    "confidence": 0.6,
+    "strategic_theme": "COMPETITIVE_DYNAMICS",
     "regions": [
-      "AMER",
+      "AMER"
+    ],
+    "business_impact": "LOW",
+    "sentiment": "NEUTRAL",
+    "key_entities": [
+      "FullBeauty",
+      "Destination XL",
+      "DXL"
+    ],
+    "one_line_insight_ko": "플러스 사이즈 의류 시장의 합병 압력은 틈새 D2C 소매업체들이 규모 확장 없이는 생존이 어렵다는 것을 보여준다.",
+    "one_line_insight_en": "The FullBeauty-DXL merger push underscores how niche D2C retailers face mounting pressure to consolidate in order to survive.",
+    "ai_processed": true
+  },
+  {
+    "title": "At Home names Crate and Barrel, Paper Source vet as chief product officer",
+    "link": "https://www.retaildive.com/news/at-home-chief-product-officer-sandy-kortright/876556/",
+    "date_published": "2026-12-07",
+    "description": "Sandy Kortright is stepping into the role shortly after the furniture retailer named a new CEO.",
+    "source_id": "retail_dive",
+    "source_name": "Retail Dive",
+    "source_url": "https://www.retaildive.com/feeds/news/",
+    "categories": [
+      "commerce",
+      "strategy"
+    ],
+    "relevance_score": 0.15,
+    "relevance_label": "high",
+    "title_en": "At Home Appoints Crate and Barrel and Paper Source Veteran Sandy Kortright as Chief Product Officer",
+    "summary_ko": "가구 소매업체 At Home이 Crate and Barrel 및 Paper Source 출신의 Sandy Kortright를 최고제품책임자(CPO)로 임명했다. 이번 인사는 At Home이 새로운 CEO를 선임한 직후 이루어진 것으로, 경영진 쇄신의 일환으로 보인다. Kortright는 주요 홈 인테리어 및 라이프스타일 브랜드에서 쌓은 경험을 바탕으로 At Home의 제품 전략을 이끌 예정이다.",
+    "summary_en": "Home décor retailer At Home has appointed Sandy Kortright, a veteran of Crate and Barrel and Paper Source, as its new Chief Product Officer. The appointment comes shortly after the retailer named a new CEO, signaling a broader executive leadership refresh. Kortright is expected to bring her experience from major home and lifestyle brands to shape At Home's product strategy.",
+    "so_what_ko": "경쟁 홈 인테리어 소매업체들의 리더십 변화는 LG D2C 가전 사업부가 홈 카테고리 경쟁 환경 변화를 모니터링하고 차별화된 제품 전략을 강화할 필요성을 시사한다.",
+    "so_what_en": "Leadership changes at home décor competitors signal strategic pivots that LG D2C should monitor, particularly as these retailers may intensify focus on product differentiation and customer experience in the home category.",
+    "key_points": [
+      "Sandy Kortright appointed as CPO of At Home, bringing experience from Crate and Barrel and Paper Source",
+      "The hire follows At Home's recent appointment of a new CEO, indicating a broad leadership overhaul",
+      "Leadership changes at home-focused retailers may signal shifting product and category strategies"
+    ],
+    "tags": [
+      "retail-leadership",
+      "home-decor",
+      "executive-appointment",
+      "specialty-retail"
+    ],
+    "confidence": 0.6,
+    "strategic_theme": "COMPETITIVE_DYNAMICS",
+    "regions": [
+      "AMER"
+    ],
+    "business_impact": "LOW",
+    "sentiment": "NEUTRAL",
+    "key_entities": [
+      "At Home",
+      "Sandy Kortright",
+      "Crate and Barrel",
+      "Paper Source"
+    ],
+    "one_line_insight_ko": "홈 인테리어 소매업체들의 잇따른 경영진 교체는 홈 카테고리 내 경쟁 심화와 전략 재편을 예고한다.",
+    "one_line_insight_en": "At Home's executive refresh signals intensifying competition in the home category, where product strategy leadership is becoming a key differentiator.",
+    "ai_processed": true
+  },
+  {
+    "title": "Home Depot rolls out out new features to its Material List Builder AI tool",
+    "link": "https://www.digitalcommerce360.com/2026/12/07/home-depot-material-list-builder-ai-features/",
+    "date_published": "2026-12-07",
+    "description": "The Home Depot’s Material List Builder AI tool debuted in January 2026 with artificial intelligence features geared toward saving Pro customers time with project-planning and list-building processes. Now, the home improvement retailer is expanding those capabilities. The company announced new Material List Builder tasks for its Pro customers in a corporate blog post. Notably, it […]\nThe post Home Depot rolls out out new features to its Material List Builder AI tool appeared first on Digital Commerce 360.",
+    "source_id": "digital_commerce_360",
+    "source_name": "Digital Commerce 360",
+    "source_url": "https://www.digitalcommerce360.com/feed",
+    "categories": [
+      "commerce",
+      "agentic_commerce",
+      "tech"
+    ],
+    "relevance_score": 0.78,
+    "relevance_label": "high",
+    "title_en": "Home Depot Expands AI-Powered Material List Builder with New Features for Pro Customers",
+    "summary_ko": "Home Depot는 2026년 1월 출시한 AI 기반 'Material List Builder' 도구에 새로운 기능을 추가하여 Pro 고객들의 프로젝트 계획 및 자재 목록 작성 과정을 더욱 효율화하고 있다. 이번 업데이트는 기존 AI 기능을 확장한 것으로, 전문 고객의 시간 절약과 업무 효율 향상에 초점을 맞추고 있다. Home Depot는 기업 블로그를 통해 Pro 고객을 위한 새로운 Material List Builder 작업 기능을 공식 발표했다.",
+    "summary_en": "Home Depot has expanded its AI-powered Material List Builder tool, originally launched in January 2026, with new features designed to help Pro customers save time on project planning and material list creation. The update extends the tool's existing AI capabilities, focusing on improving efficiency for professional customers. The retailer announced the new Pro customer features via a corporate blog post.",
+    "so_what_ko": "Home Depot의 AI 도구 고도화는 B2B 및 전문 고객을 위한 AI 기반 D2C 셀프서비스 도구가 고객 충성도와 구매 효율을 동시에 높일 수 있음을 보여주며, LG D2C도 Pro/B2B 세그먼트에 특화된 AI 도구 개발을 고려해야 한다.",
+    "so_what_en": "Home Depot's iterative AI tool expansion for Pro customers demonstrates how targeted AI-powered self-service features can deepen B2B loyalty and drive repeat purchases — a model LG D2C could apply for professional or installer customer segments.",
+    "key_points": [
+      "Home Depot's Material List Builder AI tool launched in January 2026 and is now receiving expanded features",
+      "The tool is specifically designed for Pro (professional) customers to streamline project planning and list building",
+      "Continuous AI feature expansion signals Home Depot's commitment to AI-driven B2B commerce enablement",
+      "The announcement was made via a corporate blog, indicating a broader communication strategy around AI tools"
+    ],
+    "tags": [
+      "ai-tools",
+      "b2b-commerce",
+      "home-improvement",
+      "pro-customer",
+      "retail-ai"
+    ],
+    "confidence": 0.75,
+    "strategic_theme": "AI_COMMERCE",
+    "regions": [
+      "AMER"
+    ],
+    "business_impact": "MEDIUM",
+    "sentiment": "OPPORTUNITY",
+    "key_entities": [
+      "Home Depot",
+      "Material List Builder"
+    ],
+    "one_line_insight_ko": "Home Depot의 Pro 고객 대상 AI 자재 목록 도구 고도화는 AI 기반 B2B 셀프서비스가 전문 고객 충성도와 거래 효율성을 동시에 높이는 핵심 수단임을 입증한다.",
+    "one_line_insight_en": "Home Depot's expanding AI Material List Builder proves that purpose-built AI tools for professional customers can simultaneously boost loyalty and operational efficiency in B2B commerce.",
+    "ai_processed": true
+  },
+  {
+    "title": "How to audit your martech stack without breaking workflows",
+    "link": "https://martech.org/how-to-audit-your-martech-stack-without-breaking-workflows/",
+    "date_published": "2026-12-07",
+    "description": "Trimming redundant marketing tools requires mapping data flows and user adoption before canceling contracts to protect active campaigns.\nThe post How to audit your martech stack without breaking workflows appeared first on MarTech.",
+    "source_id": "martech_org",
+    "source_name": "MarTech.org",
+    "source_url": "https://martech.org/feed",
+    "categories": [
+      "marketing",
+      "ai_marketing",
+      "strategy"
+    ],
+    "relevance_score": 0.68,
+    "relevance_label": "high",
+    "title_en": "How to Audit Your Martech Stack Without Disrupting Active Workflows",
+    "summary_ko": "마케팅 기술(martech) 스택 감사를 성공적으로 수행하려면 계약을 해지하기 전에 데이터 흐름과 사용자 채택률을 먼저 파악해야 한다고 MarTech.org는 조언한다. 중복된 마케팅 도구를 제거하는 과정에서 현재 운영 중인 캠페인이 중단되지 않도록 세심한 주의가 필요하다. 체계적인 martech 감사는 불필요한 비용을 줄이고 마케팅 운영 효율성을 높이는 데 기여한다.",
+    "summary_en": "MarTech.org advises that a successful martech stack audit requires mapping data flows and assessing user adoption before canceling any tool contracts to protect active campaigns. Eliminating redundant marketing tools demands careful planning to avoid disrupting ongoing workflows. A structured martech audit can reduce unnecessary costs while improving overall marketing operational efficiency.",
+    "so_what_ko": "LG D2C 마케팅팀은 martech 스택 감사를 정기적으로 실시하여 중복 도구를 제거하고, AI 마케팅 도구 도입 전 기존 시스템과의 데이터 흐름 호환성을 사전에 검증해야 한다.",
+    "so_what_en": "LG D2C marketing teams should conduct periodic martech audits — especially before integrating new AI marketing tools — to eliminate redundancy, protect campaign continuity, and ensure clean data flows across the stack.",
+    "key_points": [
+      "Martech audits must begin with mapping data flows and user adoption before cutting tools",
+      "Removing redundant tools without workflow analysis risks breaking active marketing campaigns",
+      "Structured audits help reduce martech spend while improving operational efficiency",
+      "The process is especially relevant as organizations add AI marketing tools that may overlap with existing solutions"
+    ],
+    "tags": [
+      "martech-audit",
+      "marketing-operations",
+      "data-flow",
+      "tool-rationalization",
+      "ai-marketing"
+    ],
+    "confidence": 0.75,
+    "strategic_theme": "DATA_STRATEGY",
+    "regions": [
       "GLOBAL"
     ],
     "business_impact": "MEDIUM",
     "sentiment": "OPPORTUNITY",
     "key_entities": [
-      "Velocity Media Group",
-      "John Partilla"
+      "MarTech.org"
     ],
-    "one_line_insight_ko": "DOOH 시장의 통합 움직임은 브랜드에게 옥외광고 채널을 단순화하고 확장할 수 있는 새로운 기회를 제공한다.",
-    "one_line_insight_en": "DOOH market consolidation presents brands with a simplified path to scaling out-of-home advertising through unified platform access.",
+    "one_line_insight_ko": "AI 마케팅 도구 도입이 가속화되는 환경에서 martech 스택 감사는 중복 비용 절감과 캠페인 연속성 보호를 위한 필수 선행 작업이다.",
+    "one_line_insight_en": "As AI marketing tools proliferate, a disciplined martech stack audit is a prerequisite for avoiding redundancy, protecting campaign continuity, and maximizing ROI on new investments.",
     "ai_processed": true
   },
   {
-    "title": "New Home Depot CEO Richard McPhail bets big on the $700 billion pro market",
-    "link": "https://www.modernretail.co/operations/home-depot/?utm_campaign=modernretaildis&utm_medium=rss&utm_source=general-rss",
+    "title": "Unseasonably warm weather hurt Q3 sales — was it preventable?",
+    "link": "https://www.modernretail.co/operations/unseasonably-warm-weather-hurt-q3-sales-was-it-preventable/?utm_campaign=modernretaildis&utm_medium=rss&utm_source=general-rss",
     "date_published": "2026-12-07",
-    "description": "In its latest earnings report, Home Depot announced plans to open 40-50 new SRS Distribution branches for pros in the coming year.",
+    "description": "An unseasonably warm October worldwide — the warmest on record, in fact — has been a hot topic on retailers’ earnings calls over the last month. For many, delayed demand for cold-weather categories weighed on performance, with some resorting to discounting to boost product turnover.",
     "source_id": "modern_retail",
     "source_name": "Modern Retail",
     "source_url": "https://www.modernretail.co/feed/",
@@ -566,127 +682,37 @@
     ],
     "relevance_score": 0.55,
     "relevance_label": "high",
-    "title_en": "New Home Depot CEO Richard McPhail Doubles Down on the $700 Billion Pro Market with Aggressive Expansion",
-    "summary_ko": "Home Depot의 신임 CEO Richard McPhail은 700억 달러 규모의 전문 시공업자(Pro) 시장을 핵심 성장 동력으로 삼고 공격적인 확장 전략을 발표했다. 최신 실적 발표에서 Home Depot는 내년에 SRS Distribution 지점을 40~50개 신규 오픈할 계획임을 밝혔다. 이는 일반 소비자보다 고가 구매력을 보유한 프로 고객층을 겨냥한 B2B2C 전략의 강화로 해석된다.",
-    "summary_en": "Home Depot's new CEO Richard McPhail is making a major strategic bet on the professional contractor market, estimated at $700 billion in size. The company's latest earnings report revealed plans to open 40 to 50 new SRS Distribution branches aimed at professional customers in the coming year. This move signals a deliberate pivot to serve high-value pro customers who represent a significant revenue opportunity beyond traditional retail consumers.",
-    "so_what_ko": "대형 가전·홈 개선 카테고리에서 경쟁하는 LG D2C는 Home Depot의 프로 시장 집중 전략이 B2B 채널 및 파트너십 전략에 미치는 영향을 모니터링해야 한다.",
-    "so_what_en": "LG D2C, competing in the home appliance and improvement space, should monitor Home Depot's pro-market expansion as it may reshape B2B channel dynamics and partnership opportunities.",
+    "title_en": "Could Retailers Have Prevented Q3 Sales Losses from Unseasonably Warm Weather?",
+    "summary_ko": "기록적으로 따뜻했던 2026년 10월로 인해 많은 소매업체들이 Q3 실적 발표에서 한랭 카테고리 수요 지연을 주요 실적 부진 원인으로 꼽았다. 일부 소매업체들은 재고 회전율을 높이기 위해 가격 할인에 의존했으며, 이는 마진 압박으로 이어졌다. 업계에서는 이러한 날씨 관련 수요 변동이 사전에 예방 가능했는지에 대한 논의가 이루어지고 있다.",
+    "summary_en": "Unseasonably warm October weather — reportedly the warmest on record globally — became a recurring theme on retailers' Q3 earnings calls, with many citing delayed demand for cold-weather categories as a key headwind. Some retailers resorted to discounting to stimulate product turnover amid sluggish cold-weather sales. The industry is now debating whether better demand forecasting or inventory planning could have mitigated the weather-driven sales impact.",
+    "so_what_ko": "LG D2C는 계절적 수요 변동에 대응하기 위해 AI 기반 수요 예측 및 동적 프로모션 전략을 강화하여 날씨 등 외부 변수로 인한 재고 과잉과 마진 훼손을 사전에 방지해야 한다.",
+    "so_what_en": "LG D2C should invest in AI-driven demand forecasting and dynamic promotional capabilities to proactively manage weather-related demand variability, reducing reliance on reactive discounting that erodes margins.",
     "key_points": [
-      "Home Depot 신임 CEO가 700억 달러 규모의 프로 시장을 핵심 성장 전략으로 선언",
-      "내년 SRS Distribution 지점 40~50개 신규 오픈 계획 발표",
-      "일반 소비자 중심에서 전문 시공업자 대상 B2B 전략으로 무게중심 이동"
+      "October 2026 was reportedly the warmest on record globally, suppressing demand for cold-weather product categories",
+      "Multiple retailers cited weather as a material headwind on Q3 earnings calls",
+      "Some retailers turned to discounting to clear slow-moving seasonal inventory, compressing margins",
+      "The situation raises questions about whether AI-powered demand forecasting could have enabled better inventory positioning"
     ],
     "tags": [
-      "retail-strategy",
-      "b2b-commerce",
-      "home-improvement",
-      "pro-market",
-      "d2c"
+      "demand-forecasting",
+      "seasonal-retail",
+      "weather-impact",
+      "inventory-management",
+      "d2c-operations"
     ],
-    "confidence": 0.7,
+    "confidence": 0.72,
     "strategic_theme": "RETAIL_TRANSFORMATION",
     "regions": [
+      "GLOBAL",
       "AMER"
     ],
     "business_impact": "MEDIUM",
-    "sentiment": "NEUTRAL",
-    "key_entities": [
-      "Home Depot",
-      "Richard McPhail",
-      "SRS Distribution"
-    ],
-    "one_line_insight_ko": "Home Depot의 프로 시장 집중 전략은 홈 카테고리 내 B2B 채널 경쟁이 심화될 것임을 예고하며, LG D2C의 채널 전략 재점검이 필요하다.",
-    "one_line_insight_en": "Home Depot's aggressive pro-market bet signals intensifying B2B channel competition in the home category, prompting LG D2C to reassess its own channel and partnership strategy.",
-    "ai_processed": true
-  },
-  {
-    "title": "QIZ Security raises $19 million Series A, promising better encryption in a time of cyber anxiety",
-    "link": "https://techcrunch.com/2026/12/07/qiz-security-raises-19-million-series-a-promising-better-encryption-in-a-time-of-cyber-anxiety/",
-    "date_published": "2026-12-07",
-    "description": "QIZ Security is honing in on an omnipresent but often overlooked part of online security: encryption.",
-    "source_id": "techcrunch_ai",
-    "source_name": "TechCrunch AI",
-    "source_url": "https://techcrunch.com/category/artificial-intelligence/feed/",
-    "categories": [
-      "tech",
-      "commerce"
-    ],
-    "relevance_score": 0.45,
-    "relevance_label": "high",
-    "title_en": "QIZ Security Raises $19M Series A to Advance Encryption Solutions Amid Rising Cyber Anxiety",
-    "summary_ko": "QIZ Security가 사이버 보안 불안감이 고조되는 시점에 1,900만 달러 규모의 시리즈 A 투자를 유치했다. 이 스타트업은 온라인 보안의 핵심이지만 종종 간과되는 암호화(encryption) 기술에 집중하고 있다. 이번 투자는 디지털 거래와 데이터 보호에 대한 기업 및 소비자의 관심이 높아지는 추세를 반영한다.",
-    "summary_en": "QIZ Security has raised $19 million in a Series A funding round, focusing on improving encryption technology at a time of heightened cyber anxiety. The startup targets encryption, a critical but frequently overlooked component of online security infrastructure. The funding reflects growing enterprise and consumer demand for more robust data protection solutions in an increasingly digital economy.",
-    "so_what_ko": "LG D2C는 고객 데이터 및 결제 정보 보호를 위해 최신 암호화 기술 도입 여부를 점검하고, 사이버 보안 투자를 D2C 플랫폼 신뢰성 강화의 핵심 요소로 인식해야 한다.",
-    "so_what_en": "LG D2C should treat encryption and cybersecurity investment as a foundational trust-building element, ensuring customer data and payment security keep pace with evolving threats.",
-    "key_points": [
-      "QIZ Security가 1,900만 달러 시리즈 A 투자 유치 성공",
-      "온라인 보안의 핵심 요소인 암호화 기술 개선에 집중",
-      "사이버 불안감 증대 속 데이터 보호 솔루션 수요 급증 반영"
-    ],
-    "tags": [
-      "cybersecurity",
-      "encryption",
-      "startup-funding",
-      "data-protection",
-      "ai-security"
-    ],
-    "confidence": 0.65,
-    "strategic_theme": "EMERGING_TECH",
-    "regions": [
-      "GLOBAL"
-    ],
-    "business_impact": "MEDIUM",
-    "sentiment": "OPPORTUNITY",
-    "key_entities": [
-      "QIZ Security"
-    ],
-    "one_line_insight_ko": "사이버 위협이 고도화되는 환경에서 암호화 기술 강화는 D2C 플랫폼의 소비자 신뢰 확보를 위한 필수 인프라가 되고 있다.",
-    "one_line_insight_en": "As cyber threats intensify, robust encryption is becoming a non-negotiable trust infrastructure for D2C platforms handling sensitive consumer data.",
-    "ai_processed": true
-  },
-  {
-    "title": "WPP Media: Global Ad Growth to Drop 2.5 Points in 2027 Without a Major Tentpole",
-    "link": "https://www.adweek.com/agencies/wpp-media-global-ad-growth-to-drop-25-points-in-2027-without-a-major-tentpole/",
-    "date_published": "2026-12-06",
-    "description": "After recent outages led to system failures and ground stops, a 72-hour outage could cost an estimated 1.2% in lost annual ad revenue.",
-    "source_id": "adweek",
-    "source_name": "Adweek",
-    "source_url": "https://www.adweek.com/feed",
-    "categories": [
-      "marketing",
-      "strategy"
-    ],
-    "relevance_score": 0.65,
-    "relevance_label": "high",
-    "title_en": "WPP Media Forecasts Global Ad Growth to Decline 2.5 Points in 2027 Without a Major Tentpole Event",
-    "summary_ko": "WPP Media는 2027년에 올림픽·월드컵 등 대형 이벤트(텐트폴)가 없을 경우 글로벌 광고 성장률이 2.5%포인트 하락할 것으로 전망했다. 최근 시스템 장애와 서비스 중단 사례를 언급하며, 72시간의 광고 플랫폼 중단이 연간 광고 매출의 1.2%에 해당하는 손실을 초래할 수 있다고 추정했다. 이 전망은 대형 스포츠·문화 이벤트가 광고 시장의 사이클에 미치는 결정적인 영향을 재확인시켜 준다.",
-    "summary_en": "WPP Media projects that global advertising growth will drop by 2.5 percentage points in 2027 due to the absence of a major tentpole event such as the Olympics or World Cup. The forecast also highlights that recent system outages could result in an estimated 1.2% loss in annual ad revenue if a 72-hour platform disruption were to occur. These findings underscore the cyclical dependency of the global ad market on large-scale cultural and sporting events.",
-    "so_what_ko": "2027년 광고 성장 둔화가 예상되는 만큼 LG D2C는 텐트폴 이벤트 의존도를 줄이고, 퍼스트파티 데이터 기반의 항시적 마케팅 역량을 강화하는 방향으로 예산 전략을 재편해야 한다.",
-    "so_what_en": "With a predicted ad growth slowdown in 2027, LG D2C should diversify its marketing investment away from tentpole event dependency and build always-on, first-party data-driven marketing capabilities.",
-    "key_points": [
-      "WPP Media, 2027년 대형 이벤트 부재 시 글로벌 광고 성장률 2.5%p 하락 전망",
-      "72시간 플랫폼 중단이 연간 광고 매출 1.2% 손실로 이어질 수 있다고 추정",
-      "올림픽·월드컵 등 텐트폴 이벤트가 광고 시장 사이클에 미치는 결정적 영향 재확인"
-    ],
-    "tags": [
-      "ad-spend",
-      "global-advertising",
-      "media-forecast",
-      "tentpole-events",
-      "wpp"
-    ],
-    "confidence": 0.7,
-    "strategic_theme": "AI_MARKETING",
-    "regions": [
-      "GLOBAL"
-    ],
-    "business_impact": "HIGH",
     "sentiment": "THREAT",
     "key_entities": [
-      "WPP Media"
+      "Modern Retail"
     ],
-    "one_line_insight_ko": "2027년 텐트폴 이벤트 부재에 따른 광고 시장 위축은 LG D2C가 이벤트 의존형 마케팅에서 벗어나 데이터 기반의 상시 마케팅 체계로 전환할 시점임을 알린다.",
-    "one_line_insight_en": "The anticipated 2027 ad market contraction signals that LG D2C must transition from event-driven marketing dependency to resilient, data-driven always-on strategies.",
+    "one_line_insight_ko": "기록적 이상 고온이 소매 Q3 실적을 강타한 사례는 AI 기반 수요 예측이 날씨 변수를 선제적으로 반영하는 핵심 역량임을 다시 한번 입증한다.",
+    "one_line_insight_en": "Record warm weather devastating Q3 retail sales underscores the critical need for AI-powered demand forecasting that proactively accounts for climate variability to prevent margin-eroding reactive discounting.",
     "ai_processed": true
   }
 ]
