@@ -4,7 +4,6 @@
   "last_recipient_count": 59,
   "last_news_items": 12,
   "recently_sent_content_dates": [
-    "2026-11-25",
     "2026-11-26",
     "2026-11-27",
     "2026-11-28",
@@ -17,43 +16,19 @@
     "2026-12-06",
     "2026-12-07",
     "2026-12-08",
-    "2026-12-10"
+    "2026-12-10",
+    "2026-12-11"
   ],
   "last_sent_content_date": "2026-04-12",
-  "last_sent_date_ko": "2026-12-10",
-  "last_sent_date_en": "2026-12-10",
-  "last_sent_content_date_en": "2026-12-09",
-  "last_sent_at_kst_en": "2026-12-10T02:03:20.238546+09:00",
+  "last_sent_date_ko": "2026-12-11",
+  "last_sent_date_en": "2026-12-11",
+  "last_sent_content_date_en": "2026-12-10",
+  "last_sent_at_kst_en": "2026-12-11T03:34:43.050438+09:00",
   "last_recipient_count_en": 2,
-  "last_sent_content_date_ko": "2026-12-09",
-  "last_sent_at_kst_ko": "2026-12-10T02:03:16.641589+09:00",
+  "last_sent_content_date_ko": "2026-12-10",
+  "last_sent_at_kst_ko": "2026-12-11T03:34:39.069793+09:00",
   "last_recipient_count_ko": 66,
   "recently_sent_articles_ko": [
-    {
-      "fingerprint": "e41b40dd7ed3bc20",
-      "urls": [
-        "https://digiday.com/media-buying/brands-boost-black-friday-ctv-retail-and-search-spending/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss",
-        "https://www.adweek.com/media/chatgpts-agent-writes-its-own-queries-to-serve-ads-advertisers-dont-get-to-see-them/",
-        "https://digiday.com/marketing/d-research-brands-holiday-marketing-tactics-shift-in-2026/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss",
-        "https://digiday.com/marketing/gap-inc-is-betting-on-fashiontainment-to-fuel-growth/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss",
-        "https://martech.org/what-you-need-to-know-about-chatgpt-ads-vs-google-ads/",
-        "https://martech.org/whats-missing-from-your-2027-marketing-ai-budget/",
-        "https://digiday.com/marketing/amazon-is-buying-chatgpt-ads-while-blocking-openai-crawlers/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss",
-        "https://www.retaildive.com/news/black-friday-cyber-monday-shopping-projected-to-slip/875473/",
-        "https://www.retaildive.com/news/dollar-tree-q3-holiday-shoppers-buy-closer-to-need/875619/",
-        "https://www.modernretail.co/operations/how-dibs-beauty-uses-heat-maps-to-optimize-its-ulta-beauty-presence/?utm_campaign=modernretaildis&utm_medium=rss&utm_source=general-rss",
-        "https://digiday.com/marketing/in-graphic-detail-how-shoppers-are-adopting-ai-for-product-research-ahead-of-black-friday/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss",
-        "https://www.practicalecommerce.com/new-ecommerce-tools-november-24-2026"
-      ],
-      "content_dates": [
-        "2026-11-23",
-        "2026-11-24",
-        "2026-11-25"
-      ],
-      "sent_on_kst_date": "2026-11-25",
-      "selected_date": "2026-11-25",
-      "sent_at_kst": "2026-11-25T22:12:41.292950+09:00"
-    },
     {
       "fingerprint": "83175451ccefd65f",
       "urls": [
@@ -357,33 +332,33 @@
       "sent_on_kst_date": "2026-12-10",
       "selected_date": "2026-12-10",
       "sent_at_kst": "2026-12-10T02:03:16.641589+09:00"
+    },
+    {
+      "fingerprint": "bb078f1400b586a6",
+      "urls": [
+        "https://digiday.com/sponsored/how-agentic-ai-is-changing-the-future-of-ad-agencies/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss",
+        "https://digiday.com/marketing/confessions-ai-drove-my-seo-agency-out-of-business-now-im-a-pharmacist/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss",
+        "https://www.practicalecommerce.com/email-marketing-faces-an-ai-gatekeeper",
+        "https://www.adweek.com/media/metas-nicola-mendelsohn-on-ads-pricing-muse-growth-and-agentic-commerce/",
+        "https://www.modernretail.co/technology/the-rise-of-ai-scam-marketing/?utm_campaign=modernretaildis&utm_medium=rss&utm_source=general-rss",
+        "https://digiday.com/sponsored/ai-creative-testing-evolution/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss",
+        "https://www.retaildive.com/news/ai-influenced-spending-cyber-week-holiday-retail/876674/",
+        "https://www.marketingdive.com/news/creators-drive-1b-in-sales-on-tiktok-shop-during-black-friday-campaign/876953/",
+        "https://www.retaildive.com/news/lowes-walmart-marketplace-appliances-strategy/876972/",
+        "https://www.digitalcommerce360.com/2026/12/09/petco-turns-to-ecommerce-for-growth-as-q3-sales-slow/",
+        "https://www.marketingdive.com/news/amazon-ups-bet-on-creators-with-multiyear-kai-cenat-content-ads-deal/876798/",
+        "https://www.adweek.com/commerce/best-buy-ads-chief-lisa-valentino-is-leaving-2-years-into-joining/"
+      ],
+      "content_dates": [
+        "2026-12-09",
+        "2026-12-10"
+      ],
+      "sent_on_kst_date": "2026-12-11",
+      "selected_date": "2026-12-11",
+      "sent_at_kst": "2026-12-11T03:34:39.069793+09:00"
     }
   ],
   "recently_sent_articles_en": [
-    {
-      "fingerprint": "87621e8043cacae6",
-      "urls": [
-        "https://digiday.com/media-buying/brands-boost-black-friday-ctv-retail-and-search-spending/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss",
-        "https://digiday.com/marketing/d-research-brands-holiday-marketing-tactics-shift-in-2026/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss",
-        "https://martech.org/what-you-need-to-know-about-chatgpt-ads-vs-google-ads/",
-        "https://www.adweek.com/media/chatgpts-agent-writes-its-own-queries-to-serve-ads-advertisers-dont-get-to-see-them/",
-        "https://digiday.com/marketing/gap-inc-is-betting-on-fashiontainment-to-fuel-growth/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss",
-        "https://martech.org/whats-missing-from-your-2027-marketing-ai-budget/",
-        "https://digiday.com/marketing/amazon-is-buying-chatgpt-ads-while-blocking-openai-crawlers/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss",
-        "https://www.retaildive.com/news/black-friday-cyber-monday-shopping-projected-to-slip/875473/",
-        "https://www.modernretail.co/operations/how-dibs-beauty-uses-heat-maps-to-optimize-its-ulta-beauty-presence/?utm_campaign=modernretaildis&utm_medium=rss&utm_source=general-rss",
-        "https://www.retaildive.com/news/dollar-tree-q3-holiday-shoppers-buy-closer-to-need/875619/",
-        "https://www.digitalcommerce360.com/2026/11/24/why-your-holiday-support-spike-is-a-repetition-problem-not-a-staffing-problem/",
-        "https://www.practicalecommerce.com/test-your-ecommerce-site-for-ai-access"
-      ],
-      "content_dates": [
-        "2026-11-23",
-        "2026-11-24"
-      ],
-      "sent_on_kst_date": "2026-11-25",
-      "selected_date": "2026-11-25",
-      "sent_at_kst": "2026-11-25T22:12:43.810096+09:00"
-    },
     {
       "fingerprint": "5950b4f78359710f",
       "urls": [
@@ -687,6 +662,30 @@
       "sent_on_kst_date": "2026-12-10",
       "selected_date": "2026-12-10",
       "sent_at_kst": "2026-12-10T02:03:20.238546+09:00"
+    },
+    {
+      "fingerprint": "dbb442585cb187e7",
+      "urls": [
+        "https://digiday.com/sponsored/ai-creative-testing-evolution/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss",
+        "https://digiday.com/marketing/confessions-ai-drove-my-seo-agency-out-of-business-now-im-a-pharmacist/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss",
+        "https://www.modernretail.co/technology/the-rise-of-ai-scam-marketing/?utm_campaign=modernretaildis&utm_medium=rss&utm_source=general-rss",
+        "https://digiday.com/sponsored/how-agentic-ai-is-changing-the-future-of-ad-agencies/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss",
+        "https://www.practicalecommerce.com/email-marketing-faces-an-ai-gatekeeper",
+        "https://www.adweek.com/media/metas-nicola-mendelsohn-on-ads-pricing-muse-growth-and-agentic-commerce/",
+        "https://www.retaildive.com/news/ai-influenced-spending-cyber-week-holiday-retail/876674/",
+        "https://www.retaildive.com/news/lowes-walmart-marketplace-appliances-strategy/876972/",
+        "https://www.digitalcommerce360.com/2026/12/09/petco-turns-to-ecommerce-for-growth-as-q3-sales-slow/",
+        "https://www.marketingdive.com/news/creators-drive-1b-in-sales-on-tiktok-shop-during-black-friday-campaign/876953/",
+        "https://martech.org/how-ai-is-changing-brand-strategy/",
+        "https://blog.hubspot.com/marketing/lead-capture-challenges-ai-search"
+      ],
+      "content_dates": [
+        "2026-12-09",
+        "2026-12-10"
+      ],
+      "sent_on_kst_date": "2026-12-11",
+      "selected_date": "2026-12-11",
+      "sent_at_kst": "2026-12-11T03:34:43.050438+09:00"
     }
   ]
 }
