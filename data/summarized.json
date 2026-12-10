@@ -1,372 +1,692 @@
 [
   {
-    "title": "AI influenced nearly $1 in $4 spent during Cyber Week",
-    "link": "https://www.retaildive.com/news/ai-influenced-spending-cyber-week-holiday-retail/876674/",
-    "date_published": "2026-12-09",
-    "description": "More consumers than ever turned to AI for shopping assistance between Thanksgiving and Cyber Monday, and those that did spent more, according to Salesforce data.",
-    "source_id": "retail_dive",
-    "source_name": "Retail Dive",
-    "source_url": "https://www.retaildive.com/feeds/news/",
+    "title": "Email Marketing Faces an AI Gatekeeper",
+    "link": "https://www.practicalecommerce.com/email-marketing-faces-an-ai-gatekeeper",
+    "date_published": "2026-12-10",
+    "description": "An agent such as Gmail's AI Inbox can read, interpret, and act on a message for shoppers without ever showing it to them.\nThe post Email Marketing Faces an AI Gatekeeper appeared first on Practical Ecommerce.",
+    "source_id": "practical_ecommerce",
+    "source_name": "Practical Ecommerce",
+    "source_url": "https://www.practicalecommerce.com/feed",
     "categories": [
-      "commerce",
+      "ai_marketing",
       "agentic_commerce"
     ],
-    "relevance_score": 0.95,
+    "relevance_score": 0.92,
     "relevance_label": "high",
-    "title_en": "AI Influenced Nearly $1 in $4 Spent During Cyber Week, Salesforce Data Shows",
-    "summary_ko": "세일즈포스 데이터에 따르면, 추수감사절부터 사이버 먼데이까지 사이버 위크 기간 동안 그 어느 때보다 많은 소비자들이 쇼핑 보조 도구로 AI를 활용했다. AI를 활용한 소비자들은 그렇지 않은 소비자보다 더 많은 금액을 지출한 것으로 나타났다. AI가 사이버 위크 전체 지출의 약 4분의 1에 영향을 미쳤다는 점에서 AI의 커머스 영향력이 급격히 확대되고 있음을 보여준다.",
-    "summary_en": "Salesforce data reveals that more consumers than ever used AI for shopping assistance during Cyber Week, spanning Thanksgiving through Cyber Monday. Shoppers who engaged with AI tools spent more compared to those who did not. The data indicates AI influenced close to one in every four dollars spent during the holiday period, signaling a major shift in consumer purchasing behavior.",
-    "so_what_ko": "LG D2C 조직은 사이버 위크와 같은 주요 쇼핑 시즌에 AI 기반 쇼핑 어시스턴트 및 추천 기능을 적극 도입하여 소비자 구매 전환율과 객단가를 높이는 전략을 우선적으로 검토해야 한다.",
-    "so_what_en": "LG D2C should prioritize integrating AI-powered shopping assistants and recommendation tools during peak retail seasons to capture higher conversion rates and increase average order values.",
+    "title_en": "Email Marketing Faces an AI Gatekeeper as Agents Intercept Messages Before Shoppers See Them",
+    "summary_ko": "Gmail의 AI 인박스와 같은 AI 에이전트가 소비자 대신 이메일을 읽고 해석하며 행동을 취함으로써 이메일 마케팅의 전통적인 도달 방식이 위협받고 있다. 마케터가 발송한 메시지가 실제 소비자에게 노출되지 않고 AI가 대신 처리하는 시대가 도래하고 있다. 이는 이메일 채널의 근본적인 패러다임 전환을 의미하며, D2C 브랜드의 직접 소통 전략에 중대한 영향을 미칠 수 있다.",
+    "summary_en": "AI agents like Gmail's AI Inbox are increasingly able to read, interpret, and act on marketing emails on behalf of consumers without the message ever being seen by the shopper. This development fundamentally challenges the traditional premise of email marketing, where human eyes were the assumed endpoint. D2C brands relying on email as a direct communication channel must now consider that an AI intermediary may be the actual 'reader' and decision-maker.",
+    "so_what_ko": "LG D2C는 이메일 캠페인 전략을 AI 에이전트가 처리 가능한 구조화된 콘텐츠 중심으로 재설계해야 하며, AI 게이트키퍼를 우회하거나 협력하는 새로운 커뮤니케이션 접근법을 선제적으로 개발해야 한다.",
+    "so_what_en": "LG D2C must rethink email campaign design to be structured and machine-readable for AI agents, and proactively develop communication strategies that work with—or around—AI gatekeepers to ensure offers actually reach consumers.",
     "key_points": [
-      "AI가 사이버 위크 지출의 약 25%에 영향을 미침 (Salesforce 데이터 기준)",
-      "AI 활용 소비자는 비활용 소비자 대비 더 높은 지출 경향을 보임",
-      "AI 쇼핑 보조 도구 활용 소비자 수가 역대 최고치를 기록"
+      "AI agents (e.g., Gmail AI Inbox) can intercept, interpret, and act on emails without human involvement",
+      "Traditional email open rates and click-through metrics may become unreliable or obsolete",
+      "D2C brands face a new intermediary layer between their messages and actual consumers",
+      "Email marketing strategy must evolve to account for AI-mediated inbox management"
     ],
     "tags": [
-      "ai-commerce",
-      "cyber-week",
-      "holiday-retail",
-      "salesforce",
-      "consumer-spending"
+      "email-marketing",
+      "ai-agent",
+      "inbox-ai",
+      "d2c-marketing",
+      "agentic-commerce"
     ],
-    "confidence": 0.8,
-    "strategic_theme": "AI_COMMERCE",
-    "regions": [
-      "AMER",
-      "GLOBAL"
-    ],
-    "business_impact": "HIGH",
-    "sentiment": "OPPORTUNITY",
-    "key_entities": [
-      "Salesforce",
-      "Cyber Week",
-      "Thanksgiving",
-      "Cyber Monday"
-    ],
-    "one_line_insight_ko": "AI 쇼핑 보조 도구는 이제 주요 쇼핑 시즌 지출의 25%에 영향을 미치는 핵심 커머스 채널로 부상했다.",
-    "one_line_insight_en": "AI shopping assistants have emerged as a critical commerce channel, influencing nearly 25% of all spending during peak retail seasons.",
-    "ai_processed": true
-  },
-  {
-    "title": "What Marketers Should Know About HubSpot’s Refounding and Its Broader Implications",
-    "link": "https://www.marketingaiinstitute.com/blog/hubspot-refounding",
-    "date_published": "2026-12-09",
-    "description": "A major shift is underway in the marketing technology stack.\n \r\nHubSpot co-founder Brian Halligan has returned to the company as CEO, replacing Yamini Rangan, who had led the company since 2021. Halligan says he and co-founder Dharmesh Shah are “refounding” HubSpot for the AI era.",
-    "source_id": "marketing_ai_institute",
-    "source_name": "Marketing AI Institute",
-    "source_url": "https://www.marketingaiinstitute.com/blog/rss.xml",
-    "categories": [
-      "marketing",
-      "ai_marketing",
-      "strategy"
-    ],
-    "relevance_score": 0.75,
-    "relevance_label": "high",
-    "title_en": "HubSpot's 'Refounding' for the AI Era: What Marketers Need to Know",
-    "summary_ko": "HubSpot 공동 창업자 브라이언 할리건이 CEO로 복귀하며 야미니 랑간의 뒤를 이어 회사를 'AI 시대를 위한 재창업' 모드로 전환하겠다고 선언했다. 공동 창업자 다르메시 샤와 함께 할리건은 마케팅 기술 스택의 근본적인 변화에 대응하기 위한 전략적 방향을 제시하고 있다. 이번 움직임은 마케팅 테크놀로지 업계 전반에 AI 중심의 플랫폼 재편이 가속화되고 있음을 시사한다.",
-    "summary_en": "HubSpot co-founder Brian Halligan has returned as CEO, replacing Yamini Rangan who led the company since 2021, declaring a 'refounding' of HubSpot for the AI era. Halligan and co-founder Dharmesh Shah are signaling a fundamental strategic shift in how the company approaches the marketing technology stack. This move reflects a broader industry trend of AI-driven transformation across marketing platforms.",
-    "so_what_ko": "LG D2C의 마케팅 테크 스택 전략을 재검토할 시점으로, HubSpot의 AI 중심 재편 방향이 CRM 및 마케팅 자동화 플랫폼 선택에 직접적인 영향을 미칠 수 있다.",
-    "so_what_en": "LG D2C should reassess its marketing technology stack strategy as HubSpot's AI-era refounding may reshape the CRM and marketing automation platform landscape.",
-    "key_points": [
-      "브라이언 할리건이 HubSpot CEO로 복귀, '재창업(refounding)' 선언",
-      "AI 시대에 맞춰 마케팅 기술 스택의 근본적 재편 예고",
-      "마케팅 AI 인스티튜트는 이를 마케팅 테크 업계의 주요 전환점으로 평가"
-    ],
-    "tags": [
-      "hubspot",
-      "martech",
-      "ai-marketing",
-      "platform-strategy",
-      "ceo-leadership"
-    ],
-    "confidence": 0.75,
-    "strategic_theme": "PLATFORM_ECOSYSTEM",
-    "regions": [
-      "GLOBAL"
-    ],
-    "business_impact": "MEDIUM",
-    "sentiment": "OPPORTUNITY",
-    "key_entities": [
-      "HubSpot",
-      "Brian Halligan",
-      "Dharmesh Shah",
-      "Yamini Rangan",
-      "Marketing AI Institute"
-    ],
-    "one_line_insight_ko": "HubSpot의 AI 시대 재창업 선언은 마케팅 테크 플랫폼 전반의 AI 중심 재편이 본격화됨을 의미한다.",
-    "one_line_insight_en": "HubSpot's AI-era refounding signals that the marketing technology platform landscape is undergoing a fundamental AI-driven restructuring.",
-    "ai_processed": true
-  },
-  {
-    "title": "Lead generation challenges in the age of AI search",
-    "link": "https://blog.hubspot.com/marketing/lead-capture-challenges-ai-search",
-    "date_published": "2026-12-09",
-    "description": "Generating leads is the second-biggest challenge marketers face, according to HubSpot’s 2026 State of Marketing. Lead generation challenges like falling traffic and fewer leads aren’t always symptoms of a bad marketing strategy. More likely, they’re symptoms of changing buying habits — and a marketing strategy that doesn’t reflect those changed habits yet.",
-    "source_id": "hubspot_marketing",
-    "source_name": "HubSpot Marketing Blog",
-    "source_url": "https://blog.hubspot.com/marketing/rss.xml",
-    "categories": [
-      "marketing",
-      "ai_marketing",
-      "strategy"
-    ],
-    "relevance_score": 0.85,
-    "relevance_label": "high",
-    "title_en": "AI Search Is Disrupting Lead Generation: How Marketers Must Adapt",
-    "summary_ko": "HubSpot의 2026 마케팅 현황 보고서에 따르면 리드 생성은 마케터들이 직면한 두 번째로 큰 과제로 나타났다. 트래픽 감소와 리드 감소는 마케팅 전략 자체의 문제가 아니라, AI 검색 등으로 인해 변화된 소비자 구매 행동을 반영하지 못한 결과로 분석된다. 마케터들은 변화된 구매 습관에 맞춰 리드 캡처 전략을 재설계해야 한다는 메시지를 담고 있다.",
-    "summary_en": "According to HubSpot's 2026 State of Marketing report, lead generation ranks as the second-biggest challenge marketers face today. Declining traffic and fewer leads are attributed not to poor marketing strategies, but to shifts in consumer buying habits driven by AI search and changing research behaviors. Marketers are urged to realign their lead capture strategies to reflect these evolving buyer journeys.",
-    "so_what_ko": "LG D2C는 AI 검색 환경에서 소비자 접점이 변화하고 있음을 인식하고, 기존 SEO/리드 캡처 전략을 AI 쇼핑 여정에 맞게 재설계하는 것이 시급하다.",
-    "so_what_en": "LG D2C must recognize that AI search is fundamentally changing consumer touchpoints and urgently redesign SEO and lead capture strategies to align with AI-driven buyer journeys.",
-    "key_points": [
-      "리드 생성은 2026년 마케터들의 두 번째 주요 과제 (HubSpot 보고서)",
-      "트래픽·리드 감소의 근본 원인은 AI 검색으로 인한 구매 행동 변화",
-      "기존 마케팅 전략의 개편보다 구매 습관 변화 반영이 핵심 해결책"
-    ],
-    "tags": [
-      "lead-generation",
-      "ai-search",
-      "buyer-journey",
-      "hubspot",
-      "marketing-strategy"
-    ],
-    "confidence": 0.8,
-    "strategic_theme": "AI_MARKETING",
+    "confidence": 0.7,
+    "strategic_theme": "AI_AGENT",
     "regions": [
       "GLOBAL"
     ],
     "business_impact": "HIGH",
     "sentiment": "THREAT",
     "key_entities": [
-      "HubSpot",
-      "HubSpot 2026 State of Marketing"
+      "Gmail",
+      "Practical Ecommerce"
     ],
-    "one_line_insight_ko": "AI 검색의 확산으로 기존 리드 생성 채널이 약화되고 있어, D2C 브랜드는 AI 기반 소비자 여정에 맞는 새로운 리드 캡처 전략이 필요하다.",
-    "one_line_insight_en": "AI search is eroding traditional lead generation channels, compelling D2C brands to rebuild their lead capture strategies around AI-driven consumer journeys.",
+    "one_line_insight_ko": "AI 에이전트가 이메일 인박스를 대리 관리하는 시대가 열리면서, D2C 이메일 마케팅의 '사람에게 도달하기' 전제 자체가 무너지고 있다.",
+    "one_line_insight_en": "As AI agents take over inbox management, the foundational assumption of email marketing—that a human will read the message—is being fundamentally disrupted.",
     "ai_processed": true
   },
   {
-    "title": "ChatGPT Ads explained: Targeting, budgeting, and creative",
-    "link": "https://blog.hubspot.com/marketing/manage-chatgpt-ads",
-    "date_published": "2026-12-09",
-    "description": "ChatGPT ads are sponsored placements that appear separately from ChatGPT’s responses, allowing advertisers to reach people as they research problems, compare options, and consider purchases. Unlike traditional search advertising, ChatGPT advertising can use the context of an ongoing conversation to identify relevant products and services.",
-    "source_id": "hubspot_marketing",
-    "source_name": "HubSpot Marketing Blog",
-    "source_url": "https://blog.hubspot.com/marketing/rss.xml",
+    "title": "Creators drive $1B in sales on TikTok Shop during Black Friday campaign",
+    "link": "https://www.marketingdive.com/news/creators-drive-1b-in-sales-on-tiktok-shop-during-black-friday-campaign/876953/",
+    "date_published": "2026-12-10",
+    "description": "Multiple new brands and retailers have flocked to the app this year, including Sephora, Birkenstock and Stanley 1913.",
+    "source_id": "marketing_dive",
+    "source_name": "Marketing Dive",
+    "source_url": "https://www.marketingdive.com/feeds/news/",
     "categories": [
-      "marketing",
-      "ai_marketing",
-      "commerce"
+      "commerce",
+      "ai_marketing"
     ],
-    "relevance_score": 0.92,
+    "relevance_score": 0.78,
     "relevance_label": "high",
-    "title_en": "ChatGPT Ads Explained: Targeting, Budgeting, and Creative Strategies for Advertisers",
-    "summary_ko": "ChatGPT 광고는 AI의 응답과 별도로 노출되는 스폰서드 플레이스먼트로, 소비자가 문제를 조사하고 옵션을 비교하며 구매를 고려하는 과정에서 접점을 형성한다. 기존 검색 광고와 달리, ChatGPT 광고는 진행 중인 대화의 맥락을 활용해 관련 제품 및 서비스를 식별하는 방식으로 작동한다. 이 새로운 광고 형식은 타겟팅, 예산 집행, 크리에이티브 전략 등 전통적 광고와는 다른 접근법을 요구한다.",
-    "summary_en": "ChatGPT ads are sponsored placements that appear separately from AI responses, reaching consumers as they research problems, compare options, and consider purchases. Unlike traditional search advertising, ChatGPT advertising leverages the context of ongoing conversations to identify and surface relevant products and services. This emerging ad format requires distinct approaches to targeting, budgeting, and creative strategy compared to conventional digital advertising.",
-    "so_what_ko": "LG D2C는 ChatGPT 광고 플랫폼을 조기에 탐색하고, 대화형 AI 맥락에 최적화된 광고 크리에이티브 및 타겟팅 전략을 개발하여 경쟁사 대비 선점 우위를 확보해야 한다.",
-    "so_what_en": "LG D2C should explore ChatGPT advertising early and develop ad creative and targeting strategies optimized for conversational AI contexts to gain a first-mover advantage over competitors.",
+    "title_en": "TikTok Shop Creators Drive $1 Billion in Black Friday Sales, Attracting Major New Brand Partners",
+    "summary_ko": "TikTok Shop에서 블랙프라이데이 캠페인 기간 동안 크리에이터들이 주도한 판매액이 10억 달러를 돌파했다. Sephora, Birkenstock, Stanley 1913 등 다수의 신규 브랜드와 소매업체가 올해 TikTok Shop에 합류하며 플랫폼의 커머스 영향력이 급격히 확대되고 있다. 크리에이터 경제와 소셜 커머스의 결합이 주요 쇼핑 시즌의 핵심 판매 채널로 자리잡고 있음을 보여준다.",
+    "summary_en": "TikTok Shop creators generated over $1 billion in sales during the Black Friday campaign, underscoring the platform's growing dominance in social commerce. Major brands including Sephora, Birkenstock, and Stanley 1913 newly joined the platform this year, signaling broader retailer confidence in TikTok's commerce capabilities. The milestone highlights the increasing power of creator-driven commerce as a primary channel during peak shopping seasons.",
+    "so_what_ko": "LG D2C는 TikTok Shop의 크리에이터 커머스 모델을 적극 검토하고, 가전·전자 카테고리에서 크리에이터와의 협업을 통해 소셜 커머스 채널을 확대하는 전략을 수립해야 한다.",
+    "so_what_en": "LG D2C should evaluate entering or deepening TikTok Shop partnerships with creators, leveraging the platform's proven Black Friday performance to drive direct sales of electronics and home appliances through social commerce.",
     "key_points": [
-      "ChatGPT 광고는 AI 응답과 분리된 스폰서드 플레이스먼트 형태로 제공",
-      "대화 맥락 기반 타겟팅으로 구매 의도 높은 소비자에게 도달 가능",
-      "기존 검색 광고와 차별화된 타겟팅·예산·크리에이티브 전략 필요"
+      "TikTok Shop hit $1B in creator-driven sales during the Black Friday campaign",
+      "New major brands (Sephora, Birkenstock, Stanley 1913) joined TikTok Shop in 2026",
+      "Creator-led commerce is becoming a dominant force in peak shopping periods",
+      "Social commerce and influencer economics are merging into a powerful D2C sales channel"
     ],
     "tags": [
-      "chatgpt-ads",
-      "ai-advertising",
-      "conversational-ai",
-      "digital-advertising",
-      "openai"
+      "tiktok-shop",
+      "social-commerce",
+      "creator-economy",
+      "black-friday",
+      "influencer-marketing"
     ],
     "confidence": 0.82,
-    "strategic_theme": "AI_MARKETING",
+    "strategic_theme": "RETAIL_TRANSFORMATION",
+    "regions": [
+      "GLOBAL",
+      "AMER"
+    ],
+    "business_impact": "HIGH",
+    "sentiment": "OPPORTUNITY",
+    "key_entities": [
+      "TikTok Shop",
+      "Sephora",
+      "Birkenstock",
+      "Stanley 1913"
+    ],
+    "one_line_insight_ko": "TikTok Shop이 블랙프라이데이 단일 캠페인에서 10억 달러 판매를 달성하며, 크리에이터 기반 소셜 커머스가 주류 쇼핑 채널로 완전히 편입됐다.",
+    "one_line_insight_en": "TikTok Shop's $1B Black Friday milestone confirms that creator-driven social commerce has fully graduated from experimental to mainstream retail channel.",
+    "ai_processed": true
+  },
+  {
+    "title": "Meta’s Nicola Mendelsohn on Ad Pricing, Muse Growth, and Agentic Commerce",
+    "link": "https://www.adweek.com/media/metas-nicola-mendelsohn-on-ads-pricing-muse-growth-and-agentic-commerce/",
+    "date_published": "2026-12-10",
+    "description": "Meta's global business head explained why ads aren't coming to Muse just yet, and WPP Media is projecting a $1.3 trillion year for global advertising.",
+    "source_id": "adweek",
+    "source_name": "Adweek",
+    "source_url": "https://www.adweek.com/feed",
+    "categories": [
+      "ai_marketing",
+      "agentic_commerce",
+      "strategy"
+    ],
+    "relevance_score": 0.88,
+    "relevance_label": "high",
+    "title_en": "Meta's Global Business Head Addresses Ad Pricing, Muse Growth, and the Future of Agentic Commerce",
+    "summary_ko": "Meta의 글로벌 비즈니스 총괄 Nicola Mendelsohn은 AI 기반 소셜 플랫폼 Muse에 광고가 아직 도입되지 않은 이유와 향후 광고 가격 전략을 설명했다. WPP 미디어는 2026년 글로벌 광고 시장 규모를 1조 3,000억 달러로 전망하며 역대 최대치를 예측했다. Mendelsohn은 에이전틱 커머스가 Meta의 중요한 미래 전략 방향임을 시사했다.",
+    "summary_en": "Meta's global business head Nicola Mendelsohn discussed the company's decision to hold off on ads for Muse while outlining the platform's growth trajectory and ad pricing rationale. WPP Media projects 2026 global advertising spend to reach a record $1.3 trillion, reflecting strong market momentum. Mendelsohn also addressed agentic commerce as an emerging strategic priority for Meta's business ecosystem.",
+    "so_what_ko": "Meta가 에이전틱 커머스를 핵심 전략으로 추진하고 있는 만큼, LG D2C는 Meta 플랫폼 내 에이전틱 커머스 기능의 초기 도입을 검토하고 광고 예산 배분 전략을 선제적으로 재편해야 한다.",
+    "so_what_en": "With Meta signaling agentic commerce as a strategic priority and global ad spend hitting record highs, LG D2C should prepare to engage with Meta's agentic commerce features early and reassess platform budget allocations accordingly.",
+    "key_points": [
+      "Meta is not yet monetizing Muse with ads, suggesting a growth-first approach for the new platform",
+      "WPP Media forecasts global ad spend will reach $1.3 trillion in 2026",
+      "Meta's leadership has identified agentic commerce as a key future business direction",
+      "Ad pricing strategy on Meta platforms remains a point of discussion amid evolving AI tools"
+    ],
+    "tags": [
+      "meta",
+      "agentic-commerce",
+      "ad-pricing",
+      "social-media",
+      "muse"
+    ],
+    "confidence": 0.75,
+    "strategic_theme": "AI_COMMERCE",
     "regions": [
       "GLOBAL"
     ],
     "business_impact": "HIGH",
     "sentiment": "OPPORTUNITY",
     "key_entities": [
-      "ChatGPT",
-      "OpenAI",
-      "HubSpot"
+      "Meta",
+      "Nicola Mendelsohn",
+      "Muse",
+      "WPP Media"
     ],
-    "one_line_insight_ko": "ChatGPT 광고는 대화 맥락 기반 타겟팅으로 구매 여정 중 소비자에게 도달하는 새로운 광고 채널로, D2C 브랜드의 조기 진입이 중요하다.",
-    "one_line_insight_en": "ChatGPT ads represent a new conversation-context-driven advertising channel that reaches consumers mid-purchase-journey, making early adoption critical for D2C brands.",
+    "one_line_insight_ko": "Meta가 에이전틱 커머스를 차세대 비즈니스 축으로 공식화하면서, 광고주와 D2C 브랜드는 AI 기반 구매 대리인 시대에 맞춘 Meta 전략을 재설계해야 할 시점이다.",
+    "one_line_insight_en": "Meta's public embrace of agentic commerce signals that brands must begin redesigning their Meta strategies for an era where AI agents, not humans, may be the primary audience for ads.",
     "ai_processed": true
   },
   {
-    "title": "How to repurpose existing content for AEO",
-    "link": "https://blog.hubspot.com/marketing/repurpose-existing-content-for-aeo",
-    "date_published": "2026-12-09",
-    "description": "Here’s how to repurpose existing content for AEO: map the prompts your buyers ask AI tools, run a content gap analysis against those prompts, build citations into your best pages, and set a refresh cadence.",
-    "source_id": "hubspot_marketing",
-    "source_name": "HubSpot Marketing Blog",
-    "source_url": "https://blog.hubspot.com/marketing/rss.xml",
+    "title": "The rise of AI scam marketing",
+    "link": "https://www.modernretail.co/technology/the-rise-of-ai-scam-marketing/?utm_campaign=modernretaildis&utm_medium=rss&utm_source=general-rss",
+    "date_published": "2026-12-10",
+    "description": "AI is helping scammers think like marketers, and it’s increasing their click-through rates, putting both shoppers and retailers at risk.",
+    "source_id": "modern_retail",
+    "source_name": "Modern Retail",
+    "source_url": "https://www.modernretail.co/feed/",
     "categories": [
-      "marketing",
       "ai_marketing",
-      "strategy"
+      "commerce",
+      "tech"
     ],
-    "relevance_score": 0.82,
+    "relevance_score": 0.8,
     "relevance_label": "high",
-    "title_en": "How to Repurpose Existing Content for AEO (Answer Engine Optimization)",
-    "summary_ko": "AEO(Answer Engine Optimization)를 위한 콘텐츠 재활용 전략으로, 구매자가 AI 도구에 묻는 프롬프트를 매핑하고, 해당 프롬프트 대비 콘텐츠 갭 분석을 수행하는 것이 핵심이다. 주요 페이지에 인용 출처를 구축하고 정기적인 콘텐츠 갱신 주기를 설정하는 방식으로 기존 콘텐츠를 AI 검색에 최적화할 수 있다. AI 검색 엔진이 정보 접근의 주요 채널로 부상함에 따라, AEO는 기존 SEO를 보완하는 필수 마케팅 전략으로 자리잡고 있다.",
-    "summary_en": "To repurpose existing content for AEO (Answer Engine Optimization), marketers should map the prompts buyers ask AI tools and run a content gap analysis against those prompts. Building citations into top-performing pages and setting a consistent content refresh cadence are also key steps in making existing content AI-search ready. As AI search engines become a primary information channel, AEO is emerging as an essential complement to traditional SEO strategies.",
-    "so_what_ko": "LG D2C는 기존 제품 콘텐츠와 마케팅 자산을 AEO 관점에서 재검토하고, AI 검색 도구에서 LG 제품이 추천 답변으로 노출될 수 있도록 콘텐츠 최적화 전략을 수립해야 한다.",
-    "so_what_en": "LG D2C should audit existing product content and marketing assets from an AEO perspective to ensure LG products surface as recommended answers in AI search tools.",
+    "title_en": "AI-Powered Scam Marketing Is Rising, Increasing Click-Through Rates and Threatening Shoppers and Retailers",
+    "summary_ko": "AI 기술이 사기꾼들로 하여금 정교한 마케터처럼 사고하고 행동할 수 있도록 지원하면서, AI 기반 스캠 마케팅이 급증하고 있다. 이러한 사기 캠페인은 클릭률을 높이는 데 성공하고 있어 소비자뿐 아니라 정상 소매업체에도 심각한 위협이 되고 있다. 브랜드 신뢰도 훼손과 소비자 피해가 동시에 발생할 수 있어 D2C 커머스 생태계 전반의 보안 강화가 시급하다.",
+    "summary_en": "AI is enabling scammers to operate with marketer-level sophistication, driving a surge in AI-powered scam marketing campaigns that achieve higher click-through rates. Both shoppers and legitimate retailers are at increased risk as these fraudulent campaigns become harder to distinguish from authentic brand communications. The trend threatens brand trust and consumer confidence across the D2C e-commerce ecosystem.",
+    "so_what_ko": "LG D2C는 자사 브랜드를 사칭한 AI 스캠 광고 모니터링 체계를 강화하고, 소비자가 공식 채널을 신뢰할 수 있도록 브랜드 인증 및 보안 커뮤니케이션 전략을 선제적으로 구축해야 한다.",
+    "so_what_en": "LG D2C must strengthen brand impersonation monitoring and invest in consumer-facing authentication mechanisms to protect brand trust as AI-powered scam marketing becomes increasingly indistinguishable from legitimate campaigns.",
     "key_points": [
-      "AEO 핵심 4단계: AI 프롬프트 매핑 → 콘텐츠 갭 분석 → 인용 출처 구축 → 갱신 주기 설정",
-      "기존 콘텐츠를 신규 제작 없이 AI 검색 최적화에 활용 가능",
-      "AI 검색 환경에서 브랜드 가시성 확보를 위한 SEO 보완 전략으로 AEO 부상"
+      "AI tools are enabling scammers to replicate professional marketing tactics at scale",
+      "AI scam campaigns are achieving higher click-through rates, increasing their effectiveness and reach",
+      "Both consumers and legitimate retailers face financial and reputational risks",
+      "Brand impersonation and fraudulent ads pose a growing threat to D2C brand equity"
     ],
     "tags": [
-      "aeo",
-      "answer-engine-optimization",
-      "ai-search",
-      "content-strategy",
-      "seo"
+      "ai-scam",
+      "fraud-marketing",
+      "brand-safety",
+      "d2c-risk",
+      "cybersecurity"
     ],
-    "confidence": 0.8,
-    "strategic_theme": "AI_MARKETING",
+    "confidence": 0.72,
+    "strategic_theme": "COMPETITIVE_DYNAMICS",
     "regions": [
       "GLOBAL"
     ],
-    "business_impact": "MEDIUM",
-    "sentiment": "OPPORTUNITY",
+    "business_impact": "HIGH",
+    "sentiment": "THREAT",
     "key_entities": [
-      "HubSpot",
-      "AEO"
+      "Modern Retail"
     ],
-    "one_line_insight_ko": "AI 검색 시대에 브랜드 가시성을 유지하려면 기존 콘텐츠를 AEO 관점에서 재최적화하는 것이 선택이 아닌 필수가 됐다.",
-    "one_line_insight_en": "In the AI search era, repurposing existing content through an AEO lens is no longer optional — it is essential for maintaining brand visibility.",
+    "one_line_insight_ko": "AI가 사기꾼의 무기가 되면서, 소비자의 클릭 한 번이 정품 브랜드가 아닌 스캠으로 향하는 시대가 열렸고 D2C 브랜드의 신뢰 보호 전략이 생존 과제가 됐다.",
+    "one_line_insight_en": "As AI supercharges scam marketing to match the sophistication of real brand campaigns, protecting consumer trust and brand authenticity has become a critical survival challenge for D2C retailers.",
     "ai_processed": true
   },
   {
-    "title": "Amazon ups bet on creators with multiyear Kai Cenat content, ads deal",
-    "link": "https://www.marketingdive.com/news/amazon-ups-bet-on-creators-with-multiyear-kai-cenat-content-ads-deal/876798/",
+    "title": "How Lowe’s is uniting loyalty, retail media and more to spur growth",
+    "link": "https://www.marketingdive.com/news/how-lowes-is-uniting-loyalty-retail-media-and-more-to-spur-growth/876848/",
     "date_published": "2026-12-09",
-    "description": "Amazon and its Wondery production network will exclusively represent ad sales and sponsorships for Cenat across Twitch, YouTube and Amazon.",
+    "description": "At the retailer’s investor day, CMO Jen Wilson spoke about how marketing is key to growing share of the $1 trillion U.S. home improvement market.",
     "source_id": "marketing_dive",
     "source_name": "Marketing Dive",
     "source_url": "https://www.marketingdive.com/feeds/news/",
     "categories": [
       "marketing",
-      "ai_marketing"
+      "strategy",
+      "commerce"
+    ],
+    "relevance_score": 0.72,
+    "relevance_label": "high",
+    "title_en": "Lowe's CMO Details Strategy to Unify Loyalty, Retail Media, and Marketing to Capture $1 Trillion Home Improvement Market",
+    "summary_ko": "Lowe's CMO Jen Wilson은 투자자의 날 행사에서 로열티 프로그램, 리테일 미디어, 마케팅을 통합하는 성장 전략을 발표했다. Lowe's는 1조 달러 규모의 미국 홈 임프루브먼트 시장에서 점유율 확대를 위해 마케팅을 핵심 성장 엔진으로 정의하고 있다. 통합 데이터와 미디어 역량을 결합해 고객 접점 전반에서 일관된 경험을 제공하는 것이 전략의 핵심이다.",
+    "summary_en": "Lowe's CMO Jen Wilson presented a unified growth strategy at the retailer's investor day, integrating loyalty programs, retail media, and broader marketing initiatives. The strategy targets increased share of the $1 trillion U.S. home improvement market, positioning marketing as a primary growth lever. The approach centers on combining integrated data capabilities with media to deliver consistent customer experiences across all touchpoints.",
+    "so_what_ko": "LG D2C는 Lowe's의 로열티-리테일 미디어-마케팅 통합 모델을 벤치마크 삼아, 자사 D2C 채널에서 고객 데이터와 마케팅 투자를 연결하는 통합 성장 전략을 개발할 수 있다.",
+    "so_what_en": "LG D2C can benchmark Lowe's integrated loyalty-retail media-marketing model to develop a unified growth strategy that connects first-party customer data with marketing investment across its own D2C channels.",
+    "key_points": [
+      "Lowe's is unifying loyalty, retail media, and marketing under a single growth strategy",
+      "CMO Jen Wilson identified marketing as a key driver for capturing share of the $1 trillion U.S. home improvement market",
+      "The strategy leverages integrated data to deliver consistent cross-touchpoint customer experiences",
+      "Retail media is being positioned as a core component of Lowe's growth playbook"
+    ],
+    "tags": [
+      "retail-media",
+      "loyalty-program",
+      "d2c-strategy",
+      "home-improvement",
+      "integrated-marketing"
+    ],
+    "confidence": 0.8,
+    "strategic_theme": "DATA_STRATEGY",
+    "regions": [
+      "AMER"
+    ],
+    "business_impact": "MEDIUM",
+    "sentiment": "OPPORTUNITY",
+    "key_entities": [
+      "Lowe's",
+      "Jen Wilson"
+    ],
+    "one_line_insight_ko": "Lowe's가 로열티·리테일 미디어·마케팅을 하나로 묶는 통합 전략을 선언하면서, 데이터 기반 마케팅 통합이 대형 소매업체의 성장 공식으로 자리잡고 있다.",
+    "one_line_insight_en": "Lowe's unified loyalty-retail media-marketing strategy signals that data-driven marketing integration is becoming the standard growth playbook for large-scale retailers competing for market share.",
+    "ai_processed": true
+  },
+  {
+    "title": "Lowe’s to sell appliances on Walmart’s marketplace",
+    "link": "https://www.retaildive.com/news/lowes-walmart-marketplace-appliances-strategy/876972/",
+    "date_published": "2026-12-10",
+    "description": "The move is part of what the home improvement retailer calls “fulfillment as a service,” which executives believe can provide an additional revenue stream.",
+    "source_id": "retail_dive",
+    "source_name": "Retail Dive",
+    "source_url": "https://www.retaildive.com/feeds/news/",
+    "categories": [
+      "commerce",
+      "strategy"
     ],
     "relevance_score": 0.55,
     "relevance_label": "high",
-    "title_en": "Amazon Signs Multiyear Exclusive Content and Ads Deal with Creator Kai Cenat",
-    "summary_ko": "아마존과 그 산하 팟캐스트 네트워크 Wondery가 인기 크리에이터 카이 세낫과 다년간의 독점 콘텐츠 및 광고 계약을 체결했다. 이 계약을 통해 아마존과 Wondery는 Twitch, YouTube, Amazon 전반에 걸쳐 세낫의 광고 판매 및 스폰서십을 독점 대행하게 된다. 이는 아마존이 크리에이터 경제에 대한 투자를 강화하고 광고 수익 생태계를 확장하려는 전략적 행보로 평가된다.",
-    "summary_en": "Amazon and its Wondery production network have signed a multiyear exclusive deal with top creator Kai Cenat covering content and advertising. The agreement grants Amazon and Wondery exclusive rights to represent ad sales and sponsorships for Cenat across Twitch, YouTube, and Amazon platforms. This move signals Amazon's deepening commitment to the creator economy as a strategic pillar of its advertising business.",
-    "so_what_ko": "LG D2C 조직은 아마존과 같은 플랫폼이 크리에이터와의 독점 파트너십을 통해 광고 인벤토리를 확장하는 추세를 주목하고, 크리에이터 기반 미디어 채널을 D2C 마케팅 믹스에 적극 통합하는 전략을 검토해야 한다.",
-    "so_what_en": "LG D2C should monitor how platform-exclusive creator deals reshape advertising inventory and explore partnerships with top-tier creators to drive brand awareness and direct sales across streaming and social platforms.",
+    "title_en": "Lowe's to Sell Appliances on Walmart's Marketplace via 'Fulfillment as a Service' Strategy",
+    "summary_ko": "로우스(Lowe's)는 월마트 마켓플레이스에서 가전제품을 판매하는 파트너십을 체결했다. 이는 로우스가 '서비스형 풀필먼트(Fulfillment as a Service)'라고 명명한 전략의 일환으로, 추가 수익원 확보를 목표로 한다. 홈 임프루브먼트 대형 소매업체가 경쟁사 플랫폼을 통해 판매 채널을 확장하는 이례적인 행보다.",
+    "summary_en": "Lowe's has partnered with Walmart to sell appliances through Walmart's online marketplace. The initiative is part of what Lowe's executives describe as a 'fulfillment as a service' model intended to generate an additional revenue stream. This marks an unusual move for a major home improvement retailer to leverage a competing platform for expanded distribution.",
+    "so_what_ko": "대형 소매업체들이 경쟁사 마켓플레이스를 추가 유통 채널로 활용하는 추세는, LG D2C 조직이 자사 채널 외에도 제3자 플랫폼과의 전략적 협업을 통해 가전제품 노출 및 판매를 극대화하는 방안을 검토할 필요성을 시사한다.",
+    "so_what_en": "LG D2C should consider how third-party marketplace partnerships—similar to Lowe's model—could expand appliance reach beyond owned channels, particularly as 'fulfillment as a service' becomes a viable revenue and distribution strategy.",
     "key_points": [
-      "Amazon and Wondery will exclusively manage ad sales and sponsorships for Kai Cenat across Twitch, YouTube, and Amazon",
-      "The deal is multiyear, indicating a long-term strategic bet on creator-led content",
-      "This expands Amazon's advertising ecosystem by leveraging one of the most prominent creators in the streaming space"
+      "Lowe's is listing appliances on Walmart's marketplace, blending competitor and partner roles",
+      "The strategy is branded internally as 'fulfillment as a service,' signaling a broader platform ambition",
+      "This approach aims to unlock additional revenue streams beyond Lowe's own retail footprint"
     ],
     "tags": [
-      "creator-economy",
-      "influencer-marketing",
-      "amazon-ads",
-      "streaming",
-      "sponsorship"
+      "marketplace",
+      "fulfillment",
+      "appliances",
+      "retail-partnership",
+      "d2c-distribution"
     ],
-    "confidence": 0.7,
+    "confidence": 0.65,
+    "strategic_theme": "PLATFORM_ECOSYSTEM",
+    "regions": [
+      "AMER"
+    ],
+    "business_impact": "MEDIUM",
+    "sentiment": "OPPORTUNITY",
+    "key_entities": [
+      "Lowe's",
+      "Walmart"
+    ],
+    "one_line_insight_ko": "로우스의 월마트 마켓플레이스 입점은 '서비스형 풀필먼트' 모델이 가전 유통의 새로운 수익 경로로 부상하고 있음을 보여준다.",
+    "one_line_insight_en": "Lowe's listing appliances on Walmart's marketplace signals that 'fulfillment as a service' is emerging as a viable cross-platform revenue strategy in appliance retail.",
+    "ai_processed": true
+  },
+  {
+    "title": "Retail crime bill advances as part of military spending authorization",
+    "link": "https://www.retaildive.com/news/retail-crime-bill-advances-as-part-of-military-spending-authorization/876966/",
+    "date_published": "2026-12-10",
+    "description": "Including the retail-related legislation in the annual defense bill smooths its chances, though critics say it wouldn’t pass on its own.",
+    "source_id": "retail_dive",
+    "source_name": "Retail Dive",
+    "source_url": "https://www.retaildive.com/feeds/news/",
+    "categories": [
+      "commerce"
+    ],
+    "relevance_score": 0.2,
+    "relevance_label": "high",
+    "title_en": "Retail Crime Bill Advances Embedded in Military Spending Authorization",
+    "summary_ko": "소매업계 관련 범죄 방지 법안이 연간 국방 예산 승인 법안에 포함되어 의회를 통과할 가능성이 높아졌다. 단독 법안으로는 통과가 어렵다는 비판이 있지만, 국방 법안에 편승하는 방식으로 입법 가능성이 커졌다. 소매업체들의 오랜 숙원이던 조직적 소매 범죄 대응 법제화가 현실화될 수 있다.",
+    "summary_en": "A retail crime prevention bill has advanced by being included in the annual military spending authorization legislation. Critics note the bill would not pass on its own merits, but its inclusion in the defense bill significantly improves its prospects. Retailers have long advocated for stronger federal legislation to combat organized retail crime.",
+    "so_what_ko": "이 법안은 LG D2C의 직접적인 사업 운영보다는 소매 환경 전반에 영향을 미치는 규제 변화로, 현시점에서 LG D2C 조직에 대한 직접적인 전략적 시사점은 제한적이다.",
+    "so_what_en": "This legislative development has limited direct impact on LG D2C operations but reflects the broader retail environment in which LG's channel partners operate; awareness of regulatory shifts affecting retail partners is advisable.",
+    "key_points": [
+      "Retail crime bill advances by piggy-backing on the annual defense spending authorization",
+      "Critics argue the bill lacks sufficient standalone support to pass independently",
+      "Federal legislation targeting organized retail crime could reshape loss-prevention strategies across retail"
+    ],
+    "tags": [
+      "retail-crime",
+      "legislation",
+      "loss-prevention",
+      "regulation"
+    ],
+    "confidence": 0.6,
+    "strategic_theme": "RETAIL_TRANSFORMATION",
+    "regions": [
+      "AMER"
+    ],
+    "business_impact": "LOW",
+    "sentiment": "NEUTRAL",
+    "key_entities": [
+      "U.S. Congress"
+    ],
+    "one_line_insight_ko": "소매 범죄 방지 법안이 국방 예산안에 편승해 입법 가능성이 높아지며 미국 소매 환경의 규제 변화가 예고된다.",
+    "one_line_insight_en": "Retail crime legislation gaining momentum via defense bill attachment signals potential regulatory shifts for the broader U.S. retail landscape.",
+    "ai_processed": true
+  },
+  {
+    "title": "Lovesac ignites turnaround plan aiming to restore competitive value",
+    "link": "https://www.retaildive.com/news/lovesac-turnaround-plan-restore-competitive-value-q3/876968/",
+    "date_published": "2026-12-10",
+    "description": "The DTC brand’s Q3 earnings missed expectations as demand softened and transportation costs hit results.",
+    "source_id": "retail_dive",
+    "source_name": "Retail Dive",
+    "source_url": "https://www.retaildive.com/feeds/news/",
+    "categories": [
+      "commerce",
+      "strategy"
+    ],
+    "relevance_score": 0.45,
+    "relevance_label": "high",
+    "title_en": "Lovesac Launches Turnaround Plan After Q3 Miss Amid Softening Demand and Rising Costs",
+    "summary_ko": "DTC 가구 브랜드 러브색(Lovesac)은 3분기 실적이 기대에 미치지 못하면서 경쟁력 회복을 위한 턴어라운드 계획을 발표했다. 수요 약세와 운송 비용 상승이 실적 부진의 주요 원인으로 지목됐다. 경쟁적 가치 복원을 목표로 하는 이번 계획은 DTC 모델의 지속 가능성 과제를 반영한다.",
+    "summary_en": "DTC furniture brand Lovesac missed Q3 earnings expectations as consumer demand softened and transportation costs pressured results. In response, the company unveiled a turnaround plan focused on restoring competitive value. The situation highlights ongoing margin and demand challenges facing direct-to-consumer brands in the current environment.",
+    "so_what_ko": "러브색의 DTC 모델 부진은 수요 연화와 물류 비용 압박이 D2C 사업 구조에 미치는 실질적 위험을 상기시키며, LG D2C도 비용 구조 최적화와 수요 대응 민첩성 강화를 선제적으로 검토해야 한다.",
+    "so_what_en": "Lovesac's DTC struggles underscore real margin risks from logistics costs and demand softening; LG D2C should proactively stress-test its cost structure and demand-sensing capabilities to avoid similar vulnerabilities.",
+    "key_points": [
+      "Lovesac's Q3 results missed expectations due to weakening consumer demand and elevated transportation costs",
+      "The company announced a turnaround plan specifically aimed at restoring competitive value",
+      "The case illustrates structural profitability challenges inherent to pure-play DTC models during downturns"
+    ],
+    "tags": [
+      "dtc",
+      "turnaround",
+      "retail-earnings",
+      "cost-pressure",
+      "demand-softening"
+    ],
+    "confidence": 0.65,
+    "strategic_theme": "RETAIL_TRANSFORMATION",
+    "regions": [
+      "AMER"
+    ],
+    "business_impact": "MEDIUM",
+    "sentiment": "NEUTRAL",
+    "key_entities": [
+      "Lovesac"
+    ],
+    "one_line_insight_ko": "러브색의 DTC 모델 실적 부진은 수요 약화와 물류 비용 상승이 D2C 브랜드의 수익성을 구조적으로 위협할 수 있음을 보여준다.",
+    "one_line_insight_en": "Lovesac's DTC stumble is a cautionary signal that softening demand and logistics cost spikes can rapidly erode the structural advantages of direct-to-consumer models.",
+    "ai_processed": true
+  },
+  {
+    "title": "Petco has been barking up the wrong tree",
+    "link": "https://www.retaildive.com/news/petco-q3-earnings-sales-decline-cat-growth/876938/",
+    "date_published": "2026-12-10",
+    "description": "As Q3 dog adoptions slowed CEO Joel Anderson said the retailer is planning on “really leaning into cat.”",
+    "source_id": "retail_dive",
+    "source_name": "Retail Dive",
+    "source_url": "https://www.retaildive.com/feeds/news/",
+    "categories": [
+      "commerce",
+      "strategy"
+    ],
+    "relevance_score": 0.2,
+    "relevance_label": "high",
+    "title_en": "Petco Pivots to Cats as Dog Adoption Slowdown Weighs on Q3 Sales",
+    "summary_ko": "펫코(Petco)는 3분기 실적 발표에서 강아지 입양 감소로 인한 매출 타격을 공개하며 고양이 카테고리 집중 전략을 발표했다. CEO 조엘 앤더슨은 고양이 관련 사업에 적극적으로 투자할 계획임을 밝혔다. 반려동물 시장의 수요 변화가 소매업체의 카테고리 전략에 직접적인 영향을 미치고 있음을 보여준다.",
+    "summary_en": "Petco reported Q3 sales declines linked to a slowdown in dog adoptions, with CEO Joel Anderson announcing a strategic pivot toward the cat category. The retailer plans to 'really lean into cat' as a growth driver to offset weakness in its historically dominant dog segment. The shift reflects how consumer behavior changes in pet ownership can rapidly reshape retail category priorities.",
+    "so_what_ko": "이 기사는 LG D2C의 핵심 사업 영역과 직접적인 연관성이 낮으나, 소비자 행동 변화에 따른 카테고리 전략 재편의 중요성을 상기시키는 사례로 참고할 수 있다.",
+    "so_what_en": "While not directly relevant to LG D2C, Petco's rapid category pivot illustrates the importance of real-time consumer demand sensing and agile portfolio rebalancing—capabilities equally critical for LG's appliance and consumer electronics lines.",
+    "key_points": [
+      "Petco's Q3 sales declined as dog adoption rates slowed, impacting its core category",
+      "CEO announced a deliberate strategic shift toward growing the cat segment",
+      "The case demonstrates how demographic and behavioral consumer shifts can force rapid retail category reprioritization"
+    ],
+    "tags": [
+      "retail-pivot",
+      "category-strategy",
+      "consumer-behavior",
+      "pet-retail"
+    ],
+    "confidence": 0.65,
+    "strategic_theme": "RETAIL_TRANSFORMATION",
+    "regions": [
+      "AMER"
+    ],
+    "business_impact": "LOW",
+    "sentiment": "NEUTRAL",
+    "key_entities": [
+      "Petco",
+      "Joel Anderson"
+    ],
+    "one_line_insight_ko": "펫코의 고양이 카테고리 전략 전환은 소비자 행동 변화에 민첩하게 대응하는 카테고리 재편 능력이 소매 생존의 핵심임을 보여준다.",
+    "one_line_insight_en": "Petco's swift pivot to cats illustrates how agile category rebalancing in response to consumer behavior shifts is becoming a core retail survival skill.",
+    "ai_processed": true
+  },
+  {
+    "title": "Why more creative isn’t the same as smarter creative",
+    "link": "https://digiday.com/sponsored/ai-creative-testing-evolution/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss",
+    "date_published": "2026-12-10",
+    "description": "AI's real value in advertising goes beyond making more ads. Partner insights from PadSquad.",
+    "source_id": "digiday",
+    "source_name": "Digiday",
+    "source_url": "https://digiday.com/feed",
+    "categories": [
+      "ai_marketing",
+      "marketing"
+    ],
+    "relevance_score": 0.75,
+    "relevance_label": "high",
+    "title_en": "AI's Real Value in Advertising Is Smarter Creative Testing, Not Just More Ads",
+    "summary_ko": "AI의 광고 분야 진정한 가치는 단순히 더 많은 광고 소재를 생성하는 것이 아니라, 더 스마트한 크리에이티브 테스팅에 있다고 PadSquad의 파트너 인사이트는 강조한다. AI를 활용한 창의적 테스트의 진화는 광고주가 성과 높은 광고 요소를 더 빠르고 정확하게 식별할 수 있게 해준다. 양적 확장보다 질적 최적화에 초점을 맞춘 AI 활용이 광고 효율성의 새로운 기준이 되고 있다.",
+    "summary_en": "According to partner insights from PadSquad, AI's true value in advertising lies not in generating more creative assets but in enabling smarter, more efficient creative testing. AI-powered testing helps advertisers more accurately and rapidly identify which creative elements drive performance. This marks a shift in AI advertising strategy from quantitative output to qualitative optimization.",
+    "so_what_ko": "LG D2C 마케팅팀은 AI를 단순한 광고 소재 대량 생성 도구로 보는 시각에서 벗어나, AI 기반 크리에이티브 테스팅으로 성과 최적화를 가속화하는 방향으로 전략을 전환해야 한다.",
+    "so_what_en": "LG D2C marketing teams should reframe their AI strategy—moving beyond using AI purely for creative volume generation toward deploying it for intelligent creative testing that systematically identifies and scales high-performing ad elements.",
+    "key_points": [
+      "AI's advertising value proposition is shifting from creative production volume to smarter performance testing",
+      "AI-powered creative testing enables faster and more accurate identification of high-performing ad components",
+      "PadSquad's insights suggest qualitative optimization, not quantitative output, is the emerging standard for AI in advertising"
+    ],
+    "tags": [
+      "ai-creative",
+      "creative-testing",
+      "adtech",
+      "ai-marketing",
+      "advertising-optimization"
+    ],
+    "confidence": 0.6,
     "strategic_theme": "AI_MARKETING",
     "regions": [
-      "AMER",
       "GLOBAL"
     ],
     "business_impact": "MEDIUM",
     "sentiment": "OPPORTUNITY",
     "key_entities": [
-      "Amazon",
-      "Wondery",
-      "Kai Cenat",
-      "Twitch",
-      "YouTube"
+      "PadSquad",
+      "Digiday"
     ],
-    "one_line_insight_ko": "아마존의 크리에이터 독점 계약은 플랫폼이 광고 생태계를 크리에이터 경제와 융합하는 새로운 D2C 마케팅 경쟁 구도를 예고한다.",
-    "one_line_insight_en": "Amazon's exclusive creator deal signals a platform-driven convergence of advertising ecosystems and the creator economy that D2C brands must navigate strategically.",
+    "one_line_insight_ko": "AI 광고의 진정한 경쟁력은 소재 양산이 아닌 스마트한 크리에이티브 테스팅을 통한 성과 최적화에서 나온다.",
+    "one_line_insight_en": "The competitive edge in AI-powered advertising comes not from producing more creatives, but from using AI to systematically test and optimize what actually performs.",
     "ai_processed": true
   },
   {
-    "title": "How AI is changing brand strategy",
-    "link": "https://martech.org/how-ai-is-changing-brand-strategy/",
-    "date_published": "2026-12-09",
-    "description": "AI can do a lot to help your marketing team build your brand. But it can also set you adrift on a 'sea of sameness.'\nThe post How AI is changing brand strategy appeared first on MarTech.",
-    "source_id": "martech_org",
-    "source_name": "MarTech.org",
-    "source_url": "https://martech.org/feed",
+    "title": "Agentic AI is the new ad agency, bringing opportunities and risks",
+    "link": "https://digiday.com/sponsored/how-agentic-ai-is-changing-the-future-of-ad-agencies/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss",
+    "date_published": "2026-12-10",
+    "description": "Agentic AI is reshaping ad agencies, from media buying and campaign optimization to creative production and ad verification. Partner insights from Blockboard.",
+    "source_id": "digiday",
+    "source_name": "Digiday",
+    "source_url": "https://digiday.com/feed",
     "categories": [
-      "marketing",
+      "ai_marketing",
+      "agentic_commerce"
+    ],
+    "relevance_score": 0.88,
+    "relevance_label": "high",
+    "title_en": "Agentic AI Emerges as the New Ad Agency, Transforming Media Buying and Creative Production",
+    "summary_ko": "에이전틱 AI가 광고 대행사의 역할을 대체하며 미디어 구매, 캠페인 최적화, 크리에이티브 제작, 광고 검증 등 광고 산업 전반을 재편하고 있다. Blockboard의 파트너 인사이트에 따르면 AI 에이전트가 기존 광고 대행사의 핵심 기능들을 자동화하고 있다. 이러한 변화는 광고주에게 새로운 기회와 함께 리스크도 가져온다.",
+    "summary_en": "Agentic AI is fundamentally reshaping the advertising industry, automating key agency functions such as media buying, campaign optimization, creative production, and ad verification. Partner insights from Blockboard highlight how AI agents are taking over tasks traditionally handled by human agency teams. This transformation presents both significant opportunities and notable risks for advertisers and agencies alike.",
+    "so_what_ko": "LG D2C는 에이전틱 AI를 활용해 광고 캠페인 운영을 자동화하고 비용 효율성을 높일 수 있으나, AI 기반 광고 검증 및 브랜드 안전성 관리 체계를 함께 구축해야 한다.",
+    "so_what_en": "LG D2C should explore agentic AI tools to automate media buying and campaign optimization, while simultaneously establishing robust AI-driven ad verification and brand safety frameworks to mitigate risks.",
+    "key_points": [
+      "에이전틱 AI가 미디어 구매, 캠페인 최적화, 크리에이티브 제작 등 광고 대행사의 핵심 기능을 대체 중",
+      "광고 검증(ad verification) 영역에서도 AI 자동화가 확산되고 있음",
+      "Blockboard 등 애드테크 기업들이 에이전틱 AI 솔루션을 선도적으로 제공 중",
+      "광고주 입장에서 비용 효율화 기회와 함께 브랜드 안전성 등 새로운 리스크도 대두"
+    ],
+    "tags": [
+      "agentic-ai",
+      "ad-agency",
+      "media-buying",
+      "campaign-optimization",
+      "adtech"
+    ],
+    "confidence": 0.65,
+    "strategic_theme": "AI_AGENT",
+    "regions": [
+      "GLOBAL"
+    ],
+    "business_impact": "HIGH",
+    "sentiment": "OPPORTUNITY",
+    "key_entities": [
+      "Blockboard",
+      "Digiday"
+    ],
+    "one_line_insight_ko": "에이전틱 AI가 광고 대행사 기능을 대체하면서 D2C 마케터는 AI 주도 캠페인 자동화와 리스크 관리를 동시에 준비해야 한다.",
+    "one_line_insight_en": "As agentic AI displaces traditional ad agency functions, D2C marketers must simultaneously embrace AI-driven campaign automation and build guardrails for brand safety.",
+    "ai_processed": true
+  },
+  {
+    "title": "Confessions: AI drove my SEO agency out of business, now I’m a pharmacist",
+    "link": "https://digiday.com/marketing/confessions-ai-drove-my-seo-agency-out-of-business-now-im-a-pharmacist/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss",
+    "date_published": "2026-12-10",
+    "description": "The SEO sector has been upended by zero-click search. In this candid interview, one ex-agency owner tells how it capsized their business.",
+    "source_id": "digiday",
+    "source_name": "Digiday",
+    "source_url": "https://digiday.com/feed",
+    "categories": [
       "ai_marketing",
       "strategy"
     ],
     "relevance_score": 0.82,
     "relevance_label": "high",
-    "title_en": "AI Is Reshaping Brand Strategy—But Risks Pushing Brands Toward a 'Sea of Sameness'",
-    "summary_ko": "AI는 마케팅 팀의 브랜드 구축을 크게 지원할 수 있지만, 동시에 모든 브랜드가 유사한 콘텐츠와 전략을 사용하는 '동질성의 바다'에 빠질 위험도 내포하고 있다. AI 도구의 광범위한 채택은 브랜드 차별화를 약화시킬 수 있으며, 이에 따라 브랜드 고유의 목소리와 정체성을 유지하는 전략적 접근이 더욱 중요해지고 있다. 마케터들은 AI를 효율 도구로 활용하면서도 브랜드의 독창성을 보존하는 균형을 찾아야 한다.",
-    "summary_en": "AI is offering significant capabilities to marketing teams for brand building, but it also risks leading brands into a 'sea of sameness' where differentiation becomes increasingly difficult. As AI tools become widely adopted, the uniformity of AI-generated content and strategies may erode brand distinctiveness. Marketers must strike a balance between leveraging AI for efficiency and preserving the unique voice and identity that sets their brand apart.",
-    "so_what_ko": "LG D2C는 AI 기반 마케팅 도구를 도입할 때 브랜드 고유의 톤, 가치관, 스토리텔링 요소를 명확히 정의하고 AI 출력물에 이를 일관되게 반영하는 거버넌스 체계를 구축해야 한다.",
-    "so_what_en": "LG D2C must establish clear brand governance frameworks that define unique tone, values, and storytelling elements, ensuring AI-generated outputs reinforce rather than dilute brand differentiation.",
+    "title_en": "AI-Driven Zero-Click Search Kills SEO Agency, Former Owner Becomes Pharmacist",
+    "summary_ko": "AI가 주도하는 제로클릭 검색의 확산으로 SEO 대행사 업계가 붕괴되면서, 한 전직 SEO 에이전시 대표가 사업 폐업 후 약사로 직업을 전환한 사례가 공개됐다. 제로클릭 검색은 사용자가 검색 결과 페이지를 벗어나지 않고도 답변을 얻게 해 SEO 기반 트래픽을 급감시키고 있다. 이 사례는 AI가 특정 디지털 마케팅 비즈니스 모델 자체를 무너뜨릴 수 있음을 단적으로 보여준다.",
+    "summary_en": "The proliferation of AI-powered zero-click search has devastated the SEO agency sector, as demonstrated by a candid first-person account from a former agency owner who was forced to close their business and retrain as a pharmacist. Zero-click search allows users to receive answers directly on search engine results pages, drastically reducing organic traffic and undermining the core value proposition of SEO services. This case illustrates the existential threat that AI-driven search transformation poses to entire categories of digital marketing businesses.",
+    "so_what_ko": "LG D2C는 SEO 중심의 검색 트래픽 의존도를 줄이고, AI 검색 환경에서도 브랜드 가시성을 확보할 수 있는 콘텐츠 전략과 퍼스트파티 데이터 활용 방안을 시급히 마련해야 한다.",
+    "so_what_en": "LG D2C must urgently diversify away from SEO-dependent traffic acquisition and develop content strategies and first-party data capabilities that maintain brand visibility within AI-driven, zero-click search environments.",
     "key_points": [
-      "AI tools can accelerate brand strategy development but risk homogenizing brand identities across competitors",
-      "The 'sea of sameness' phenomenon poses a strategic threat to brands that rely too heavily on AI-generated content",
-      "Maintaining authentic brand voice alongside AI adoption is a critical differentiator for long-term brand equity"
+      "AI 기반 제로클릭 검색이 SEO 에이전시 비즈니스 모델을 사실상 붕괴시키고 있음",
+      "유기 검색 트래픽 급감으로 SEO 의존 D2C 마케팅 전략의 근본적 재검토가 필요",
+      "AI 검색 전환이 특정 디지털 마케팅 직군 전체를 위협하는 구조적 변화임을 시사",
+      "브랜드 직접 채널 및 퍼스트파티 데이터 강화가 대안으로 부상"
     ],
     "tags": [
-      "brand-strategy",
-      "ai-marketing",
-      "differentiation",
-      "content-ai",
-      "brand-identity"
+      "zero-click-search",
+      "seo-disruption",
+      "ai-search",
+      "organic-traffic",
+      "digital-marketing"
     ],
     "confidence": 0.72,
-    "strategic_theme": "AI_MARKETING",
+    "strategic_theme": "COMPETITIVE_DYNAMICS",
     "regions": [
       "GLOBAL"
     ],
     "business_impact": "HIGH",
-    "sentiment": "NEUTRAL",
+    "sentiment": "THREAT",
     "key_entities": [
-      "MarTech.org"
+      "Digiday",
+      "Google"
     ],
-    "one_line_insight_ko": "AI 마케팅 도구의 보편화는 브랜드 차별화를 더욱 어렵게 만들어, 고유한 브랜드 정체성 구축이 D2C 경쟁의 핵심 과제로 부상한다.",
-    "one_line_insight_en": "As AI marketing tools become ubiquitous, maintaining a distinctive brand identity—not just AI efficiency—will be the true competitive differentiator for D2C brands.",
+    "one_line_insight_ko": "AI 제로클릭 검색의 확산은 SEO 기반 D2C 트래픽 전략의 종말을 알리며, 퍼스트파티 채널로의 전환을 강제하고 있다.",
+    "one_line_insight_en": "AI-powered zero-click search signals the end of SEO-dependent D2C traffic strategies, forcing an urgent pivot to first-party owned channels.",
     "ai_processed": true
   },
   {
-    "title": "How agentic AI enables self-healing websites",
-    "link": "https://martech.org/how-agentic-ai-enables-self-healing-websites/",
+    "title": "Petco turns to ecommerce for growth as Q3 sales slow",
+    "link": "https://www.digitalcommerce360.com/2026/12/09/petco-turns-to-ecommerce-for-growth-as-q3-sales-slow/",
     "date_published": "2026-12-09",
-    "description": "Turn website health from a periodic audit into a continuous process that protects discoverability, customer experience, and revenue.\nThe post How agentic AI enables self-healing websites appeared first on MarTech.",
-    "source_id": "martech_org",
-    "source_name": "MarTech.org",
-    "source_url": "https://martech.org/feed",
+    "description": "After scaling back unprofitable online sales in 2025, Petco is looking to grow its ecommerce business, even as overall sales dipped in its fiscal Q3 2026. For the quarter ended Oct. 31, the pet supplies retailer reported net sales of $1.46 billion, down 0.3% year over year. Comparable sales, which include existing stores and ecommerce, […]\nThe post Petco turns to ecommerce for growth as Q3 sales slow appeared first on Digital Commerce 360.",
+    "source_id": "digital_commerce_360",
+    "source_name": "Digital Commerce 360",
+    "source_url": "https://www.digitalcommerce360.com/feed",
     "categories": [
-      "tech",
-      "agentic_commerce",
-      "commerce"
+      "commerce",
+      "strategy"
     ],
-    "relevance_score": 0.88,
+    "relevance_score": 0.62,
     "relevance_label": "high",
-    "title_en": "Agentic AI Enables 'Self-Healing' Websites That Continuously Protect Discoverability and Revenue",
-    "summary_ko": "에이전트 AI 기술을 활용하면 웹사이트 상태 관리를 주기적인 감사에서 지속적인 자동화 프로세스로 전환할 수 있다. 셀프힐링 웹사이트는 에이전트 AI가 사이트 오류, SEO 문제, 고객 경험 저해 요소를 실시간으로 탐지하고 자동 수정함으로써 검색 가시성과 매출을 보호한다. 이는 웹사이트를 단순한 디지털 채널이 아닌 자율적으로 최적화되는 비즈니스 자산으로 재정의하는 패러다임 전환을 의미한다.",
-    "summary_en": "Agentic AI is enabling a new paradigm of 'self-healing' websites, transforming site health management from periodic audits into a continuous automated process. These AI agents detect and resolve issues such as broken links, SEO degradation, and customer experience blockers in real time, safeguarding discoverability and revenue. This represents a fundamental shift in how digital commerce assets are maintained, moving toward autonomous, always-on optimization.",
-    "so_what_ko": "LG D2C 웹사이트 운영팀은 에이전트 AI 기반 셀프힐링 솔루션 도입을 검토하여 사이트 오류로 인한 매출 손실을 사전에 방지하고 고객 경험의 지속적 품질을 보장해야 한다.",
-    "so_what_en": "LG D2C web operations should evaluate agentic AI-powered self-healing solutions to proactively prevent revenue loss from site errors and ensure continuous, high-quality customer experiences across digital storefronts.",
+    "title_en": "Petco Bets on Ecommerce Rebound After Q3 2026 Sales Decline",
+    "summary_ko": "Petco는 2025년 수익성 없는 온라인 판매를 축소한 이후, 2026 회계연도 3분기(10월 31일 종료)에 전년 대비 0.3% 감소한 14억 6천만 달러의 순매출을 기록하며 성장 둔화를 보였다. 전반적인 매출 감소에도 불구하고 Petco는 이커머스를 핵심 성장 동력으로 삼고 온라인 사업 확대에 집중하고 있다. 이는 오프라인 중심 반려동물 용품 소매업체가 디지털 채널 전환을 통해 돌파구를 찾으려는 전략적 전환을 보여준다.",
+    "summary_en": "Petco reported net sales of $1.46 billion for fiscal Q3 2026 (ended October 31), a 0.3% year-over-year decline, even as the company pivots to ecommerce as its primary growth engine. After scaling back unprofitable online sales in 2025, the pet supplies retailer is now actively investing in growing its digital commerce presence. This strategic shift highlights how traditional brick-and-mortar retailers are turning to ecommerce channels to offset slowing in-store performance.",
+    "so_what_ko": "LG D2C는 오프라인 채널의 성장 한계를 이커머스로 보완하는 Petco의 전략적 전환 사례에서, 수익성과 성장성을 동시에 고려한 D2C 채널 믹스 최적화의 중요성을 확인할 수 있다.",
+    "so_what_en": "LG D2C can draw lessons from Petco's pivot to ecommerce as a growth lever, reinforcing the need to continuously optimize the D2C channel mix with a dual focus on profitability and scalable digital growth.",
     "key_points": [
-      "Agentic AI can transform website health management from reactive audits to continuous autonomous monitoring and repair",
-      "Self-healing capabilities protect SEO discoverability, customer experience quality, and direct revenue streams",
-      "This approach positions websites as self-optimizing business assets rather than static digital properties"
+      "Petco Q3 2026 순매출 14억 6천만 달러, 전년 대비 0.3% 감소",
+      "2025년 비수익 온라인 판매 축소 이후 이커머스 재성장 전략으로 선회",
+      "오프라인 판매 둔화에 대응해 디지털 채널을 핵심 성장 동력으로 설정",
+      "반려동물 용품 시장에서 D2C 이커머스 전략의 중요성이 증대되고 있음"
     ],
     "tags": [
-      "agentic-ai",
-      "self-healing-website",
-      "web-optimization",
-      "seo",
-      "customer-experience"
+      "ecommerce-growth",
+      "retail-transformation",
+      "d2c-strategy",
+      "petco",
+      "omnichannel"
+    ],
+    "confidence": 0.78,
+    "strategic_theme": "RETAIL_TRANSFORMATION",
+    "regions": [
+      "AMER"
+    ],
+    "business_impact": "MEDIUM",
+    "sentiment": "NEUTRAL",
+    "key_entities": [
+      "Petco"
+    ],
+    "one_line_insight_ko": "Petco의 이커머스 재투자 전략은 오프라인 판매 둔화 시 디지털 채널이 성장의 핵심 대안임을 재확인시켜 준다.",
+    "one_line_insight_en": "Petco's renewed ecommerce investment underscores that digital channels are the essential growth alternative when brick-and-mortar sales stagnate.",
+    "ai_processed": true
+  },
+  {
+    "title": "Best Buy Ads&#8217; Chief Lisa Valentino Is Leaving, 2 Years Into Joining",
+    "link": "https://www.adweek.com/commerce/best-buy-ads-chief-lisa-valentino-is-leaving-2-years-into-joining/",
+    "date_published": "2026-12-09",
+    "description": "The retailer has aggressively pushed for TV dollars under her leadership.",
+    "source_id": "adweek",
+    "source_name": "Adweek",
+    "source_url": "https://www.adweek.com/feed",
+    "categories": [
+      "marketing",
+      "commerce"
+    ],
+    "relevance_score": 0.58,
+    "relevance_label": "high",
+    "title_en": "Best Buy Ads Chief Lisa Valentino Exits After Two Years Leading Retail Media Push",
+    "summary_ko": "Best Buy의 광고 부문 수장인 Lisa Valentino가 합류 2년 만에 회사를 떠난다고 Adweek이 보도했다. Valentino의 리더십 하에 Best Buy Ads는 TV 광고 예산 유치에 적극적으로 나서며 리테일 미디어 네트워크를 확장해 왔다. 이번 인사 변동은 Best Buy의 리테일 미디어 전략 방향성에 변화가 올 수 있음을 시사한다.",
+    "summary_en": "Best Buy Ads chief Lisa Valentino is departing the company after just two years, according to Adweek. Under her leadership, Best Buy Ads aggressively pursued television advertising dollars as a key component of its retail media network expansion. Her exit may signal a potential shift in the direction of Best Buy's retail media strategy.",
+    "so_what_ko": "리테일 미디어 네트워크가 급성장하는 가운데 LG D2C는 Best Buy와 같은 주요 리테일 미디어 파트너의 전략 변화를 모니터링하여, 광고 집행 전략과 파트너십을 선제적으로 조정해야 한다.",
+    "so_what_en": "As retail media networks continue to grow in importance, LG D2C should closely monitor strategic shifts at key retail media partners like Best Buy and proactively adjust advertising allocations and partnership strategies accordingly.",
+    "key_points": [
+      "Best Buy Ads 대표 Lisa Valentino가 합류 2년 만에 퇴임 발표",
+      "Valentino 재임 기간 동안 Best Buy Ads는 TV 광고 예산 유치에 집중하며 리테일 미디어 확장",
+      "리테일 미디어 네트워크 리더십 교체로 전략 방향 변화 가능성 존재",
+      "Best Buy는 주요 가전 카테고리 리테일 미디어 플레이어로서 LG에 직접적 연관성 보유"
+    ],
+    "tags": [
+      "retail-media",
+      "best-buy",
+      "leadership-change",
+      "tv-advertising",
+      "retail-media-network"
+    ],
+    "confidence": 0.7,
+    "strategic_theme": "PLATFORM_ECOSYSTEM",
+    "regions": [
+      "AMER"
+    ],
+    "business_impact": "MEDIUM",
+    "sentiment": "NEUTRAL",
+    "key_entities": [
+      "Best Buy",
+      "Best Buy Ads",
+      "Lisa Valentino",
+      "Adweek"
+    ],
+    "one_line_insight_ko": "Best Buy Ads 수장 교체는 LG 가전 광고의 핵심 채널인 리테일 미디어 파트너십 전략을 재검토할 계기를 제공한다.",
+    "one_line_insight_en": "The leadership change at Best Buy Ads signals a timely moment for LG to reassess its retail media partnership strategy with this critical consumer electronics channel partner.",
+    "ai_processed": true
+  },
+  {
+    "title": "⚡️ The State of Agentic Commerce — Jan Čurn, CEO of Apify",
+    "link": "https://latent.space/p/apify/",
+    "date_published": "2026-12-08",
+    "description": "What if the first thing your agent buys is an API call? Say you want a list of events on Luma. Your agent finds a scraper that charges by the result. How much money should you give it when the whole point of running the scraper is to find out how many ...",
+    "source_id": "latent_space",
+    "source_name": "Latent Space (The AI Index)",
+    "source_url": "https://www.latent.space/feed",
+    "categories": [
+      "agentic_commerce",
+      "tech",
+      "commerce"
+    ],
+    "relevance_score": 0.93,
+    "relevance_label": "high",
+    "title_en": "Apify CEO Outlines the State of Agentic Commerce: Agents That Buy APIs and Scrape Data",
+    "summary_ko": "Apify CEO Jan Čurn이 에이전틱 커머스의 현재 상태를 분석하며, AI 에이전트가 목표 달성을 위해 API 호출을 구매하거나 웹 스크래퍼를 고용하는 새로운 경제 생태계가 등장하고 있다고 설명했다. 에이전트가 스크래퍼 비용을 사전에 알 수 없는 상황에서 얼마나 많은 예산을 위임할지 결정하는 문제 등, 에이전틱 커머스만의 고유한 도전 과제가 대두되고 있다. 이는 AI 에이전트가 단순한 도구를 넘어 자율적인 경제 주체로 진화하고 있음을 보여준다.",
+    "summary_en": "Apify CEO Jan Čurn analyzes the current state of agentic commerce, describing an emerging economic ecosystem where AI agents autonomously purchase API calls and hire web scrapers to accomplish their goals. Novel challenges arise in this paradigm, such as how much budget to delegate to an agent when the cost of a task (like running a scraper) cannot be known in advance. This evolution signals that AI agents are transforming from mere tools into autonomous economic actors capable of transacting independently.",
+    "so_what_ko": "LG D2C는 AI 에이전트가 소비자를 대신해 구매 결정을 내리는 에이전틱 커머스 환경에 대비하여, 에이전트 친화적인 제품 데이터 구조와 API 접근성을 선제적으로 구축해야 한다.",
+    "so_what_en": "LG D2C must proactively build agent-friendly product data infrastructure and API accessibility to ensure LG products remain discoverable and purchasable as AI agents increasingly make autonomous buying decisions on behalf of consumers.",
+    "key_points": [
+      "AI 에이전트가 목표 달성을 위해 자율적으로 API 및 스크래퍼 서비스를 구매하는 에이전틱 커머스 생태계 등장",
+      "에이전트에 위임할 예산 결정, 작업 비용 불확실성 등 에이전틱 커머스 고유의 과제 존재",
+      "Apify와 같은 웹 스크래핑·데이터 인프라 기업이 에이전틱 커머스의 핵심 인프라로 부상",
+      "AI 에이전트가 자율적 경제 주체로 진화하며 D2C 비즈니스의 새로운 고객 채널로 등장"
+    ],
+    "tags": [
+      "agentic-commerce",
+      "ai-agents",
+      "web-scraping",
+      "api-economy",
+      "autonomous-agents"
     ],
     "confidence": 0.75,
     "strategic_theme": "AI_AGENT",
@@ -376,333 +696,13 @@
     "business_impact": "HIGH",
     "sentiment": "OPPORTUNITY",
     "key_entities": [
-      "MarTech.org"
+      "Apify",
+      "Jan Čurn",
+      "Latent Space",
+      "Luma"
     ],
-    "one_line_insight_ko": "에이전트 AI 기반 셀프힐링 웹사이트는 D2C 채널의 가용성과 수익을 자율적으로 보호하는 차세대 디지털 운영 모델이다.",
-    "one_line_insight_en": "Agentic AI-powered self-healing websites represent the next evolution in D2C digital operations, autonomously protecting site health, discoverability, and revenue in real time.",
-    "ai_processed": true
-  },
-  {
-    "title": "Your AI time savings need an experiment of their own",
-    "link": "https://martech.org/your-ai-time-savings-need-an-experiment-of-their-own/",
-    "date_published": "2026-12-09",
-    "description": "You have four extra hours on your marketing team's hands. Should you launch another campaign, fix a customer pain point, or do something else?\nThe post Your AI time savings need an experiment of their own appeared first on MarTech.",
-    "source_id": "martech_org",
-    "source_name": "MarTech.org",
-    "source_url": "https://martech.org/feed",
-    "categories": [
-      "marketing",
-      "ai_marketing",
-      "strategy"
-    ],
-    "relevance_score": 0.75,
-    "relevance_label": "high",
-    "title_en": "AI Time Savings Are Real—But How Marketing Teams Reinvest Those Hours Matters Most",
-    "summary_ko": "AI 도구 도입으로 마케팅 팀이 절약한 시간을 어떻게 활용할지가 AI 도입의 실질적 비즈니스 가치를 결정하는 핵심 변수로 부상하고 있다. 추가 캠페인 실행, 고객 불편 사항 해소, 혹은 완전히 새로운 실험 등 다양한 선택지 중 무엇에 집중하느냐에 따라 성과가 달라질 수 있다. AI로 확보한 여유 시간 자체도 별도의 실험적 접근을 통해 최적 활용 방안을 검증해야 한다는 시각이 제시된다.",
-    "summary_en": "As AI tools generate measurable time savings for marketing teams, the strategic question becomes how to best reinvest those recovered hours for maximum business impact. Options range from launching additional campaigns and fixing customer pain points to exploring entirely new initiatives, each with different potential returns. The article argues that AI-driven time savings should themselves be treated as an experiment, requiring deliberate testing to identify the highest-value use of reclaimed capacity.",
-    "so_what_ko": "LG D2C 마케팅팀은 AI 도입으로 절약된 시간을 단순히 추가 업무량으로 채우기보다, 고객 경험 개선이나 신규 D2C 채널 실험 등 전략적 우선순위에 맞춰 체계적으로 재배분하는 계획을 수립해야 한다.",
-    "so_what_en": "LG D2C marketing teams should develop a structured framework for strategically reinvesting AI-generated time savings into high-priority initiatives like customer experience improvements or new D2C channel experiments, rather than simply absorbing extra workload.",
-    "key_points": [
-      "AI-generated time savings of approximately four hours per marketer require strategic reinvestment decisions, not default task-filling",
-      "Potential uses include launching more campaigns, resolving customer pain points, or running structured experiments",
-      "Treating AI time savings as an experiment in itself ensures data-driven allocation of reclaimed capacity"
-    ],
-    "tags": [
-      "ai-productivity",
-      "marketing-strategy",
-      "ai-time-savings",
-      "experimentation",
-      "team-efficiency"
-    ],
-    "confidence": 0.7,
-    "strategic_theme": "AI_MARKETING",
-    "regions": [
-      "GLOBAL"
-    ],
-    "business_impact": "MEDIUM",
-    "sentiment": "OPPORTUNITY",
-    "key_entities": [
-      "MarTech.org"
-    ],
-    "one_line_insight_ko": "AI가 창출한 마케팅 여유 시간의 전략적 재투자 방식이 AI 도입의 실질적 ROI를 결정한다.",
-    "one_line_insight_en": "The true ROI of AI adoption in marketing hinges not on time saved, but on how strategically that reclaimed time is reinvested.",
-    "ai_processed": true
-  },
-  {
-    "title": "Marriott International Chooses Leo New York for Centennial Campaign",
-    "link": "https://www.adweek.com/agencies/marriott-international-chooses-leo-new-york-for-centennial-campaign/",
-    "date_published": "2026-12-09",
-    "description": "The 100th anniversary celebration will center on guests' experiences over the past century.",
-    "source_id": "adweek",
-    "source_name": "Adweek",
-    "source_url": "https://www.adweek.com/feed",
-    "categories": [
-      "marketing"
-    ],
-    "relevance_score": 0.38,
-    "relevance_label": "high",
-    "title_en": "Marriott International Selects Leo New York to Lead Its 100th Anniversary Campaign",
-    "summary_ko": "메리어트 인터내셔널이 창립 100주년을 기념하는 센테니얼 캠페인 대행사로 레오 뉴욕을 선정했다. 이번 캠페인은 지난 한 세기 동안 메리어트 고객들이 쌓아온 경험과 추억을 중심으로 전개될 예정이다. 이는 브랜드 역사와 고객 스토리를 활용한 감성적 마케팅 전략으로, 브랜드 유산을 현대적 맥락에서 재조명하는 시도로 볼 수 있다.",
-    "summary_en": "Marriott International has selected Leo New York as its agency partner to lead the company's centennial campaign marking its 100th anniversary. The campaign will center on celebrating guests' experiences and memories accumulated over the past century of Marriott's history. This represents a heritage-driven emotional marketing strategy that recontextualizes the brand's legacy for contemporary audiences.",
-    "so_what_ko": "LG D2C는 메리어트의 사례를 참고하여 브랜드 유산과 고객 스토리를 활용한 감성적 캠페인 전략이 장기적 브랜드 충성도와 D2C 고객 관계 강화에 기여할 수 있음을 검토할 수 있다.",
-    "so_what_en": "LG D2C can draw lessons from Marriott's heritage-led campaign approach to explore how brand legacy and curated customer stories can deepen emotional connections and long-term loyalty within its own D2C customer base.",
-    "key_points": [
-      "Marriott selected Leo New York to lead its 100th anniversary centennial campaign",
-      "The campaign will focus on guest experiences and memories spanning the past century",
-      "This approach leverages brand heritage as a core emotional marketing asset"
-    ],
-    "tags": [
-      "brand-campaign",
-      "agency-selection",
-      "brand-heritage",
-      "experiential-marketing",
-      "hospitality"
-    ],
-    "confidence": 0.65,
-    "strategic_theme": "AI_MARKETING",
-    "regions": [
-      "AMER",
-      "GLOBAL"
-    ],
-    "business_impact": "LOW",
-    "sentiment": "NEUTRAL",
-    "key_entities": [
-      "Marriott International",
-      "Leo New York"
-    ],
-    "one_line_insight_ko": "메리어트의 100주년 캠페인은 브랜드 유산과 고객 경험 스토리텔링이 현대 마케팅에서 여전히 강력한 차별화 도구임을 보여준다.",
-    "one_line_insight_en": "Marriott's centennial campaign demonstrates that brand heritage and customer experience storytelling remain powerful differentiation tools in an increasingly AI-driven marketing landscape.",
-    "ai_processed": true
-  },
-  {
-    "title": "Merchants back Illinois card law",
-    "link": "https://www.paymentsdive.com/news/merchants-back-illinois-card-law/876805/",
-    "date_published": "2026-12-09",
-    "description": "Sen. Dick Durbin joined retail, food and other interest groups in urging a federal appeals court to affirm the Illinois Interchange Fee Prohibition Act.",
-    "source_id": "payments_dive",
-    "source_name": "Payments Dive",
-    "source_url": "https://www.paymentsdive.com/feeds/news/",
-    "categories": [
-      "commerce",
-      "strategy"
-    ],
-    "relevance_score": 0.35,
-    "relevance_label": "high",
-    "title_en": "Merchants and Sen. Durbin Back Illinois Card Interchange Fee Prohibition Act in Federal Appeals Court",
-    "summary_ko": "일리노이주 인터체인지 수수료 금지법(Illinois Interchange Fee Prohibition Act)을 지지하는 연방 항소심이 진행 중이며, Dick Durbin 상원의원과 소매·식품 등 다양한 이익단체들이 법안 지지 의견을 제출했다. 해당 법안은 카드 결제 수수료를 제한함으로써 가맹점의 비용 부담을 줄이는 것을 목표로 한다. 이 사안은 미국 전역의 결제 인프라와 소매업계에 중요한 영향을 미칠 수 있는 규제 이슈로 주목받고 있다.",
-    "summary_en": "Senator Dick Durbin joined retail, food, and other interest groups in urging a federal appeals court to uphold the Illinois Interchange Fee Prohibition Act. The legislation aims to restrict card interchange fees, reducing the financial burden on merchants. This regulatory case has significant implications for payment infrastructure and the broader retail industry across the United States.",
-    "so_what_ko": "카드 인터체인지 수수료 규제가 강화될 경우 D2C 채널의 결제 비용 구조가 개선될 수 있으므로, LG D2C는 관련 법적 동향을 주시하고 결제 전략에 반영해야 한다.",
-    "so_what_en": "If interchange fee regulations tighten, D2C payment cost structures could improve; LG D2C should monitor this legal development and factor it into payment strategy planning.",
-    "key_points": [
-      "Sen. Dick Durbin and multiple industry groups are supporting the Illinois Interchange Fee Prohibition Act in federal appeals court",
-      "The law targets card interchange fees, which are a significant operating cost for merchants",
-      "The outcome could set a precedent affecting payment fee structures nationally"
-    ],
-    "tags": [
-      "interchange-fees",
-      "payment-regulation",
-      "retail-policy",
-      "d2c-payments"
-    ],
-    "confidence": 0.6,
-    "strategic_theme": "RETAIL_TRANSFORMATION",
-    "regions": [
-      "AMER"
-    ],
-    "business_impact": "LOW",
-    "sentiment": "OPPORTUNITY",
-    "key_entities": [
-      "Dick Durbin",
-      "Illinois Interchange Fee Prohibition Act"
-    ],
-    "one_line_insight_ko": "일리노이 카드 수수료 금지법 항소심 결과에 따라 미국 D2C 가맹점의 결제 비용 구조가 크게 달라질 수 있다.",
-    "one_line_insight_en": "The outcome of the Illinois interchange fee case could meaningfully reshape payment cost structures for U.S. D2C merchants.",
-    "ai_processed": true
-  },
-  {
-    "title": "New Ecommerce Tools: December 8, 2026",
-    "link": "https://www.practicalecommerce.com/new-ecommerce-tools-december-8-2026",
-    "date_published": "2026-12-08",
-    "description": "New services this week include live shopping ads, AI search insights, website design agents, shipping and returns protection, sign-in forms, personalized storefronts, product catalog data, Salesforce in ChatGPT, and more.\nThe post New Ecommerce Tools: December 8, 2026 appeared first on Practical Ecommerce.",
-    "source_id": "practical_ecommerce",
-    "source_name": "Practical Ecommerce",
-    "source_url": "https://www.practicalecommerce.com/feed",
-    "categories": [
-      "commerce",
-      "ai_marketing",
-      "agentic_commerce"
-    ],
-    "relevance_score": 0.85,
-    "relevance_label": "high",
-    "title_en": "New Ecommerce Tools Roundup: Live Shopping Ads, AI Search Insights, Website Design Agents, and Salesforce in ChatGPT",
-    "summary_ko": "2026년 12월 첫째 주, 라이브 쇼핑 광고, AI 검색 인사이트, 웹사이트 디자인 에이전트, 배송·반품 보호, 개인화 스토어프론트, Salesforce-ChatGPT 통합 등 다양한 신규 이커머스 툴이 출시됐다. 이 중 AI 기반 검색 인사이트와 개인화 스토어프론트는 D2C 마케팅 및 고객 경험 개선에 직접 활용 가능한 솔루션으로 주목된다. ChatGPT와 Salesforce의 통합은 CRM 데이터를 AI 어시스턴트와 연결하는 새로운 워크플로우를 가능하게 한다.",
-    "summary_en": "A new wave of ecommerce tools launched in the first week of December 2026, including live shopping ads, AI search insights, website design agents, shipping and returns protection, personalized storefronts, and a Salesforce integration within ChatGPT. AI-powered search insights and personalized storefronts stand out as directly applicable to D2C marketing and customer experience improvement. The Salesforce-ChatGPT integration enables new workflows that connect CRM data with AI assistants.",
-    "so_what_ko": "라이브 쇼핑 광고, AI 검색 인사이트, Salesforce-ChatGPT 통합 등 신규 툴은 LG D2C의 고객 개인화 및 전환율 향상에 즉시 적용 가능한 옵션이므로 적극적인 파일럿 검토가 필요하다.",
-    "so_what_en": "Newly launched tools such as live shopping ads, AI search insights, and Salesforce-ChatGPT integration offer LG D2C immediate opportunities to enhance personalization and conversion rates, warranting prompt pilot evaluation.",
-    "key_points": [
-      "Live shopping ads and personalized storefronts expand real-time and tailored commerce capabilities",
-      "AI search insights tools can help D2C brands better understand and optimize discovery journeys",
-      "Salesforce integration within ChatGPT creates a new paradigm for AI-assisted CRM workflows",
-      "Website design agents lower the barrier to rapid storefront iteration and optimization"
-    ],
-    "tags": [
-      "ecommerce-tools",
-      "live-shopping",
-      "ai-search",
-      "personalization",
-      "salesforce-chatgpt"
-    ],
-    "confidence": 0.7,
-    "strategic_theme": "AI_COMMERCE",
-    "regions": [
-      "GLOBAL"
-    ],
-    "business_impact": "HIGH",
-    "sentiment": "OPPORTUNITY",
-    "key_entities": [
-      "Salesforce",
-      "ChatGPT",
-      "OpenAI"
-    ],
-    "one_line_insight_ko": "AI 검색 인사이트, 라이브 쇼핑 광고, Salesforce-ChatGPT 통합 등 신규 이커머스 툴이 D2C 개인화와 전환 최적화의 새로운 기준을 제시하고 있다.",
-    "one_line_insight_en": "The latest ecommerce tool releases—from AI search insights to Salesforce-ChatGPT integration—are setting a new baseline for D2C personalization and conversion optimization.",
-    "ai_processed": true
-  },
-  {
-    "title": "Survey shows what online shoppers value in personalization and customer service",
-    "link": "https://www.digitalcommerce360.com/2026/12/08/survey-shows-what-online-shoppers-value-in-personalization-and-customer-service/",
-    "date_published": "2026-12-08",
-    "description": "Over and over, online shoppers have said they want to use artificial intelligence (AI) when it saves them money or time, and time savings are a primary concern for both personalization and customer service for online retailers, whether or not AI is involved. New survey results published in Digital Commerce 360’s 2027 Leading Vendors to […]\nThe post Survey shows what online shoppers value in personalization and customer service appeared first on Digital Commerce 360.",
-    "source_id": "digital_commerce_360",
-    "source_name": "Digital Commerce 360",
-    "source_url": "https://www.digitalcommerce360.com/feed",
-    "categories": [
-      "commerce",
-      "ai_marketing"
-    ],
-    "relevance_score": 0.88,
-    "relevance_label": "high",
-    "title_en": "Survey Reveals Online Shoppers Prioritize Time and Money Savings in AI-Driven Personalization and Customer Service",
-    "summary_ko": "디지털커머스360의 2027 Leading Vendors 서베이에 따르면, 온라인 쇼핑객들은 AI 활용 여부와 무관하게 개인화와 고객 서비스에서 시간 절약을 최우선으로 꼽았다. AI는 비용 절감이나 시간 단축에 실질적으로 기여할 때 소비자들이 긍정적으로 수용하는 것으로 나타났다. 이는 AI 도입의 성공이 기술 자체보다 체감 가능한 혜택 제공에 달려 있음을 시사한다.",
-    "summary_en": "According to a new survey published in Digital Commerce 360's 2027 Leading Vendors report, online shoppers consistently prioritize time savings above all else in both personalization and customer service, regardless of whether AI is involved. Consumers are receptive to AI when it demonstrably saves them time or money. This finding underscores that AI adoption success depends on delivering tangible benefits rather than the technology itself.",
-    "so_what_ko": "LG D2C는 AI 개인화 및 고객 서비스 솔루션 도입 시 '시간 절약'이라는 명확한 소비자 가치를 중심으로 UX를 설계하고, 체감 가능한 혜택을 전면에 내세우는 커뮤니케이션 전략을 수립해야 한다.",
-    "so_what_en": "LG D2C should design AI personalization and customer service UX around the core consumer value of time savings, and craft communications that clearly highlight tangible benefits to drive adoption.",
-    "key_points": [
-      "Time savings is the top priority for online shoppers in both personalization and customer service contexts",
-      "AI acceptance is conditional on delivering real value—cost or time savings—not just novelty",
-      "Survey data from Digital Commerce 360's 2027 Leading Vendors report provides actionable benchmarks for AI investment prioritization"
-    ],
-    "tags": [
-      "personalization",
-      "customer-service",
-      "ai-adoption",
-      "consumer-survey",
-      "d2c-cx"
-    ],
-    "confidence": 0.75,
-    "strategic_theme": "AI_PERSONALIZATION",
-    "regions": [
-      "GLOBAL",
-      "AMER"
-    ],
-    "business_impact": "HIGH",
-    "sentiment": "OPPORTUNITY",
-    "key_entities": [
-      "Digital Commerce 360"
-    ],
-    "one_line_insight_ko": "온라인 소비자들은 AI 자체가 아닌 '시간 절약'이라는 실질적 혜택에 반응하므로, D2C AI 전략은 체감 가치 중심으로 재설계되어야 한다.",
-    "one_line_insight_en": "Online shoppers respond to tangible time savings rather than AI for its own sake, meaning D2C AI strategies must be redesigned around demonstrable consumer value.",
-    "ai_processed": true
-  },
-  {
-    "title": "Lululemon plots footwear exit as revenue plummets 9%",
-    "link": "https://www.retaildive.com/news/lululemon-exits-footwear-q3-sales-plummet/876752/",
-    "date_published": "2026-12-08",
-    "description": "The activewear retailer slashed its outlook for the year and now expects revenue to fall as much 17% in the critical holiday quarter.",
-    "source_id": "retail_dive",
-    "source_name": "Retail Dive",
-    "source_url": "https://www.retaildive.com/feeds/news/",
-    "categories": [
-      "commerce",
-      "strategy"
-    ],
-    "relevance_score": 0.38,
-    "relevance_label": "high",
-    "title_en": "Lululemon Exits Footwear and Slashes Outlook as Revenue Falls 9%, Holiday Quarter Could Drop 17%",
-    "summary_ko": "루룰레몬(Lululemon)이 풋웨어 사업에서 철수를 결정하고 연간 전망을 대폭 하향 조정했으며, 3분기 매출은 전년 대비 9% 감소했다. 연말 쇼핑 시즌인 4분기 매출은 최대 17% 감소할 것으로 전망되어 실적 압박이 심화되고 있다. 이는 고금리·소비 위축 환경에서 프리미엄 애슬레저 브랜드도 D2C 성장 전략의 재점검이 필요함을 보여준다.",
-    "summary_en": "Lululemon announced its exit from the footwear category and sharply cut its annual revenue outlook following a 9% decline in Q3 sales. The company now expects revenue to fall by as much as 17% in the critical holiday quarter. This performance signals growing pressure on premium activewear brands to reassess their D2C growth strategies amid continued consumer spending caution.",
-    "so_what_ko": "프리미엄 브랜드도 카테고리 확장 실패와 소비 위축의 이중 압박에 직면할 수 있음을 보여주는 사례로, LG D2C는 신규 카테고리 진입 전 시장 수요 검증과 리스크 관리 체계를 강화해야 한다.",
-    "so_what_en": "Lululemon's simultaneous category failure and revenue decline illustrates that even premium D2C brands are not immune to strategic overreach; LG D2C should rigorously validate demand before entering new categories.",
-    "key_points": [
-      "Lululemon is exiting the footwear category, signaling a strategic retreat to core competencies",
-      "Q3 revenue fell 9% year-over-year with holiday quarter expected to drop up to 17%",
-      "The dual pressure of category failure and macro spending slowdown highlights D2C portfolio risk"
-    ],
-    "tags": [
-      "retail-performance",
-      "d2c-strategy",
-      "category-exit",
-      "consumer-spending",
-      "activewear"
-    ],
-    "confidence": 0.75,
-    "strategic_theme": "RETAIL_TRANSFORMATION",
-    "regions": [
-      "AMER",
-      "GLOBAL"
-    ],
-    "business_impact": "LOW",
-    "sentiment": "NEUTRAL",
-    "key_entities": [
-      "Lululemon"
-    ],
-    "one_line_insight_ko": "루룰레몬의 풋웨어 철수와 급격한 매출 감소는 D2C 브랜드가 카테고리 확장 전략에서 소비자 수요 검증의 중요성을 간과할 때 발생하는 리스크를 보여준다.",
-    "one_line_insight_en": "Lululemon's footwear exit and sharp revenue decline illustrate the strategic risk D2C brands face when category expansion outpaces validated consumer demand.",
-    "ai_processed": true
-  },
-  {
-    "title": "DSW stumbles as consumers drag their feet",
-    "link": "https://www.retaildive.com/news/dsw-footwear-sales-stumble-consumers-drag-feet-Q3/876673/",
-    "date_published": "2026-12-08",
-    "description": "At the shoe retailer, a warm autumn cut into normally robust Q3 boot sales, while cautious discretionary spending undermined footwear in general.",
-    "source_id": "retail_dive",
-    "source_name": "Retail Dive",
-    "source_url": "https://www.retaildive.com/feeds/news/",
-    "categories": [
-      "commerce",
-      "strategy"
-    ],
-    "relevance_score": 0.28,
-    "relevance_label": "high",
-    "title_en": "DSW Q3 Boot Sales Stumble as Warm Autumn and Cautious Consumer Spending Weigh on Footwear Demand",
-    "summary_ko": "신발 전문 소매업체 DSW는 따뜻한 가을 날씨로 인해 3분기 부츠 판매가 급감하며 실적이 부진했다. 여기에 소비자들의 경기 위축에 따른 선택적 지출 감소가 맞물려 풋웨어 카테고리 전반의 수요가 약화됐다. 이는 기상 패턴과 거시경제 불확실성이 오프라인 중심 소매업체에 미치는 복합적 영향을 보여주는 사례다.",
-    "summary_en": "DSW reported weak Q3 results as an unusually warm autumn significantly reduced demand for boots, its strongest seasonal category. Cautious discretionary spending by consumers further suppressed overall footwear sales during the quarter. The results highlight the compounded vulnerability of brick-and-mortar-focused retailers to both climate variability and macroeconomic headwinds.",
-    "so_what_ko": "계절 의존도가 높은 카테고리에서 기상 변동성과 소비 위축이 맞물릴 경우 실적 충격이 증폭될 수 있으므로, LG D2C는 수요 예측 모델에 기상 데이터와 소비 심리 지표를 통합할 필요가 있다.",
-    "so_what_en": "When climate variability and consumer spending caution converge in seasonal categories, the sales impact is amplified; LG D2C should integrate weather data and consumer sentiment signals into demand forecasting models.",
-    "key_points": [
-      "Warm autumn weather significantly reduced boot sales, DSW's key Q3 revenue driver",
-      "Cautious discretionary consumer spending compounded the weather-driven demand shortfall",
-      "The case highlights the growing importance of climate-adaptive inventory and demand planning for seasonal retailers"
-    ],
-    "tags": [
-      "retail-performance",
-      "consumer-spending",
-      "seasonal-demand",
-      "footwear",
-      "demand-forecasting"
-    ],
-    "confidence": 0.7,
-    "strategic_theme": "RETAIL_TRANSFORMATION",
-    "regions": [
-      "AMER"
-    ],
-    "business_impact": "LOW",
-    "sentiment": "NEUTRAL",
-    "key_entities": [
-      "DSW"
-    ],
-    "one_line_insight_ko": "DSW의 부진한 실적은 기상 변동성과 소비 위축이 겹칠 때 계절 상품 카테고리의 수요 예측이 얼마나 취약해지는지를 명확히 보여준다.",
-    "one_line_insight_en": "DSW's weak Q3 results underscore how seasonal category demand forecasting breaks down when climate variability and consumer spending caution converge simultaneously.",
+    "one_line_insight_ko": "AI 에이전트가 자율적으로 거래하는 에이전틱 커머스 시대에, LG D2C는 에이전트가 접근 가능한 제품 데이터와 구매 경로를 지금부터 설계해야 한다.",
+    "one_line_insight_en": "In the emerging era of agentic commerce where AI agents transact autonomously, LG D2C must design agent-accessible product data and purchase pathways starting now.",
     "ai_processed": true
   }
 ]
