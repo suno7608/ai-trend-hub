@@ -4,7 +4,6 @@
   "last_recipient_count": 59,
   "last_news_items": 12,
   "recently_sent_content_dates": [
-    "2026-11-27",
     "2026-11-28",
     "2026-11-29",
     "2026-11-30",
@@ -17,43 +16,19 @@
     "2026-12-08",
     "2026-12-10",
     "2026-12-11",
-    "2026-12-12"
+    "2026-12-12",
+    "2026-12-13"
   ],
   "last_sent_content_date": "2026-04-12",
-  "last_sent_date_ko": "2026-12-12",
-  "last_sent_date_en": "2026-12-12",
-  "last_sent_content_date_en": "2026-12-11",
-  "last_sent_at_kst_en": "2026-12-12T04:52:37.530218+09:00",
+  "last_sent_date_ko": "2026-12-13",
+  "last_sent_date_en": "2026-12-13",
+  "last_sent_content_date_en": "2026-12-12",
+  "last_sent_at_kst_en": "2026-12-13T03:34:13.049903+09:00",
   "last_recipient_count_en": 2,
-  "last_sent_content_date_ko": "2026-12-11",
-  "last_sent_at_kst_ko": "2026-12-12T04:52:34.967859+09:00",
+  "last_sent_content_date_ko": "2026-12-12",
+  "last_sent_at_kst_ko": "2026-12-13T03:34:10.295505+09:00",
   "last_recipient_count_ko": 66,
   "recently_sent_articles_ko": [
-    {
-      "fingerprint": "384bb8fefe962a09",
-      "urls": [
-        "https://www.marketingaiinstitute.com/blog/ai-that-wins-buyers-maicon-2026",
-        "https://www.marketingaiinstitute.com/blog/build-a-content-research-database-with-ai",
-        "https://martech.org/how-to-create-expert-content-your-competitors-cant-copy/",
-        "https://martech.org/the-more-ai-can-do-the-more-marketers-need-to-know/",
-        "https://www.digitalcommerce360.com/2026/11/25/adobe-online-holiday-spending-data/",
-        "https://digiday.com/marketing/in-graphic-detail-how-shoppers-are-adopting-ai-for-product-research-ahead-of-black-friday/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss",
-        "https://www.retaildive.com/news/shein-to-pay-100m-in-ftc-settlement-over-deceptive-practices-claims/875748/",
-        "https://techcrunch.com/2026/11/25/want-to-buy-your-kid-an-ai-toy-this-christmas-not-in-new-york/",
-        "https://techcrunch.com/2026/11/25/amazon-and-meta-reportedly-in-talks-to-lift-blockade-on-ai-agent-muse/",
-        "https://www.modernretail.co/marketing/brands-and-retailers-are-taking-a-full-funnel-approach-to-reddit-holiday-advertising-this-bfcm/?utm_campaign=modernretaildis&utm_medium=rss&utm_source=general-rss",
-        "https://digiday.com/marketing/brands-race-to-systematize-how-to-know-what-makes-creator-content-worth-paying-for/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss",
-        "https://www.marketingdive.com/news/brands-turn-to-handmade-craft-handfuls-of-creators-for-holiday-season/875335/"
-      ],
-      "content_dates": [
-        "2026-11-25",
-        "2026-11-26",
-        "2026-11-27"
-      ],
-      "sent_on_kst_date": "2026-11-27",
-      "selected_date": "2026-11-27",
-      "sent_at_kst": "2026-11-27T21:44:07.529005+09:00"
-    },
     {
       "fingerprint": "f53932b5c5ebeefe",
       "urls": [
@@ -356,34 +331,33 @@
       "sent_on_kst_date": "2026-12-12",
       "selected_date": "2026-12-12",
       "sent_at_kst": "2026-12-12T04:52:34.967859+09:00"
+    },
+    {
+      "fingerprint": "e30f749fc1e5f13c",
+      "urls": [
+        "https://www.adweek.com/media/meta-is-spending-big-to-market-muse-growth-has-stalled-anyway/",
+        "https://www.paymentsdive.com/news/affirm-wins-fdic-bank-approval/877096/",
+        "https://www.retaildive.com/news/creators-drive-sales-tiktok-shop-black-friday-campaign/877053/",
+        "https://www.digitalcommerce360.com/2026/12/10/google-adds-ucp-support-for-purchases-through-youtube-ads/",
+        "https://www.digitalcommerce360.com/2026/12/11/lowes-selling-on-walmart-marketplace/",
+        "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/",
+        "https://digiday.com/media-buying/are-agencies-retaking-control-of-programmatic-just-to-hand-it-to-ai-agents/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss",
+        "https://martech.org/marketers-are-cutting-other-investments-to-pay-for-ai/",
+        "https://blog.hubspot.com/marketing/sms-marketing-strategy",
+        "https://digiday.com/marketing/the-rise-of-ai-scam-marketing/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss",
+        "https://blog.hubspot.com/marketing/query-fan-out",
+        "https://martech.org/where-your-marketing-teams-ai-time-savings-go/"
+      ],
+      "content_dates": [
+        "2026-12-11",
+        "2026-12-12"
+      ],
+      "sent_on_kst_date": "2026-12-13",
+      "selected_date": "2026-12-13",
+      "sent_at_kst": "2026-12-13T03:34:10.295505+09:00"
     }
   ],
   "recently_sent_articles_en": [
-    {
-      "fingerprint": "384bb8fefe962a09",
-      "urls": [
-        "https://www.marketingaiinstitute.com/blog/ai-that-wins-buyers-maicon-2026",
-        "https://martech.org/the-more-ai-can-do-the-more-marketers-need-to-know/",
-        "https://www.marketingaiinstitute.com/blog/build-a-content-research-database-with-ai",
-        "https://martech.org/how-to-create-expert-content-your-competitors-cant-copy/",
-        "https://www.digitalcommerce360.com/2026/11/25/adobe-online-holiday-spending-data/",
-        "https://techcrunch.com/2026/11/25/want-to-buy-your-kid-an-ai-toy-this-christmas-not-in-new-york/",
-        "https://www.retaildive.com/news/shein-to-pay-100m-in-ftc-settlement-over-deceptive-practices-claims/875748/",
-        "https://digiday.com/marketing/in-graphic-detail-how-shoppers-are-adopting-ai-for-product-research-ahead-of-black-friday/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss",
-        "https://techcrunch.com/2026/11/25/amazon-and-meta-reportedly-in-talks-to-lift-blockade-on-ai-agent-muse/",
-        "https://www.modernretail.co/marketing/brands-and-retailers-are-taking-a-full-funnel-approach-to-reddit-holiday-advertising-this-bfcm/?utm_campaign=modernretaildis&utm_medium=rss&utm_source=general-rss",
-        "https://www.marketingdive.com/news/brands-turn-to-handmade-craft-handfuls-of-creators-for-holiday-season/875335/",
-        "https://digiday.com/marketing/brands-race-to-systematize-how-to-know-what-makes-creator-content-worth-paying-for/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss"
-      ],
-      "content_dates": [
-        "2026-11-25",
-        "2026-11-26",
-        "2026-11-27"
-      ],
-      "sent_on_kst_date": "2026-11-27",
-      "selected_date": "2026-11-27",
-      "sent_at_kst": "2026-11-27T21:44:09.674518+09:00"
-    },
     {
       "fingerprint": "f53932b5c5ebeefe",
       "urls": [
@@ -686,6 +660,30 @@
       "sent_on_kst_date": "2026-12-12",
       "selected_date": "2026-12-12",
       "sent_at_kst": "2026-12-12T04:52:37.530218+09:00"
+    },
+    {
+      "fingerprint": "28246fb92da6e291",
+      "urls": [
+        "https://www.adweek.com/media/meta-is-spending-big-to-market-muse-growth-has-stalled-anyway/",
+        "https://www.paymentsdive.com/news/affirm-wins-fdic-bank-approval/877096/",
+        "https://www.retaildive.com/news/creators-drive-sales-tiktok-shop-black-friday-campaign/877053/",
+        "https://www.digitalcommerce360.com/2026/12/10/google-adds-ucp-support-for-purchases-through-youtube-ads/",
+        "https://www.digitalcommerce360.com/2026/12/11/lowes-selling-on-walmart-marketplace/",
+        "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/",
+        "https://martech.org/marketers-are-cutting-other-investments-to-pay-for-ai/",
+        "https://martech.org/where-your-marketing-teams-ai-time-savings-go/",
+        "https://digiday.com/marketing/the-rise-of-ai-scam-marketing/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss",
+        "https://digiday.com/media-buying/are-agencies-retaking-control-of-programmatic-just-to-hand-it-to-ai-agents/?utm_campaign=digidaydis&utm_medium=rss&utm_source=general-rss",
+        "https://latent.space/p/ainews-template-substack-style-c0d3c3f9f64c1b07/",
+        "https://blog.hubspot.com/marketing/query-fan-out"
+      ],
+      "content_dates": [
+        "2026-12-11",
+        "2026-12-12"
+      ],
+      "sent_on_kst_date": "2026-12-13",
+      "selected_date": "2026-12-13",
+      "sent_at_kst": "2026-12-13T03:34:13.049903+09:00"
     }
   ]
 }
